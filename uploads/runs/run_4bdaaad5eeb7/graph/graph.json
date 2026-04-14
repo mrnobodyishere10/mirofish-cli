@@ -1,0 +1,34 @@
+{
+  "graph_id": "mirofish_3feb90c074c54bbd",
+  "nodes": [
+    {
+      "uuid": "96f7e729-5a1d-407f-8c1a-a8eab8645ca3",
+      "name": "SMK Kerinci",
+      "labels": [
+        "Entity",
+        "VocationalSchool"
+      ],
+      "summary": "A vocational high school located in Kerinci.",
+      "attributes": {},
+      "facts": [],
+      "created_at": "2026-04-12T09:30:28.992386",
+      "updated_at": "2026-04-12T09:30:28.992420"
+    },
+    {
+      "uuid": "d287d15a-5e0d-4458-8136-eac607f94bad",
+      "name": "Vito",
+      "labels": [
+        "Entity",
+        "Programmer"
+      ],
+      "summary": "An individual who successfully installed MiroFish CLI on Android using Termux and Proot-Distro.",
+      "attributes": {},
+      "facts": [],
+      "created_at": "2026-04-12T09:30:28.987427",
+      "updated_at": "2026-04-12T09:30:28.987466"
+    }
+  ],
+  "edges": [],
+  "node_count": 2,
+  "edge_count": 0
+}

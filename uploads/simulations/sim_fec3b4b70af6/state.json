@@ -1,0 +1,22 @@
+{
+  "simulation_id": "sim_fec3b4b70af6",
+  "project_id": "proj_2c5ff50a4a3d",
+  "graph_id": "mirofish_696b328c87b94735",
+  "enable_twitter": true,
+  "enable_reddit": true,
+  "status": "running",
+  "entities_count": 2,
+  "profiles_count": 2,
+  "entity_types": [
+    "StudentProgrammer",
+    "VocationalSchool"
+  ],
+  "config_generated": true,
+  "config_reasoning": "Time config: This configuration is designed to simulate activity around a student's technical achievement within a vocational school context. Peak hours are set for the evening (19-22) to reflect student engagement and discussions among programmers. Work hours (9-18) capture activity during school time, involving educators and peers. Off-peak hours are standard late night/early morning. Total simulation hours are set to 72 to cover initial reactions and sustained discussion over a few days. Agents per hour are set to 1 as per the explicit instructions for the range. | Event config: Hot topics dipilih berdasarkan entitas dan kata kunci utama dari dokumen. Narrative direction disusun untuk memenuhi permintaan analisis teknis dan saran langkah selanjutnya. Initial posts dibuat dari perspektif Vito (StudentProgrammer) yang menunjukkan kebanggaan dan keingintahuan, serta dari SMK (VocationalSchool) yang mengapresiasi prestasi siswanya, memastikan cakupan awal yang relevan dari kedua tipe entitas yang tersedia. | Agent config: successfully generated 2 | Initial post assignment: 2 posts assigned to publishers",
+  "current_round": 0,
+  "twitter_status": "not_started",
+  "reddit_status": "not_started",
+  "created_at": "2026-04-11T14:38:08.603787",
+  "updated_at": "2026-04-11T14:38:47.830590",
+  "error": null
+}

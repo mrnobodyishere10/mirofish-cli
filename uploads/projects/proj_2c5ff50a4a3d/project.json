@@ -1,0 +1,468 @@
+{
+  "project_id": "proj_2c5ff50a4a3d",
+  "name": "tugas",
+  "status": "graph_completed",
+  "created_at": "2026-04-11T14:37:32.827855",
+  "updated_at": "2026-04-11T14:38:08.417753",
+  "files": [
+    {
+      "filename": "tugas.txt",
+      "size": 156
+    }
+  ],
+  "total_text_length": 175,
+  "ontology": {
+    "entity_types": [
+      {
+        "name": "StudentProgrammer",
+        "description": "An individual student who demonstrates programming skills or technical achievements.",
+        "attributes": [
+          {
+            "name": "full_name",
+            "type": "text",
+            "description": "The full name of the student."
+          },
+          {
+            "name": "student_id_number",
+            "type": "text",
+            "description": "The unique identifier for the student."
+          },
+          {
+            "name": "specialization",
+            "type": "text",
+            "description": "The area of programming or technology the student specializes in."
+          }
+        ],
+        "examples": [
+          "Vito (from Kerinci)",
+          "High School Coder",
+          "University App Developer"
+        ]
+      },
+      {
+        "name": "VocationalSchool",
+        "description": "An educational institution providing vocational training and practical skills.",
+        "attributes": [
+          {
+            "name": "org_name",
+            "type": "text",
+            "description": "The official name of the vocational school."
+          },
+          {
+            "name": "location_city",
+            "type": "text",
+            "description": "The city where the vocational school is located."
+          },
+          {
+            "name": "focus_area",
+            "type": "text",
+            "description": "The primary industry or skill area the school focuses on (e.g., IT, automotive)."
+          }
+        ],
+        "examples": [
+          "SMK Negeri 1 Kerinci",
+          "Vocational High School of Technology",
+          "Polytechnic Institute of IT"
+        ]
+      },
+      {
+        "name": "TechEnthusiast",
+        "description": "An individual with a strong interest in technology, often active on social media discussing innov...",
+        "attributes": [
+          {
+            "name": "user_handle",
+            "type": "text",
+            "description": "The social media handle or username of the enthusiast."
+          },
+          {
+            "name": "primary_platform",
+            "type": "text",
+            "description": "The main social media platform they use."
+          }
+        ],
+        "examples": [
+          "@GadgetGeek23",
+          "LinuxFanatic",
+          "AndroidDevLover"
+        ]
+      },
+      {
+        "name": "MediaOutlet",
+        "description": "An organization that reports news and creates content for public consumption.",
+        "attributes": [
+          {
+            "name": "org_name",
+            "type": "text",
+            "description": "The name of the media organization."
+          },
+          {
+            "name": "media_type",
+            "type": "text",
+            "description": "The type of media (e.g., news website, TV station, blog)."
+          },
+          {
+            "name": "audience_reach",
+            "type": "text",
+            "description": "Estimate of the media outlet's audience size or influence."
+          }
+        ],
+        "examples": [
+          "TechNews Daily",
+          "The Innovation Times",
+          "Local Gazette"
+        ]
+      },
+      {
+        "name": "TechCompany",
+        "description": "A company operating in the technology sector, developing software, hardware, or services.",
+        "attributes": [
+          {
+            "name": "org_name",
+            "type": "text",
+            "description": "The official name of the technology company."
+          },
+          {
+            "name": "industry_focus",
+            "type": "text",
+            "description": "The specific industry segment the company operates in (e.g., mobile, AI, cloud)."
+          },
+          {
+            "name": "main_product_service",
+            "type": "text",
+            "description": "The primary product or service offered by the company."
+          }
+        ],
+        "examples": [
+          "MiroFish Corporation",
+          "Android Technologies Inc.",
+          "Global Software Solutions"
+        ]
+      },
+      {
+        "name": "ExpertAnalyst",
+        "description": "An individual with specialized knowledge who provides analysis or commentary on specific topics.",
+        "attributes": [
+          {
+            "name": "full_name",
+            "type": "text",
+            "description": "The full name of the expert."
+          },
+          {
+            "name": "expertise_area",
+            "type": "text",
+            "description": "The specific field or topic of their expertise."
+          },
+          {
+            "name": "professional_affiliation",
+            "type": "text",
+            "description": "The institution or company they are affiliated with professionally."
+          }
+        ],
+        "examples": [
+          "Dr. Anya Sharma (Software Engineering)",
+          "Prof. Ben Carter (Mobile OS Security)",
+          "IT Consultant Sarah Lee"
+        ]
+      },
+      {
+        "name": "Educator",
+        "description": "An individual involved in teaching or educational administration, specifically in the context of ...",
+        "attributes": [
+          {
+            "name": "full_name",
+            "type": "text",
+            "description": "The full name of the educator."
+          },
+          {
+            "name": "academic_title",
+            "type": "text",
+            "description": "Their title (e.g., Teacher, Professor, Lecturer)."
+          },
+          {
+            "name": "affiliated_institution",
+            "type": "text",
+            "description": "The school or university they work for."
+          }
+        ],
+        "examples": [
+          "Mr. Budi (SMK Teacher)",
+          "Dr. Chen (Computer Science Professor)",
+          "School Principal David W."
+        ]
+      },
+      {
+        "name": "GovernmentAgency",
+        "description": "A department or organization within the government responsible for specific functions or policies.",
+        "attributes": [
+          {
+            "name": "org_name",
+            "type": "text",
+            "description": "The official name of the government agency."
+          },
+          {
+            "name": "jurisdiction_level",
+            "type": "text",
+            "description": "The level of government (e.g., National, Provincial, Local)."
+          },
+          {
+            "name": "mandate_area",
+            "type": "text",
+            "description": "The primary policy area the agency is responsible for (e.g., Education, Innovation, Youth Affairs)."
+          }
+        ],
+        "examples": [
+          "Ministry of Education",
+          "Department of Innovation and Technology",
+          "Local Youth Development Board"
+        ]
+      },
+      {
+        "name": "Person",
+        "description": "A general individual person, used when no more specific person type applies.",
+        "attributes": [
+          {
+            "name": "full_name",
+            "type": "text",
+            "description": "The full name of the person."
+          },
+          {
+            "name": "occupation_role",
+            "type": "text",
+            "description": "The general occupation or role of the person."
+          }
+        ],
+        "examples": [
+          "John Doe",
+          "A local resident",
+          "Netizen X"
+        ]
+      },
+      {
+        "name": "Organization",
+        "description": "A general organization or institution, used when no more specific organization type applies.",
+        "attributes": [
+          {
+            "name": "org_name",
+            "type": "text",
+            "description": "The official name of the organization."
+          },
+          {
+            "name": "org_type",
+            "type": "text",
+            "description": "The general type or purpose of the organization."
+          }
+        ],
+        "examples": [
+          "Community Forum",
+          "Local Tech Club",
+          "Kerinci Cultural Society"
+        ]
+      }
+    ],
+    "edge_types": [
+      {
+        "name": "STUDIES_AT",
+        "description": "Indicates that a student is enrolled or studying at an educational institution.",
+        "source_targets": [
+          {
+            "source": "StudentProgrammer",
+            "target": "VocationalSchool"
+          },
+          {
+            "source": "StudentProgrammer",
+            "target": "Organization"
+          }
+        ],
+        "attributes": []
+      },
+      {
+        "name": "REPORTS_ON",
+        "description": "Indicates that a media outlet is publishing news or content about an entity or event.",
+        "source_targets": [
+          {
+            "source": "MediaOutlet",
+            "target": "StudentProgrammer"
+          },
+          {
+            "source": "MediaOutlet",
+            "target": "VocationalSchool"
+          },
+          {
+            "source": "MediaOutlet",
+            "target": "Person"
+          },
+          {
+            "source": "MediaOutlet",
+            "target": "Organization"
+          }
+        ],
+        "attributes": []
+      },
+      {
+        "name": "COMMENTS_ON",
+        "description": "Indicates that an entity is providing feedback or opinion on another entity or topic.",
+        "source_targets": [
+          {
+            "source": "Person",
+            "target": "Person"
+          },
+          {
+            "source": "Person",
+            "target": "Organization"
+          },
+          {
+            "source": "Organization",
+            "target": "Person"
+          },
+          {
+            "source": "Organization",
+            "target": "Organization"
+          },
+          {
+            "source": "TechEnthusiast",
+            "target": "StudentProgrammer"
+          },
+          {
+            "source": "ExpertAnalyst",
+            "target": "StudentProgrammer"
+          }
+        ],
+        "attributes": []
+      },
+      {
+        "name": "SUPPORTS",
+        "description": "Indicates active endorsement or backing of an entity or idea.",
+        "source_targets": [
+          {
+            "source": "Person",
+            "target": "Person"
+          },
+          {
+            "source": "Person",
+            "target": "Organization"
+          },
+          {
+            "source": "Organization",
+            "target": "Person"
+          },
+          {
+            "source": "Organization",
+            "target": "Organization"
+          },
+          {
+            "source": "TechEnthusiast",
+            "target": "StudentProgrammer"
+          },
+          {
+            "source": "VocationalSchool",
+            "target": "StudentProgrammer"
+          },
+          {
+            "source": "Educator",
+            "target": "StudentProgrammer"
+          }
+        ],
+        "attributes": []
+      },
+      {
+        "name": "MENTIONS",
+        "description": "Indicates a general reference or acknowledgement of another entity in content.",
+        "source_targets": [
+          {
+            "source": "Person",
+            "target": "Person"
+          },
+          {
+            "source": "Person",
+            "target": "Organization"
+          },
+          {
+            "source": "Organization",
+            "target": "Person"
+          },
+          {
+            "source": "Organization",
+            "target": "Organization"
+          }
+        ],
+        "attributes": []
+      },
+      {
+        "name": "RECOGNIZES_ACHIEVEMENT_OF",
+        "description": "Indicates formal or informal recognition of an entity's accomplishment.",
+        "source_targets": [
+          {
+            "source": "TechCompany",
+            "target": "StudentProgrammer"
+          },
+          {
+            "source": "Educator",
+            "target": "StudentProgrammer"
+          },
+          {
+            "source": "GovernmentAgency",
+            "target": "StudentProgrammer"
+          },
+          {
+            "source": "Organization",
+            "target": "StudentProgrammer"
+          }
+        ],
+        "attributes": []
+      },
+      {
+        "name": "PROVIDES_EXPERTISE_ON",
+        "description": "Indicates that an expert offers specialized knowledge regarding another entity or event.",
+        "source_targets": [
+          {
+            "source": "ExpertAnalyst",
+            "target": "StudentProgrammer"
+          },
+          {
+            "source": "ExpertAnalyst",
+            "target": "TechCompany"
+          },
+          {
+            "source": "ExpertAnalyst",
+            "target": "VocationalSchool"
+          }
+        ],
+        "attributes": []
+      },
+      {
+        "name": "EMPLOYED_BY",
+        "description": "Indicates that a person is employed by an organization.",
+        "source_targets": [
+          {
+            "source": "ExpertAnalyst",
+            "target": "Organization"
+          },
+          {
+            "source": "ExpertAnalyst",
+            "target": "TechCompany"
+          },
+          {
+            "source": "Educator",
+            "target": "VocationalSchool"
+          },
+          {
+            "source": "Educator",
+            "target": "Organization"
+          },
+          {
+            "source": "Person",
+            "target": "Organization"
+          }
+        ],
+        "attributes": []
+      }
+    ]
+  },
+  "analysis_summary": "The text focuses on a student's technical achievement. The proposed entity types capture the protagonist (StudentProgrammer), their institution (VocationalSchool), and various stakeholders likely to engage in social media opinion simulation, including tech enthusiasts, media, companies, experts, educators, and government agencies, along with general fallback types for individuals and organizations. Relationship types reflect common social media interactions such as reporting, commenting, supporting, and recognizing achievements, crucial for simulating information propagation and reactions.",
+  "graph_id": "mirofish_696b328c87b94735",
+  "graph_build_task_id": "6acff84b-ee63-4bbc-b474-1af2a4e067bf",
+  "simulation_requirement": "Analisis pencapaian teknik Vito dalam menginstal sistem MiroFish-CLI ini di Android dan berikan saran untuk langkah selanjutnya.",
+  "chunk_size": 500,
+  "chunk_overlap": 50,
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "run_id": "run_b1ca2b65691f",
+  "status": "failed",
+  "project_name": "tugas",
+  "requirement": "Analisis pencapaian teknik Vito dalam menginstal sistem MiroFish-CLI ini di Android dan berikan saran untuk langkah selanjutnya",
+  "source_files": [
+    "/root/mirofish-cli/tugas.txt"
+  ],
+  "project_id": "proj_92a66095bd2b",
+  "graph_id": "mirofish_febbb7573d2c43da",
+  "simulation_id": "sim_9c45f5128d26",
+  "report_id": null,
+  "graph_build_task_id": "a0a535c9-ba34-4068-8f30-dfb90eda6de1",
+  "prepare_task_id": "02d73282-dca6-4399-9f55-e606360ab819",
+  "report_task_id": null,
+  "task_progress": 100,
+  "task_message": "Simulation is not ready, current status: failed. Please call the /prepare endpoint first",
+  "artifacts": {
+    "requirement": "input/requirement.txt",
+    "source_files_dir": "input/source_files",
+    "ontology": "input/ontology.json",
+    "analysis_summary": "input/analysis_summary.txt"
+  },
+  "created_at": "2026-04-11T17:57:39.896368",
+  "updated_at": "2026-04-11T17:58:34.889549",
+  "error": "Simulation is not ready, current status: failed. Please call the /prepare endpoint first"
+}

@@ -1,0 +1,87 @@
+{
+  "run_id": "run_7d1f73068633",
+  "project_id": "proj_0c34f01b7f01",
+  "graph_id": "mirofish_e64ea8ed0c2141ac",
+  "simulation_id": "sim_289267b9d08a",
+  "report_id": "report_9462b27b9727",
+  "node_count": 5,
+  "edge_count": 2,
+  "rounds": 1,
+  "total_actions": 8,
+  "top_agents": [
+    {
+      "agent_id": 4,
+      "agent_name": "Vito",
+      "total_actions": 4,
+      "twitter_actions": 2,
+      "reddit_actions": 2,
+      "action_types": {
+        "CREATE_POST": 4
+      },
+      "first_action_time": "2026-04-12T11:27:51.259999",
+      "last_action_time": "2026-04-12T11:27:52.097289"
+    },
+    {
+      "agent_id": 0,
+      "agent_name": "Kerinci",
+      "total_actions": 2,
+      "twitter_actions": 1,
+      "reddit_actions": 1,
+      "action_types": {
+        "CREATE_POST": 2
+      },
+      "first_action_time": "2026-04-12T11:27:51.262551",
+      "last_action_time": "2026-04-12T11:27:52.095327"
+    },
+    {
+      "agent_id": 1,
+      "agent_name": "MiroFish CLI",
+      "total_actions": 2,
+      "twitter_actions": 1,
+      "reddit_actions": 1,
+      "action_types": {
+        "CREATE_POST": 2
+      },
+      "first_action_time": "2026-04-12T11:27:51.268284",
+      "last_action_time": "2026-04-12T11:27:52.099226"
+    }
+  ],
+  "verdict": {
+    "prediction": "Vito’s successful installation will trigger rapid adoption of MiroFish‑CLI on Android in Indonesian secondary schools, driven by student evangelism and institutional support, leading to official guides and curriculum integration within the next few months.",
+    "confidence": 0.86,
+    "key_dynamics": [
+      "Student evangelism creates a replication feedback loop",
+      "School curriculum integration amplifies formal adoption",
+      "Vendor and platform co‑publishing of official guides",
+      "Emerging policy risk around rooted/virtualized environments",
+      "Community scaling via dedicated forums and labs"
+    ],
+    "signals": [
+      {
+        "signal": "Technical evangelism on social media",
+        "direction": "positive",
+        "strength": 0.92
+      },
+      {
+        "signal": "Institutional endorsement by Kerinci school",
+        "direction": "positive",
+        "strength": 0.88
+      },
+      {
+        "signal": "Policy risk from Ministry guidelines on rooting",
+        "direction": "negative",
+        "strength": 0.65
+      },
+      {
+        "signal": "Community scaling through subreddits/Discord",
+        "direction": "positive",
+        "strength": 0.81
+      },
+      {
+        "signal": "Security perception concerns about Proot‑Distro",
+        "direction": "negative",
+        "strength": 0.58
+      }
+    ]
+  }
+}

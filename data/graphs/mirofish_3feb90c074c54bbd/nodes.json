@@ -1,0 +1,22 @@
+[
+  {
+    "id": "d287d15a-5e0d-4458-8136-eac607f94bad",
+    "name": "Vito",
+    "label": "Programmer",
+    "summary": "An individual who successfully installed MiroFish CLI on Android using Termux and Proot-Distro.",
+    "facts": [],
+    "attributes": {},
+    "created_at": "2026-04-12T09:30:28.987427",
+    "updated_at": "2026-04-12T09:30:28.987466"
+  },
+  {
+    "id": "96f7e729-5a1d-407f-8c1a-a8eab8645ca3",
+    "name": "SMK Kerinci",
+    "label": "VocationalSchool",
+    "summary": "A vocational high school located in Kerinci.",
+    "facts": [],
+    "attributes": {},
+    "created_at": "2026-04-12T09:30:28.992386",
+    "updated_at": "2026-04-12T09:30:28.992420"
+  }
+]

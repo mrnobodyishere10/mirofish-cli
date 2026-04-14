@@ -1,0 +1,25 @@
+{
+  "run_id": "run_24450307864a",
+  "status": "failed",
+  "project_name": "tugas",
+  "requirement": "Analisis pencapaian teknik Vito dalam menginstal sistem MiroFish-CLI ini di Android dan berikan saran untuk langkah selanjutnya.",
+  "source_files": [
+    "/root/mirofish-cli/tugas.txt"
+  ],
+  "project_id": null,
+  "graph_id": null,
+  "simulation_id": null,
+  "report_id": null,
+  "graph_build_task_id": null,
+  "prepare_task_id": null,
+  "report_task_id": null,
+  "task_progress": 0,
+  "task_message": "Invalid JSON returned by LLM: This looks like a command-line flag, `--skip-git-repo-check`.\n\nIt means:\n\n*   **`--skip`**: Ignore or bypass a particular step or requirement.\n*   **`git-repo-check`**: A verification process that determines if the current directory (or a specified directory) is part of a Git repository.\n\n**In essence, `--skip-git-repo-check` tells a tool or script to bypass its usual check to ensure it's being run inside a Git repository.**\n\n**Why would you use this?**\n\nMany command-line tools, especially those",
+  "artifacts": {
+    "requirement": "input/requirement.txt",
+    "source_files_dir": "input/source_files"
+  },
+  "created_at": "2026-04-11T13:07:53.104716",
+  "updated_at": "2026-04-11T13:08:00.821310",
+  "error": "Invalid JSON returned by LLM: This looks like a command-line flag, `--skip-git-repo-check`.\n\nIt means:\n\n*   **`--skip`**: Ignore or bypass a particular step or requirement.\n*   **`git-repo-check`**: A verification process that determines if the current directory (or a specified directory) is part of a Git repository.\n\n**In essence, `--skip-git-repo-check` tells a tool or script to bypass its usual check to ensure it's being run inside a Git repository.**\n\n**Why would you use this?**\n\nMany command-line tools, especially those"
+}

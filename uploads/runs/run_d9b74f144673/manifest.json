@@ -1,0 +1,25 @@
+{
+  "run_id": "run_d9b74f144673",
+  "status": "created",
+  "project_name": "tugas",
+  "requirement": "Analisis pencapaian teknik Vito dalam menginstal sistem MiroFish-CLI ini di Android dan berikan saran untuk langkah selanjutnya",
+  "source_files": [
+    "/root/mirofish-cli/tugas.txt"
+  ],
+  "project_id": null,
+  "graph_id": null,
+  "simulation_id": null,
+  "report_id": null,
+  "graph_build_task_id": null,
+  "prepare_task_id": null,
+  "report_task_id": null,
+  "task_progress": 0,
+  "task_message": "",
+  "artifacts": {
+    "requirement": "input/requirement.txt",
+    "source_files_dir": "input/source_files"
+  },
+  "created_at": "2026-04-12T08:49:28.135196",
+  "updated_at": "2026-04-12T08:49:28.191785",
+  "error": null
+}

@@ -1,0 +1,13 @@
+{
+  "graph_id": "mirofish_e64ea8ed0c2141ac",
+  "node_count": 5,
+  "edge_count": 2,
+  "entity_type_counts": {
+    "Organization": 4,
+    "User": 1
+  },
+  "relationship_type_counts": {
+    "AFFILIATED_WITH": 1,
+    "REPRESENTS": 1
+  }
+}

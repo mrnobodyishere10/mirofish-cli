@@ -1,0 +1,22 @@
+[
+  {
+    "id": "6cc68e8d-79b8-4170-9a9a-509ac9108bb2",
+    "name": "Vito",
+    "label": "SoftwareDeveloper",
+    "summary": "Seorang programmer dari SMK Kerinci yang berhasil menginstal MiroFish CLI di Android menggunakan Termux dan Proot-Distro.",
+    "facts": [],
+    "attributes": {},
+    "created_at": "2026-04-12T10:27:01.048642",
+    "updated_at": "2026-04-12T10:27:01.048681"
+  },
+  {
+    "id": "655277bb-4e80-44ea-be1f-6edef22a9134",
+    "name": "SMK",
+    "label": "EducationalInstitution",
+    "summary": "Jenis sekolah menengah kejuruan yang menjadi latar belakang pendidikan Vito, berlokasi di Kerinci.",
+    "facts": [],
+    "attributes": {},
+    "created_at": "2026-04-12T10:27:01.053780",
+    "updated_at": "2026-04-12T10:27:01.053819"
+  }
+]

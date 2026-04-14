@@ -1,0 +1,22 @@
+{
+  "simulation_id": "sim_6ac313b362a2",
+  "project_id": "proj_64530b92da4f",
+  "graph_id": "mirofish_3feb90c074c54bbd",
+  "enable_twitter": true,
+  "enable_reddit": true,
+  "status": "stopped",
+  "entities_count": 2,
+  "profiles_count": 2,
+  "entity_types": [
+    "VocationalSchool",
+    "Programmer"
+  ],
+  "config_generated": true,
+  "config_reasoning": "Time config: This configuration is tailored for an analysis of a technical achievement by a vocational student. Total simulation hours are set to 48 to allow two full days for discussion and potential recommendations. Peak hours are extended to 7 PM - 11 PM (19-23) to reflect that students and programmers often engage more actively in technical discussions during evening hours after school/work. Off-peak, morning, and work hours follow typical daily patterns suitable for a student population and academic/technical discourse. | Event config: Topik-topik utama diambil dari entitas kunci dan teknologi yang terlibat. Arah narasi difokuskan pada analisis pencapaian dan rekomendasi langkah selanjutnya sesuai permintaan. Postingan awal dirancang untuk memperkenalkan pencapaian dari perspektif individu (Vito) dan institusi pendidikannya (SMK Kerinci) untuk membangun fondasi diskusi yang kuat, sekaligus memastikan poster_type sesuai dengan entitas yang tersedia. | Agent config: successfully generated 2 | Initial post assignment: 2 posts assigned to publishers",
+  "current_round": 0,
+  "twitter_status": "not_started",
+  "reddit_status": "not_started",
+  "created_at": "2026-04-12T09:30:29.349233",
+  "updated_at": "2026-04-12T09:38:45.100466",
+  "error": null
+}

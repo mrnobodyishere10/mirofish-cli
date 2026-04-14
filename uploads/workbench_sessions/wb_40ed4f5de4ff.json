@@ -1,0 +1,15 @@
+{
+  "session_id": "wb_40ed4f5de4ff",
+  "created_at": "2026-04-11T12:40:50.465232",
+  "updated_at": "2026-04-11T12:40:50.473774",
+  "project_id": "proj_c3ab670452ad",
+  "graph_id": null,
+  "simulation_id": null,
+  "report_id": null,
+  "metadata": {
+    "entrypoint": "cli.run",
+    "run_id": "run_c7a467183ba3",
+    "workflow": "foresight_workbench",
+    "phase": "ontology"
+  }
+}

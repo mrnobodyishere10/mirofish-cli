@@ -1,0 +1,375 @@
+{
+  "entity_types": [
+    {
+      "name": "Student",
+      "description": "An individual currently enrolled in an educational institution, such as a high school or university.",
+      "attributes": [
+        {
+          "name": "student_id",
+          "type": "text",
+          "description": "Unique identification number for the student."
+        },
+        {
+          "name": "enrollment_year",
+          "type": "text",
+          "description": "The year the student enrolled."
+        }
+      ],
+      "examples": [
+        "Vito",
+        "SMK student from Kerinci"
+      ]
+    },
+    {
+      "name": "VocationalSchool",
+      "description": "An institution providing vocational education, like a high school focusing on practical skills.",
+      "attributes": [
+        {
+          "name": "school_id",
+          "type": "text",
+          "description": "Unique identifier for the school."
+        },
+        {
+          "name": "location",
+          "type": "text",
+          "description": "Geographic location of the vocational school."
+        }
+      ],
+      "examples": [
+        "SMK Kerinci",
+        "SMK Telkom"
+      ]
+    },
+    {
+      "name": "Programmer",
+      "description": "An individual whose primary occupation or hobby involves writing and testing computer code.",
+      "attributes": [
+        {
+          "name": "programming_languages",
+          "type": "text",
+          "description": "List of programming languages proficient in."
+        },
+        {
+          "name": "specialization",
+          "type": "text",
+          "description": "Area of expertise, e.g., web development, mobile apps."
+        }
+      ],
+      "examples": [
+        "Vito (as a programmer)",
+        "Mobile App Developer"
+      ]
+    },
+    {
+      "name": "Educator",
+      "description": "A person who provides instruction or education, such as a teacher, lecturer, or instructor.",
+      "attributes": [
+        {
+          "name": "subject_taught",
+          "type": "text",
+          "description": "The primary subject or field taught by the educator."
+        },
+        {
+          "name": "institution_name",
+          "type": "text",
+          "description": "The name of the educational institution they work for."
+        }
+      ],
+      "examples": [
+        "Computer Science Teacher",
+        "SMK Instructor"
+      ]
+    },
+    {
+      "name": "TechCompany",
+      "description": "An organization that develops, manufactures, or distributes technology products or services.",
+      "attributes": [
+        {
+          "name": "company_name",
+          "type": "text",
+          "description": "Official name of the technology company."
+        },
+        {
+          "name": "main_product",
+          "type": "text",
+          "description": "The primary product or service offered by the company."
+        }
+      ],
+      "examples": [
+        "Google",
+        "Microsoft",
+        "MiroFish Inc. (Hypothetical)"
+      ]
+    },
+    {
+      "name": "MediaOutlet",
+      "description": "An organization that disseminates news and information to the public through various channels.",
+      "attributes": [
+        {
+          "name": "platform_type",
+          "type": "text",
+          "description": "Type of media platform (e.g., newspaper, TV, online blog)."
+        },
+        {
+          "name": "editorial_focus",
+          "type": "text",
+          "description": "Main area of news coverage (e.g., tech, local news, national)."
+        }
+      ],
+      "examples": [
+        "TechCrunch",
+        "Local News Kerinci"
+      ]
+    },
+    {
+      "name": "CommunityRepresentative",
+      "description": "An individual or official account representing a specific local community, region, or demographic...",
+      "attributes": [
+        {
+          "name": "represented_area",
+          "type": "text",
+          "description": "The geographical area or community they represent."
+        },
+        {
+          "name": "contact_info",
+          "type": "text",
+          "description": "Contact details for the representative or group."
+        }
+      ],
+      "examples": [
+        "Kerinci Local Government Official",
+        "Alumni Association Head"
+      ]
+    },
+    {
+      "name": "Influencer",
+      "description": "An individual with a significant social media following in a specific niche who can impact opinions.",
+      "attributes": [
+        {
+          "name": "platform_handle",
+          "type": "text",
+          "description": "Their primary social media handle or username."
+        },
+        {
+          "name": "follower_count",
+          "type": "text",
+          "description": "Approximate number of followers they have."
+        }
+      ],
+      "examples": [
+        "Tech Reviewer XYZ",
+        "Popular Education Vlogger"
+      ]
+    },
+    {
+      "name": "Person",
+      "description": "A fallback type for any individual person when more specific types do not apply.",
+      "attributes": [
+        {
+          "name": "full_name",
+          "type": "text",
+          "description": "The full name of the individual."
+        },
+        {
+          "name": "occupation",
+          "type": "text",
+          "description": "The general occupation or role of the person."
+        }
+      ],
+      "examples": [
+        "Random Netizen A",
+        "Parent B"
+      ]
+    },
+    {
+      "name": "Organization",
+      "description": "A fallback type for any organization or institution when more specific types do not apply.",
+      "attributes": [
+        {
+          "name": "legal_name",
+          "type": "text",
+          "description": "The official legal name of the organization."
+        },
+        {
+          "name": "org_type",
+          "type": "text",
+          "description": "General classification of the organization (e.g., NGO, club)."
+        }
+      ],
+      "examples": [
+        "Local Youth Club",
+        "Temporary Advocacy Group"
+      ]
+    }
+  ],
+  "edge_types": [
+    {
+      "name": "STUDIES_AT",
+      "description": "Indicates that a student is enrolled at an educational institution.",
+      "source_targets": [
+        {
+          "source": "Student",
+          "target": "VocationalSchool"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "name": "WORKS_AS",
+      "description": "Describes a person's primary professional role or occupation.",
+      "source_targets": [
+        {
+          "source": "Person",
+          "target": "Programmer"
+        },
+        {
+          "source": "Person",
+          "target": "Educator"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "name": "FOLLOWS",
+      "description": "Indicates one social media account subscribes to or tracks another's content.",
+      "source_targets": [
+        {
+          "source": "Person",
+          "target": "Person"
+        },
+        {
+          "source": "Student",
+          "target": "Programmer"
+        },
+        {
+          "source": "Programmer",
+          "target": "TechCompany"
+        },
+        {
+          "source": "Educator",
+          "target": "MediaOutlet"
+        },
+        {
+          "source": "Influencer",
+          "target": "Student"
+        },
+        {
+          "source": "MediaOutlet",
+          "target": "VocationalSchool"
+        },
+        {
+          "source": "Organization",
+          "target": "CommunityRepresentative"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "name": "MENTIONS",
+      "description": "One agent references another in their social media content or discussion.",
+      "source_targets": [
+        {
+          "source": "Person",
+          "target": "Student"
+        },
+        {
+          "source": "Programmer",
+          "target": "TechCompany"
+        },
+        {
+          "source": "MediaOutlet",
+          "target": "VocationalSchool"
+        },
+        {
+          "source": "VocationalSchool",
+          "target": "Student"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "name": "REPOSTS",
+      "description": "One agent shares content originally posted by another agent.",
+      "source_targets": [
+        {
+          "source": "Person",
+          "target": "MediaOutlet"
+        },
+        {
+          "source": "Influencer",
+          "target": "Student"
+        },
+        {
+          "source": "TechCompany",
+          "target": "Programmer"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "name": "PRAISES",
+      "description": "Expresses positive sentiment, commendation, or support towards another agent.",
+      "source_targets": [
+        {
+          "source": "Person",
+          "target": "Student"
+        },
+        {
+          "source": "Educator",
+          "target": "Student"
+        },
+        {
+          "source": "CommunityRepresentative",
+          "target": "Student"
+        },
+        {
+          "source": "TechCompany",
+          "target": "Programmer"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "name": "REPORTS_ON",
+      "description": "A media organization publishes news or analysis about an entity or event.",
+      "source_targets": [
+        {
+          "source": "MediaOutlet",
+          "target": "Student"
+        },
+        {
+          "source": "MediaOutlet",
+          "target": "VocationalSchool"
+        },
+        {
+          "source": "MediaOutlet",
+          "target": "Programmer"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "name": "AFFILIATED_WITH",
+      "description": "Indicates an association or connection between an individual and an organization or institution.",
+      "source_targets": [
+        {
+          "source": "Student",
+          "target": "VocationalSchool"
+        },
+        {
+          "source": "Programmer",
+          "target": "TechCompany"
+        },
+        {
+          "source": "Educator",
+          "target": "VocationalSchool"
+        },
+        {
+          "source": "CommunityRepresentative",
+          "target": "Organization"
+        }
+      ],
+      "attributes": []
+    }
+  ]
+}

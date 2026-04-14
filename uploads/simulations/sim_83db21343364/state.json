@@ -1,0 +1,21 @@
+{
+  "simulation_id": "sim_83db21343364",
+  "project_id": "proj_511ff709d669",
+  "graph_id": "mirofish_632696b9e6084c99",
+  "enable_twitter": true,
+  "enable_reddit": true,
+  "status": "stopped",
+  "entities_count": 1,
+  "profiles_count": 1,
+  "entity_types": [
+    "VocationalStudent"
+  ],
+  "config_generated": true,
+  "config_reasoning": "Time config: This configuration is tailored for a discussion around a vocational student's technical achievement. A 72-hour simulation allows for initial engagement, deeper analysis, and follow-up over several days. Peak hours are set in the evening (7 PM - 10 PM) as vocational students like Vito are typically most active on social media after their school or apprenticeship hours. Off-peak hours cover early morning when activity is minimal. Morning hours reflect gradual awakening and preparation for the day, while work hours (9 AM - 6 PM) represent periods of moderate activity during school or vocational training, consistent with a student's daily routine. | Event config: Hot topics dipilih untuk mencakup semua entitas dan teknologi kunci. Arah narasi difokuskan pada perayaan pencapaian Vito dan saran langkah selanjutnya, sesuai permintaan simulasi. Postingan awal dirancang untuk merayakan pencapaian Vito dan memicu diskusi, dengan semua poster_type diatur sebagai 'VocationalStudent' karena ini adalah satu-satunya tipe entitas yang tersedia. | Agent config: successfully generated 1 | Initial post assignment: 3 posts assigned to publishers",
+  "current_round": 0,
+  "twitter_status": "not_started",
+  "reddit_status": "not_started",
+  "created_at": "2026-04-11T14:43:49.930675",
+  "updated_at": "2026-04-11T17:51:43.831831",
+  "error": null
+}

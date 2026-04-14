@@ -1,0 +1,22 @@
+{
+  "simulation_id": "sim_01b70b1ed97d",
+  "project_id": "proj_ecdc3984958b",
+  "graph_id": "mirofish_22b67f88092d404d",
+  "enable_twitter": true,
+  "enable_reddit": true,
+  "status": "stopped",
+  "entities_count": 2,
+  "profiles_count": 2,
+  "entity_types": [
+    "EducationalInstitution",
+    "SoftwareDeveloper"
+  ],
+  "config_generated": true,
+  "config_reasoning": "Time config: The simulation concerns a technical achievement by Vito, an SMK student. The target audience includes students and tech enthusiasts. Activity patterns are adjusted to reflect typical student behavior, with peak engagement occurring in the late evening (8 PM - 11 PM) after school and daily routines. Moderate activity is expected during school/daytime hours and early evening. Off-peak hours are set for early morning. The simulation runs for 3 days (72 hours) to allow for initial discussion, detailed analysis, and follow-up suggestions. | Event config: Keywords extracted from the requirement and document; narrative focuses on technical analysis and future suggestions; posts assigned to appropriate entity types. | Agent config: successfully generated 2 | Initial post assignment: 2 posts assigned to publishers",
+  "current_round": 0,
+  "twitter_status": "not_started",
+  "reddit_status": "not_started",
+  "created_at": "2026-04-12T10:27:01.655829",
+  "updated_at": "2026-04-12T10:36:44.309754",
+  "error": null
+}

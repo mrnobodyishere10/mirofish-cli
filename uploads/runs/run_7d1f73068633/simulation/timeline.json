@@ -1,0 +1,19 @@
+[
+  {
+    "round_num": 0,
+    "twitter_actions": 4,
+    "reddit_actions": 4,
+    "total_actions": 8,
+    "active_agents_count": 3,
+    "active_agents": [
+      0,
+      1,
+      4
+    ],
+    "action_types": {
+      "CREATE_POST": 8
+    },
+    "first_action_time": "2026-04-12T11:27:51.259999",
+    "last_action_time": "2026-04-12T11:27:52.099226"
+  }
+]

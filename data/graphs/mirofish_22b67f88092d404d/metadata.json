@@ -1,0 +1,912 @@
+{
+  "graph_meta": {
+    "value": {
+      "graph_id": "mirofish_22b67f88092d404d",
+      "name": "tugas",
+      "description": "MiroFish Social Simulation Graph",
+      "created_at": "2026-04-12T10:26:33.560400"
+    },
+    "updated_at": "2026-04-12T10:26:33.560466"
+  },
+  "ontology": {
+    "value": {
+      "entity_types": [
+        {
+          "name": "Student",
+          "description": "An individual currently enrolled in an educational institution, like a high school or university.",
+          "attributes": [
+            {
+              "name": "full_name",
+              "type": "text",
+              "description": "The full name of the student."
+            },
+            {
+              "name": "student_id",
+              "type": "text",
+              "description": "Unique identifier for the student at their institution."
+            },
+            {
+              "name": "field_of_study",
+              "type": "text",
+              "description": "The area of study or major for the student."
+            }
+          ],
+          "examples": [
+            "Vito",
+            "High school student",
+            "University undergraduate"
+          ]
+        },
+        {
+          "name": "Educator",
+          "description": "An individual working in an educational capacity, such as a teacher or professor.",
+          "attributes": [
+            {
+              "name": "full_name",
+              "type": "text",
+              "description": "The full name of the educator."
+            },
+            {
+              "name": "title",
+              "type": "text",
+              "description": "The professional title of the educator (e.g., Teacher, Professor, Lecturer)."
+            },
+            {
+              "name": "subject_taught",
+              "type": "text",
+              "description": "The main subject or area taught by the educator."
+            }
+          ],
+          "examples": [
+            "SMK teacher",
+            "Computer science professor"
+          ]
+        },
+        {
+          "name": "SoftwareDeveloper",
+          "description": "An individual engaged in writing, testing, or maintaining software.",
+          "attributes": [
+            {
+              "name": "full_name",
+              "type": "text",
+              "description": "The full name of the software developer."
+            },
+            {
+              "name": "specialization",
+              "type": "text",
+              "description": "Their area of expertise (e.g., mobile development, backend)."
+            },
+            {
+              "name": "experience_years",
+              "type": "integer",
+              "description": "Number of years of professional experience."
+            }
+          ],
+          "examples": [
+            "MiroFish CLI developer",
+            "Android app developer"
+          ]
+        },
+        {
+          "name": "TechCompany",
+          "description": "A company or enterprise operating in the technology sector.",
+          "attributes": [
+            {
+              "name": "org_name",
+              "type": "text",
+              "description": "The official name of the tech company."
+            },
+            {
+              "name": "industry_sector",
+              "type": "text",
+              "description": "The specific sector of technology the company operates in."
+            },
+            {
+              "name": "location",
+              "type": "text",
+              "description": "The primary operational location or headquarters of the company."
+            }
+          ],
+          "examples": [
+            "Google",
+            "A software startup",
+            "Samsung"
+          ]
+        },
+        {
+          "name": "MediaOutlet",
+          "description": "An organization that publishes or broadcasts news and information.",
+          "attributes": [
+            {
+              "name": "org_name",
+              "type": "text",
+              "description": "The official name of the media outlet."
+            },
+            {
+              "name": "media_type",
+              "type": "text",
+              "description": "Type of media (e.g., Newspaper, TV Station, Online News)."
+            },
+            {
+              "name": "reach_audience",
+              "type": "text",
+              "description": "Estimated size or demographic of its audience."
+            }
+          ],
+          "examples": [
+            "Local newspaper",
+            "National TV station",
+            "Tech blog"
+          ]
+        },
+        {
+          "name": "GovernmentAgency",
+          "description": "A department or institution belonging to a government body.",
+          "attributes": [
+            {
+              "name": "org_name",
+              "type": "text",
+              "description": "The official name of the government agency."
+            },
+            {
+              "name": "jurisdiction",
+              "type": "text",
+              "description": "The geographical or administrative area of its authority."
+            },
+            {
+              "name": "mandate",
+              "type": "text",
+              "description": "Brief description of the agency's primary function or purpose."
+            }
+          ],
+          "examples": [
+            "Ministry of Education",
+            "Local government office"
+          ]
+        },
+        {
+          "name": "TechCommunityInfluencer",
+          "description": "An individual with significant influence or authority within the technology community.",
+          "attributes": [
+            {
+              "name": "full_name",
+              "type": "text",
+              "description": "The full name of the influencer."
+            },
+            {
+              "name": "platform_used",
+              "type": "text",
+              "description": "Primary social media platform where they exert influence."
+            },
+            {
+              "name": "follower_count_estimate",
+              "type": "integer",
+              "description": "Estimated number of followers or subscribers."
+            }
+          ],
+          "examples": [
+            "Popular tech YouTuber",
+            "Renowned tech blogger"
+          ]
+        },
+        {
+          "name": "EducationalInstitution",
+          "description": "An organization dedicated to education, such as schools, colleges, or universities.",
+          "attributes": [
+            {
+              "name": "org_name",
+              "type": "text",
+              "description": "The official name of the educational institution."
+            },
+            {
+              "name": "institution_type",
+              "type": "text",
+              "description": "Classification (e.g., 'Vocational High School', 'University')."
+            },
+            {
+              "name": "location_city",
+              "type": "text",
+              "description": "The city where the institution is primarily located."
+            }
+          ],
+          "examples": [
+            "SMK Kerinci",
+            "University of Indonesia",
+            "Tech Academy"
+          ]
+        },
+        {
+          "name": "Person",
+          "description": "A fallback type for any individual person not covered by more specific types.",
+          "attributes": [
+            {
+              "name": "full_name",
+              "type": "text",
+              "description": "The full name of the person."
+            },
+            {
+              "name": "occupational_role",
+              "type": "text",
+              "description": "General description of their occupation or role."
+            }
+          ],
+          "examples": [
+            "Public opinion leader",
+            "Random netizen",
+            "Passerby",
+            "Unspecified citizen"
+          ]
+        },
+        {
+          "name": "Organization",
+          "description": "A fallback type for any organization or institution not covered by more specific types.",
+          "attributes": [
+            {
+              "name": "org_name",
+              "type": "text",
+              "description": "The official name of the organization."
+            },
+            {
+              "name": "org_type",
+              "type": "text",
+              "description": "General classification of the organization (e.g., NGO, local club)."
+            }
+          ],
+          "examples": [
+            "Local hobby group",
+            "Small non-profit",
+            "Temporary committee"
+          ]
+        }
+      ],
+      "edge_types": [
+        {
+          "name": "POSTS_ABOUT",
+          "description": "An agent publishes content (e.g., a tweet, an article) about another entity or an event.",
+          "source_targets": [
+            {
+              "source": "Student",
+              "target": "Person"
+            },
+            {
+              "source": "Student",
+              "target": "Organization"
+            },
+            {
+              "source": "Educator",
+              "target": "Person"
+            },
+            {
+              "source": "Educator",
+              "target": "Organization"
+            },
+            {
+              "source": "SoftwareDeveloper",
+              "target": "Person"
+            },
+            {
+              "source": "SoftwareDeveloper",
+              "target": "Organization"
+            },
+            {
+              "source": "TechCompany",
+              "target": "Person"
+            },
+            {
+              "source": "TechCompany",
+              "target": "Organization"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Person"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Organization"
+            },
+            {
+              "source": "GovernmentAgency",
+              "target": "Person"
+            },
+            {
+              "source": "GovernmentAgency",
+              "target": "Organization"
+            },
+            {
+              "source": "TechCommunityInfluencer",
+              "target": "Person"
+            },
+            {
+              "source": "TechCommunityInfluencer",
+              "target": "Organization"
+            },
+            {
+              "source": "Person",
+              "target": "Person"
+            },
+            {
+              "source": "Person",
+              "target": "Organization"
+            },
+            {
+              "source": "Organization",
+              "target": "Person"
+            },
+            {
+              "source": "Organization",
+              "target": "Organization"
+            },
+            {
+              "source": "Student",
+              "target": "EducationalInstitution"
+            },
+            {
+              "source": "Educator",
+              "target": "EducationalInstitution"
+            },
+            {
+              "source": "SoftwareDeveloper",
+              "target": "TechCompany"
+            },
+            {
+              "source": "TechCommunityInfluencer",
+              "target": "TechCompany"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "content_summary",
+              "type": "text",
+              "description": "A brief summary of the post's content."
+            },
+            {
+              "name": "timestamp_posted",
+              "type": "text",
+              "description": "The timestamp when the content was posted."
+            }
+          ]
+        },
+        {
+          "name": "REPORTS_ON",
+          "description": "A media organization publishes news or analysis about a person or organization.",
+          "source_targets": [
+            {
+              "source": "MediaOutlet",
+              "target": "Student"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Educator"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "SoftwareDeveloper"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "TechCompany"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "GovernmentAgency"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "TechCommunityInfluencer"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "EducationalInstitution"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Person"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Organization"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "article_headline",
+              "type": "text",
+              "description": "The headline of the published report."
+            },
+            {
+              "name": "publication_date",
+              "type": "text",
+              "description": "The date the report was published."
+            }
+          ]
+        },
+        {
+          "name": "COMMENTS_ON",
+          "description": "An agent provides a public comment or response to another agent's social media content.",
+          "source_targets": [
+            {
+              "source": "Student",
+              "target": "Person"
+            },
+            {
+              "source": "Student",
+              "target": "Organization"
+            },
+            {
+              "source": "Educator",
+              "target": "Person"
+            },
+            {
+              "source": "Educator",
+              "target": "Organization"
+            },
+            {
+              "source": "SoftwareDeveloper",
+              "target": "Person"
+            },
+            {
+              "source": "SoftwareDeveloper",
+              "target": "Organization"
+            },
+            {
+              "source": "TechCompany",
+              "target": "Person"
+            },
+            {
+              "source": "TechCompany",
+              "target": "Organization"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Person"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Organization"
+            },
+            {
+              "source": "GovernmentAgency",
+              "target": "Person"
+            },
+            {
+              "source": "GovernmentAgency",
+              "target": "Organization"
+            },
+            {
+              "source": "TechCommunityInfluencer",
+              "target": "Person"
+            },
+            {
+              "source": "TechCommunityInfluencer",
+              "target": "Organization"
+            },
+            {
+              "source": "Person",
+              "target": "Person"
+            },
+            {
+              "source": "Person",
+              "target": "Organization"
+            },
+            {
+              "source": "Organization",
+              "target": "Person"
+            },
+            {
+              "source": "Organization",
+              "target": "Organization"
+            },
+            {
+              "source": "Student",
+              "target": "EducationalInstitution"
+            },
+            {
+              "source": "Educator",
+              "target": "EducationalInstitution"
+            },
+            {
+              "source": "SoftwareDeveloper",
+              "target": "TechCompany"
+            },
+            {
+              "source": "TechCommunityInfluencer",
+              "target": "TechCompany"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "comment_text",
+              "type": "text",
+              "description": "The actual text of the comment."
+            },
+            {
+              "name": "sentiment_score",
+              "type": "float",
+              "description": "A numerical score indicating the sentiment of the comment."
+            }
+          ]
+        },
+        {
+          "name": "REPOSTS",
+          "description": "An agent shares content originally posted by another agent, amplifying its reach.",
+          "source_targets": [
+            {
+              "source": "Student",
+              "target": "Person"
+            },
+            {
+              "source": "Student",
+              "target": "Organization"
+            },
+            {
+              "source": "Educator",
+              "target": "Person"
+            },
+            {
+              "source": "Educator",
+              "target": "Organization"
+            },
+            {
+              "source": "SoftwareDeveloper",
+              "target": "Person"
+            },
+            {
+              "source": "SoftwareDeveloper",
+              "target": "Organization"
+            },
+            {
+              "source": "TechCompany",
+              "target": "Person"
+            },
+            {
+              "source": "TechCompany",
+              "target": "Organization"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Person"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Organization"
+            },
+            {
+              "source": "GovernmentAgency",
+              "target": "Person"
+            },
+            {
+              "source": "GovernmentAgency",
+              "target": "Organization"
+            },
+            {
+              "source": "TechCommunityInfluencer",
+              "target": "Person"
+            },
+            {
+              "source": "TechCommunityInfluencer",
+              "target": "Organization"
+            },
+            {
+              "source": "Person",
+              "target": "Person"
+            },
+            {
+              "source": "Person",
+              "target": "Organization"
+            },
+            {
+              "source": "Organization",
+              "target": "Person"
+            },
+            {
+              "source": "Organization",
+              "target": "Organization"
+            },
+            {
+              "source": "Student",
+              "target": "EducationalInstitution"
+            },
+            {
+              "source": "Educator",
+              "target": "EducationalInstitution"
+            },
+            {
+              "source": "SoftwareDeveloper",
+              "target": "TechCompany"
+            },
+            {
+              "source": "TechCommunityInfluencer",
+              "target": "TechCompany"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "repost_timestamp",
+              "type": "text",
+              "description": "The timestamp when the content was reposted."
+            }
+          ]
+        },
+        {
+          "name": "STUDIES_AT",
+          "description": "A student is enrolled in or attends an educational institution.",
+          "source_targets": [
+            {
+              "source": "Student",
+              "target": "EducationalInstitution"
+            },
+            {
+              "source": "Student",
+              "target": "Organization"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "WORKS_FOR",
+          "description": "An individual is employed by or affiliated with an organization.",
+          "source_targets": [
+            {
+              "source": "Educator",
+              "target": "EducationalInstitution"
+            },
+            {
+              "source": "Educator",
+              "target": "Organization"
+            },
+            {
+              "source": "SoftwareDeveloper",
+              "target": "TechCompany"
+            },
+            {
+              "source": "SoftwareDeveloper",
+              "target": "Organization"
+            },
+            {
+              "source": "TechCommunityInfluencer",
+              "target": "TechCompany"
+            },
+            {
+              "source": "TechCommunityInfluencer",
+              "target": "Organization"
+            },
+            {
+              "source": "Person",
+              "target": "TechCompany"
+            },
+            {
+              "source": "Person",
+              "target": "GovernmentAgency"
+            },
+            {
+              "source": "Person",
+              "target": "MediaOutlet"
+            },
+            {
+              "source": "Person",
+              "target": "EducationalInstitution"
+            },
+            {
+              "source": "Person",
+              "target": "Organization"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "position_title",
+              "type": "text",
+              "description": "The job title or role held within the organization."
+            },
+            {
+              "name": "start_date",
+              "type": "text",
+              "description": "The date when the employment or affiliation began."
+            }
+          ]
+        },
+        {
+          "name": "FOLLOWS",
+          "description": "An agent is a follower of another agent on a social media platform.",
+          "source_targets": [
+            {
+              "source": "Student",
+              "target": "Person"
+            },
+            {
+              "source": "Student",
+              "target": "Organization"
+            },
+            {
+              "source": "Educator",
+              "target": "Person"
+            },
+            {
+              "source": "Educator",
+              "target": "Organization"
+            },
+            {
+              "source": "SoftwareDeveloper",
+              "target": "Person"
+            },
+            {
+              "source": "SoftwareDeveloper",
+              "target": "Organization"
+            },
+            {
+              "source": "TechCompany",
+              "target": "Person"
+            },
+            {
+              "source": "TechCompany",
+              "target": "Organization"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Person"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Organization"
+            },
+            {
+              "source": "GovernmentAgency",
+              "target": "Person"
+            },
+            {
+              "source": "GovernmentAgency",
+              "target": "Organization"
+            },
+            {
+              "source": "TechCommunityInfluencer",
+              "target": "Person"
+            },
+            {
+              "source": "TechCommunityInfluencer",
+              "target": "Organization"
+            },
+            {
+              "source": "Person",
+              "target": "Person"
+            },
+            {
+              "source": "Person",
+              "target": "Organization"
+            },
+            {
+              "source": "Organization",
+              "target": "Person"
+            },
+            {
+              "source": "Organization",
+              "target": "Organization"
+            },
+            {
+              "source": "Student",
+              "target": "EducationalInstitution"
+            },
+            {
+              "source": "Educator",
+              "target": "EducationalInstitution"
+            },
+            {
+              "source": "SoftwareDeveloper",
+              "target": "TechCompany"
+            },
+            {
+              "source": "TechCommunityInfluencer",
+              "target": "TechCompany"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "EXPRESSES_OPINION_ABOUT",
+          "description": "An agent publicly states their opinion or view regarding another agent or an event.",
+          "source_targets": [
+            {
+              "source": "Student",
+              "target": "Person"
+            },
+            {
+              "source": "Student",
+              "target": "Organization"
+            },
+            {
+              "source": "Educator",
+              "target": "Person"
+            },
+            {
+              "source": "Educator",
+              "target": "Organization"
+            },
+            {
+              "source": "SoftwareDeveloper",
+              "target": "Person"
+            },
+            {
+              "source": "SoftwareDeveloper",
+              "target": "Organization"
+            },
+            {
+              "source": "TechCompany",
+              "target": "Person"
+            },
+            {
+              "source": "TechCompany",
+              "target": "Organization"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Person"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Organization"
+            },
+            {
+              "source": "GovernmentAgency",
+              "target": "Person"
+            },
+            {
+              "source": "GovernmentAgency",
+              "target": "Organization"
+            },
+            {
+              "source": "TechCommunityInfluencer",
+              "target": "Person"
+            },
+            {
+              "source": "TechCommunityInfluencer",
+              "target": "Organization"
+            },
+            {
+              "source": "Person",
+              "target": "Person"
+            },
+            {
+              "source": "Person",
+              "target": "Organization"
+            },
+            {
+              "source": "Organization",
+              "target": "Person"
+            },
+            {
+              "source": "Organization",
+              "target": "Organization"
+            },
+            {
+              "source": "Student",
+              "target": "EducationalInstitution"
+            },
+            {
+              "source": "Educator",
+              "target": "EducationalInstitution"
+            },
+            {
+              "source": "SoftwareDeveloper",
+              "target": "TechCompany"
+            },
+            {
+              "source": "TechCommunityInfluencer",
+              "target": "TechCompany"
+            }
+          ],
+          "attributes": [
+            {
+              "name": "opinion_sentiment",
+              "type": "text",
+              "description": "The overall sentiment of the opinion (e.g., 'positive', 'negative', 'neutral')."
+            },
+            {
+              "name": "opinion_details",
+              "type": "text",
+              "description": "A brief textual summary of the expressed opinion."
+            }
+          ]
+        }
+      ]
+    },
+    "updated_at": "2026-04-12T10:26:33.593524"
+  }
+}

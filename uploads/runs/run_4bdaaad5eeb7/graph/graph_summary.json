@@ -1,0 +1,10 @@
+{
+  "graph_id": "mirofish_3feb90c074c54bbd",
+  "node_count": 2,
+  "edge_count": 0,
+  "entity_type_counts": {
+    "VocationalSchool": 1,
+    "Programmer": 1
+  },
+  "relationship_type_counts": {}
+}

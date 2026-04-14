@@ -1,0 +1,23 @@
+{
+  "task_id": "b2830d8f-dc56-49c5-97fd-a58d1146c35c",
+  "task_type": "report_generate",
+  "status": "completed",
+  "created_at": "2026-04-12T11:27:55.547945",
+  "updated_at": "2026-04-12T11:39:07.698658",
+  "progress": 100,
+  "message": "Task completed",
+  "progress_detail": {},
+  "result": {
+    "report_id": "report_9462b27b9727",
+    "simulation_id": "sim_289267b9d08a",
+    "status": "completed",
+    "session_id": "wb_7b33412d2ba8"
+  },
+  "error": null,
+  "metadata": {
+    "simulation_id": "sim_289267b9d08a",
+    "graph_id": "mirofish_e64ea8ed0c2141ac",
+    "report_id": "report_9462b27b9727",
+    "session_id": "wb_7b33412d2ba8"
+  }
+}

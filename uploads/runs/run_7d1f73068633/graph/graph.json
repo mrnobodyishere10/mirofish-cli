@@ -1,0 +1,112 @@
+{
+  "graph_id": "mirofish_e64ea8ed0c2141ac",
+  "nodes": [
+    {
+      "uuid": "7736c606-58d4-4e1b-b61d-786f15d40d41",
+      "name": "Kerinci",
+      "labels": [
+        "Entity",
+        "Organization"
+      ],
+      "summary": "An organization or institution where Vito studies",
+      "attributes": {},
+      "facts": [],
+      "created_at": "2026-04-12T11:23:22.214753",
+      "updated_at": "2026-04-12T11:23:22.214795"
+    },
+    {
+      "uuid": "046403a7-eb50-4c04-af26-fcd2f0d319c1",
+      "name": "MiroFish CLI",
+      "labels": [
+        "Entity",
+        "Organization"
+      ],
+      "summary": "A company or institution that develops MiroFish CLI",
+      "attributes": {},
+      "facts": [],
+      "created_at": "2026-04-12T11:23:22.221637",
+      "updated_at": "2026-04-12T11:23:22.221677"
+    },
+    {
+      "uuid": "fc592a11-51d6-48d5-80a1-f5f6d34ad1de",
+      "name": "Proot-Distro",
+      "labels": [
+        "Entity",
+        "Organization"
+      ],
+      "summary": "A company or institution that develops Proot-Distro",
+      "attributes": {},
+      "facts": [],
+      "created_at": "2026-04-12T11:23:22.236913",
+      "updated_at": "2026-04-12T11:23:22.236958"
+    },
+    {
+      "uuid": "9c8d1460-78f2-40b4-b8db-3e2011e19e01",
+      "name": "Termux",
+      "labels": [
+        "Entity",
+        "Organization"
+      ],
+      "summary": "A company or institution that develops Termux",
+      "attributes": {},
+      "facts": [],
+      "created_at": "2026-04-12T11:23:22.228188",
+      "updated_at": "2026-04-12T11:23:22.228243"
+    },
+    {
+      "uuid": "de3b2dcf-aada-40bb-9d44-efde4a29701f",
+      "name": "Vito",
+      "labels": [
+        "Entity",
+        "User"
+      ],
+      "summary": "A social media user who is also a programmer from SMK Kerinci",
+      "attributes": {},
+      "facts": [],
+      "created_at": "2026-04-12T11:23:22.209587",
+      "updated_at": "2026-04-12T11:23:22.209630"
+    }
+  ],
+  "edges": [
+    {
+      "uuid": "938c5d0a-6327-41a0-b000-73f4e34caf16",
+      "name": "AFFILIATED_WITH",
+      "fact": "Vito is affiliated with Kerinci, an institution where he studies",
+      "fact_type": "AFFILIATED_WITH",
+      "source_node_uuid": "de3b2dcf-aada-40bb-9d44-efde4a29701f",
+      "target_node_uuid": "7736c606-58d4-4e1b-b61d-786f15d40d41",
+      "attributes": {},
+      "weight": 1.0,
+      "created_at": "2026-04-12T11:23:22.244829",
+      "valid_at": null,
+      "invalid_at": null,
+      "expired_at": null,
+      "episodes": [
+        "782e37cc-da73-48f9-972b-75347784d6e2"
+      ],
+      "source_node_name": "Vito",
+      "target_node_name": "Kerinci"
+    },
+    {
+      "uuid": "dae584e8-cc81-4b55-8f69-cc9a9e63d3d8",
+      "name": "REPRESENTS",
+      "fact": "Vito may represent MiroFish CLI, the company or institution that develops MiroFish CLI",
+      "fact_type": "REPRESENTS",
+      "source_node_uuid": "de3b2dcf-aada-40bb-9d44-efde4a29701f",
+      "target_node_uuid": "046403a7-eb50-4c04-af26-fcd2f0d319c1",
+      "attributes": {},
+      "weight": 1.0,
+      "created_at": "2026-04-12T11:23:22.254484",
+      "valid_at": null,
+      "invalid_at": null,
+      "expired_at": null,
+      "episodes": [
+        "782e37cc-da73-48f9-972b-75347784d6e2"
+      ],
+      "source_node_name": "Vito",
+      "target_node_name": "MiroFish CLI"
+    }
+  ],
+  "node_count": 5,
+  "edge_count": 2
+}

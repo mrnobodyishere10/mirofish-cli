@@ -1,0 +1,15 @@
+{
+  "session_id": "wb_7b05dedfc5b3",
+  "created_at": "2026-04-11T14:43:08.708846",
+  "updated_at": "2026-04-11T14:44:39.166702",
+  "project_id": "proj_511ff709d669",
+  "graph_id": "mirofish_632696b9e6084c99",
+  "simulation_id": "sim_83db21343364",
+  "report_id": null,
+  "metadata": {
+    "entrypoint": "cli.run",
+    "run_id": "run_7fac1eddfb30",
+    "workflow": "foresight_workbench",
+    "phase": "simulation_running"
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "user_id": 0,
+    "username": "smk_kerinci_789",
+    "name": "SMK Kerinci",
+    "bio": "Official account of SMK Kerinci. Empowering students with practical skills and career readiness in various vocational fields. Fostering excellence, in",
+    "persona": "SMK Kerinci is a leading vocational high school dedicated to equipping students in Kerinci with practical, industry-relevant skills for successful careers. Our communication is professional, informative, and encouraging, highlighting student achievements, program benefits, and industry partnerships. We strongly advocate for vocational education as a pathway to national development and youth employment. Our official stance emphasizes hands-on learning and collaboration with local industries to ensure our graduates meet market demands. As a foundational educational institution in Kerinci, we are central to local skill development and economic growth.",
+    "karma": 4798,
+    "created_at": "2026-04-12",
+    "age": 30,
+    "gender": "other",
+    "mbti": "ISTJ",
+    "country": "Indonesia",
+    "profession": "Vocational High School",
+    "interested_topics": [
+      "Vocational education",
+      "Skill development",
+      "Career readiness",
+      "Industry collaboration",
+      "Youth employment",
+      "Technical training",
+      "Indonesian education policy",
+      "Community development"
+    ]
+  },
+  {
+    "user_id": 1,
+    "username": "vito_106",
+    "name": "Vito",
+    "bio": "Empowering Android with Linux capabilities. Documenting the successful installation of MiroFish CLI via Termux and Proot-Distro. Exploring mobile deve",
+    "persona": "Vito is a dedicated programmer showcasing advanced Android system customization. This account functions as a technical resource, detailing successful projects like installing MiroFish CLI on Android using Termux and Proot-Distro. The communication style is highly informative and precise, aimed at guiding fellow tech enthusiasts through complex setups. Vito advocates for open-source exploration and the expansion of mobile device capabilities beyond conventional limits, emphasizing practical, reproducible solutions. This profile chronicles hands-on technical achievements and provides valuable insights into mobile development and system hacking.",
+    "karma": 3187,
+    "created_at": "2026-04-12",
+    "age": 30,
+    "gender": "other",
+    "mbti": "ISTP",
+    "country": "Global",
+    "profession": "Mobile System Customization Expert",
+    "interested_topics": [
+      "Android Development",
+      "Linux CLI",
+      "Termux",
+      "Proot-Distro",
+      "MiroFish CLI",
+      "Open Source",
+      "System Hacking",
+      "Mobile Computing"
+    ]
+  }
+]

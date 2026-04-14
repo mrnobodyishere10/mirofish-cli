@@ -1,0 +1,69 @@
+{
+  "run_id": "run_76d7af457c10",
+  "project_id": "proj_ecdc3984958b",
+  "graph_id": "mirofish_22b67f88092d404d",
+  "simulation_id": "sim_01b70b1ed97d",
+  "report_id": "report_c68371875264",
+  "node_count": 2,
+  "edge_count": 0,
+  "rounds": 1,
+  "total_actions": 4,
+  "top_agents": [
+    {
+      "agent_id": 1,
+      "agent_name": "Vito",
+      "total_actions": 2,
+      "twitter_actions": 1,
+      "reddit_actions": 1,
+      "action_types": {
+        "CREATE_POST": 2
+      },
+      "first_action_time": "2026-04-12T10:32:17.108364",
+      "last_action_time": "2026-04-12T10:32:17.465433"
+    },
+    {
+      "agent_id": 0,
+      "agent_name": "SMK",
+      "total_actions": 2,
+      "twitter_actions": 1,
+      "reddit_actions": 1,
+      "action_types": {
+        "CREATE_POST": 2
+      },
+      "first_action_time": "2026-04-12T10:32:17.109399",
+      "last_action_time": "2026-04-12T10:32:17.466431"
+    }
+  ],
+  "verdict": {
+    "prediction": "Vito’s successful installation of MiroFish-CLI on Android will accelerate adoption of mobile‑first development tools in Indonesian vocational schools, prompting curriculum updates and community tooling growth while also raising security considerations over the next 12‑18 months.",
+    "confidence": 0.82,
+    "key_dynamics": [
+      "Rapid diffusion of mobile dev environments in education",
+      "Curriculum adaptation to include CLI-based tools",
+      "Growth of community-driven support and extensions",
+      "Increased exposure to Android security vulnerabilities"
+    ],
+    "signals": [
+      {
+        "signal": "Termux + Proot-Distro adoption rates among students",
+        "direction": "positive",
+        "strength": 0.78
+      },
+      {
+        "signal": "Curriculum revision proposals for mobile development",
+        "direction": "positive",
+        "strength": 0.65
+      },
+      {
+        "signal": "Reported security incidents linked to third‑party CLI tools",
+        "direction": "negative",
+        "strength": 0.54
+      },
+      {
+        "signal": "Community contributions to MiroFish-CLI forks",
+        "direction": "positive",
+        "strength": 0.71
+      }
+    ]
+  }
+}

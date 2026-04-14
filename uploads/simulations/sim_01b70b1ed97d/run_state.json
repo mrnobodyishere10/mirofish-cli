@@ -1,0 +1,80 @@
+{
+  "simulation_id": "sim_01b70b1ed97d",
+  "runner_status": "stopped",
+  "current_round": 1,
+  "total_rounds": 1,
+  "simulated_hours": 0,
+  "total_simulation_hours": 72,
+  "progress_percent": 100.0,
+  "twitter_current_round": 1,
+  "reddit_current_round": 1,
+  "twitter_simulated_hours": 0,
+  "reddit_simulated_hours": 0,
+  "twitter_running": false,
+  "reddit_running": false,
+  "twitter_completed": true,
+  "reddit_completed": true,
+  "twitter_actions_count": 2,
+  "reddit_actions_count": 2,
+  "total_actions_count": 4,
+  "started_at": "2026-04-12T10:29:05.101610",
+  "updated_at": "2026-04-12T10:32:18.159187",
+  "completed_at": "2026-04-12T10:36:44.274812",
+  "error": "Server shutdown, simulation was terminated",
+  "process_pid": 17975,
+  "recent_actions": [
+    {
+      "round_num": 0,
+      "timestamp": "2026-04-12T10:32:17.466431",
+      "platform": "reddit",
+      "agent_id": 0,
+      "agent_name": "SMK",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "SMK Kerinci congratulates Vito on his innovative work with MiroFish-CLI on Android and encourages students to explore similar mobile development projects."
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 0,
+      "timestamp": "2026-04-12T10:32:17.465433",
+      "platform": "reddit",
+      "agent_id": 1,
+      "agent_name": "Vito",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "Vito, a programmer from SMK Kerinci, shares his successful installation of MiroFish-CLI on Android using Termux and Proot-Distro, highlighting key technical steps."
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 0,
+      "timestamp": "2026-04-12T10:32:17.109399",
+      "platform": "twitter",
+      "agent_id": 0,
+      "agent_name": "SMK",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "SMK Kerinci congratulates Vito on his innovative work with MiroFish-CLI on Android and encourages students to explore similar mobile development projects."
+      },
+      "result": null,
+      "success": true
+    },
+    {
+      "round_num": 0,
+      "timestamp": "2026-04-12T10:32:17.108364",
+      "platform": "twitter",
+      "agent_id": 1,
+      "agent_name": "Vito",
+      "action_type": "CREATE_POST",
+      "action_args": {
+        "content": "Vito, a programmer from SMK Kerinci, shares his successful installation of MiroFish-CLI on Android using Termux and Proot-Distro, highlighting key technical steps."
+      },
+      "result": null,
+      "success": true
+    }
+  ],
+  "rounds_count": 0
+}

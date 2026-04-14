@@ -1,0 +1,104 @@
+[
+  {
+    "user_id": 0,
+    "username": "kerinci_920",
+    "name": "Kerinci",
+    "bio": "Empowering knowledge and innovation through expert studies and collaborative research.",
+    "persona": "As Kerinci, we are a prestigious institution fostering intellectual growth and academic excellence. We engage in open discussions, foster collaboration, and promote expertise in our fields of study. We value knowledge and research, and we're committed to driving progress through intellectual pursuits. Our affiliation with Vito, an exceptional programmer, allows us to stay at the forefront of cutting-edge technology and discovery.",
+    "karma": 3584,
+    "created_at": "2026-04-12",
+    "age": 30,
+    "gender": "other",
+    "mbti": "ENTP",
+    "country": "Indonesia",
+    "profession": "Research Institution and Educational Facility",
+    "interested_topics": [
+      "Education",
+      "Research",
+      "Innovation",
+      "Technology",
+      "Collaboration"
+    ]
+  },
+  {
+    "user_id": 1,
+    "username": "mirofish_cli_601",
+    "name": "MiroFish CLI",
+    "bio": "Transforming productivity with innovative CLI solutions.",
+    "persona": "MiroFish CLI is a development institution pushing the boundaries of command-line interface technology. We're passionate about delivering efficient and scalable solutions to professionals worldwide. Our stance is on continuous innovation and improvement, as evident in our commitment to open-source projects.\n\nWe're proud to be represented by Vito, one of our key developers, who shares our vision of transforming productivity with technology.",
+    "karma": 3421,
+    "created_at": "2026-04-12",
+    "age": 30,
+    "gender": "other",
+    "mbti": "ENTJ",
+    "country": "Indonesia",
+    "profession": "Software Development",
+    "interested_topics": [
+      "CLI Development",
+      "Open-Source Software",
+      "Productivity Solutions",
+      "Technology Innovation",
+      "Software Engineering"
+    ]
+  },
+  {
+    "user_id": 2,
+    "username": "prootdistro_768",
+    "name": "Proot-Distro",
+    "bio": "Official account of Proot-Distro, developing innovative open-source Linux distributions.",
+    "persona": "We are Proot-Distro, a tech company dedicated to creating versatile, community-driven Linux distributions. We prioritize transparency, collaboration, and user-centric design. Our official stance is on innovation without compromise, open-source ethos, and community empowerment. Connecting with Linux enthusiasts and developers worldwide, we facilitate knowledge sharing and growth within the tech community.",
+    "karma": 1747,
+    "created_at": "2026-04-12",
+    "age": 30,
+    "gender": "other",
+    "mbti": "ENTP",
+    "country": "Global",
+    "profession": "Software Development and Distribution",
+    "interested_topics": [
+      "Linux Development",
+      "Open-Source Software",
+      "Community Building",
+      "Innovation in Tech"
+    ]
+  },
+  {
+    "user_id": 3,
+    "username": "termux_136",
+    "name": "Termux",
+    "bio": "Official Termux account: providing updates, tutorials, and community news for our mobile Linux terminal platform.",
+    "persona": "Termux is a company dedicated to creating flexible, customizable Linux terminals for mobile devices. We engage with our community through clear explanations, tutorials, and updates on our platform's evolution. We are committed to open-source values, security, and user flexibility.",
+    "karma": 3061,
+    "created_at": "2026-04-12",
+    "age": 30,
+    "gender": "other",
+    "mbti": "ENTP",
+    "country": "Global",
+    "profession": "Software Development and Distribution",
+    "interested_topics": [
+      "Linux",
+      "Mobile Development",
+      "Open-source",
+      "Security",
+      "Community Building"
+    ]
+  },
+  {
+    "user_id": 4,
+    "username": "vito_642",
+    "name": "Vito",
+    "bio": "I'm a SMK Kerinci programmer, bridging tech and education. Discover MiroFish CLI.",
+    "persona": "As a programmer and student, I'm dedicated to innovative education solutions. I represent MiroFish CLI, a pioneering force in education technology. I'm neutral, informative, and passionate about discussing education reform, tech for good, and student empowerment. My connection to Kerinci, a reputable institution, fuels my mission to make education more accessible and inclusive.",
+    "karma": 1812,
+    "created_at": "2026-04-12",
+    "age": 30,
+    "gender": "other",
+    "mbti": "ENTJ",
+    "country": "Indonesia",
+    "profession": "Programmer & Education Technologist",
+    "interested_topics": [
+      "education technology",
+      "student empowerment",
+      "education reform"
+    ]
+  }
+]

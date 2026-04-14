@@ -1,0 +1,22 @@
+{
+  "project_id": "proj_330e9272b843",
+  "name": "tugas",
+  "status": "created",
+  "created_at": "2026-04-11T12:36:08.588024",
+  "updated_at": "2026-04-11T12:36:17.063425",
+  "files": [
+    {
+      "filename": "tugas.txt",
+      "size": 156
+    }
+  ],
+  "total_text_length": 175,
+  "ontology": null,
+  "analysis_summary": null,
+  "graph_id": null,
+  "graph_build_task_id": null,
+  "simulation_requirement": "Analisis pencapaian teknis Vito dalam menginstal sistem MiroFish-CLI ini di Android dan berikan saran untuk langkah selanjutnya.",
+  "chunk_size": 500,
+  "chunk_overlap": 50,
+  "error": null
+}

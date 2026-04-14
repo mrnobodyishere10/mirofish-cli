@@ -1,0 +1,22 @@
+{
+  "simulation_id": "sim_289267b9d08a",
+  "project_id": "proj_0c34f01b7f01",
+  "graph_id": "mirofish_e64ea8ed0c2141ac",
+  "enable_twitter": true,
+  "enable_reddit": true,
+  "status": "stopped",
+  "entities_count": 5,
+  "profiles_count": 5,
+  "entity_types": [
+    "User",
+    "Organization"
+  ],
+  "config_generated": true,
+  "config_reasoning": "Time config: This time configuration is based on a typical day for a school student with moderate activity levels, taking into account the event's focus on Vito's programming activities. Peak hours occur in the evening when Vito is likely to engage in programming and social media activities. | Event config: Analisis mencakup penilaian hasil instalasi MiroFish-CLI di Android oleh Vito dan memberikan saran untuk langkah selanjutnya dalam hal teknis. Hal ini memerlukan pengetahuan dan pengalaman dalam bidang teknologi. | Agent config: successfully generated 5 | Initial post assignment: 4 posts assigned to publishers",
+  "current_round": 0,
+  "twitter_status": "not_started",
+  "reddit_status": "not_started",
+  "created_at": "2026-04-12T11:23:22.867367",
+  "updated_at": "2026-04-12T11:39:37.172076",
+  "error": null
+}

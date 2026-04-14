@@ -1,0 +1,26 @@
+[
+  {
+    "agent_id": 1,
+    "agent_name": "Vito",
+    "total_actions": 2,
+    "twitter_actions": 1,
+    "reddit_actions": 1,
+    "action_types": {
+      "CREATE_POST": 2
+    },
+    "first_action_time": "2026-04-12T09:34:21.746607",
+    "last_action_time": "2026-04-12T09:34:22.353495"
+  },
+  {
+    "agent_id": 0,
+    "agent_name": "SMK Kerinci",
+    "total_actions": 2,
+    "twitter_actions": 1,
+    "reddit_actions": 1,
+    "action_types": {
+      "CREATE_POST": 2
+    },
+    "first_action_time": "2026-04-12T09:34:21.747927",
+    "last_action_time": "2026-04-12T09:34:22.354940"
+  }
+]

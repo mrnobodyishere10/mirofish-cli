@@ -1,0 +1,329 @@
+{
+  "entity_types": [
+    {
+      "name": "Student",
+      "description": "An individual currently enrolled in an educational institution, known for a specific achievement.",
+      "attributes": [
+        {
+          "name": "full_name",
+          "type": "text",
+          "description": "The full name of the student."
+        },
+        {
+          "name": "enrollment_status",
+          "type": "text",
+          "description": "Current enrollment status (e.g., 'active', 'graduated')."
+        }
+      ],
+      "examples": [
+        "Vito",
+        "SMK student from Jakarta"
+      ]
+    },
+    {
+      "name": "Programmer",
+      "description": "An individual who writes computer code, specializing in software development.",
+      "attributes": [
+        {
+          "name": "full_name",
+          "type": "text",
+          "description": "The full name of the programmer."
+        },
+        {
+          "name": "programming_languages",
+          "type": "text",
+          "description": "List of programming languages proficient in."
+        },
+        {
+          "name": "specialization_area",
+          "type": "text",
+          "description": "Area of programming expertise (e.g., 'mobile', 'web', 'CLI tools')."
+        }
+      ],
+      "examples": [
+        "Vito",
+        "Linux kernel developer",
+        "Android developer"
+      ]
+    },
+    {
+      "name": "VocationalSchool",
+      "description": "An educational institution providing vocational training and education.",
+      "attributes": [
+        {
+          "name": "org_name",
+          "type": "text",
+          "description": "The official name of the vocational school."
+        },
+        {
+          "name": "location",
+          "type": "text",
+          "description": "Geographical location of the school."
+        }
+      ],
+      "examples": [
+        "SMK Negeri 1 Kerinci",
+        "SMKN 2 Bandung"
+      ]
+    },
+    {
+      "name": "TechCommunityMember",
+      "description": "An individual actively participating in technology-focused communities or forums.",
+      "attributes": [
+        {
+          "name": "full_name",
+          "type": "text",
+          "description": "The full name or online handle of the community member."
+        },
+        {
+          "name": "community_role",
+          "type": "text",
+          "description": "Role within the community (e.g., 'contributor', 'moderator', 'user')."
+        }
+      ],
+      "examples": [
+        "Termux user A",
+        "MiroFish forum member",
+        "Open-source enthusiast"
+      ]
+    },
+    {
+      "name": "TechJournalist",
+      "description": "A journalist who reports on technology news, trends, and individual achievements.",
+      "attributes": [
+        {
+          "name": "full_name",
+          "type": "text",
+          "description": "The full name of the tech journalist."
+        },
+        {
+          "name": "media_outlet_affiliation",
+          "type": "text",
+          "description": "The media organization the journalist is affiliated with."
+        }
+      ],
+      "examples": [
+        "Reporter from TechNews",
+        "Freelance tech writer"
+      ]
+    },
+    {
+      "name": "SoftwareCompany",
+      "description": "An organization that develops, publishes, or supports software products or services.",
+      "attributes": [
+        {
+          "name": "org_name",
+          "type": "text",
+          "description": "The official name of the software company."
+        },
+        {
+          "name": "product_focus",
+          "type": "text",
+          "description": "Primary type of software products or services."
+        }
+      ],
+      "examples": [
+        "Google",
+        "Microsoft",
+        "MiroFish Development Team"
+      ]
+    },
+    {
+      "name": "ExpertAnalyst",
+      "description": "An individual with deep knowledge in a specific technical field, providing analysis or commentary.",
+      "attributes": [
+        {
+          "name": "full_name",
+          "type": "text",
+          "description": "The full name of the expert analyst."
+        },
+        {
+          "name": "expertise_field",
+          "type": "text",
+          "description": "The specific field of technical expertise."
+        }
+      ],
+      "examples": [
+        "Dr. Budi Santoso (Cybersecurity)",
+        "Prof. Ani Sutanto (Mobile OS)"
+      ]
+    },
+    {
+      "name": "LocalGovernmentOfficial",
+      "description": "A person holding an elected or appointed position within a local government body.",
+      "attributes": [
+        {
+          "name": "full_name",
+          "type": "text",
+          "description": "The full name of the government official."
+        },
+        {
+          "name": "official_title",
+          "type": "text",
+          "description": "The official title or position held."
+        },
+        {
+          "name": "jurisdiction_area",
+          "type": "text",
+          "description": "The geographical area of the official's jurisdiction."
+        }
+      ],
+      "examples": [
+        "Mayor of Kerinci",
+        "Head of Education Dept. of Kerinci"
+      ]
+    },
+    {
+      "name": "Person",
+      "description": "A general type for any individual person not specifically categorized above.",
+      "attributes": [
+        {
+          "name": "full_name",
+          "type": "text",
+          "description": "The full name of the person."
+        },
+        {
+          "name": "occupation",
+          "type": "text",
+          "description": "The general occupation or role of the person."
+        }
+      ],
+      "examples": [
+        "Random Netizen",
+        "An ordinary citizen"
+      ]
+    },
+    {
+      "name": "Organization",
+      "description": "A general type for any group, institution, or company not specifically categorized.",
+      "attributes": [
+        {
+          "name": "org_name",
+          "type": "text",
+          "description": "The official name of the organization."
+        },
+        {
+          "name": "org_type",
+          "type": "text",
+          "description": "The general type of organization (e.g., 'NGO', 'club', 'local business')."
+        }
+      ],
+      "examples": [
+        "Local community group",
+        "Small startup incubator"
+      ]
+    }
+  ],
+  "edge_types": [
+    {
+      "name": "ATTENDS",
+      "description": "An individual is currently enrolled in or attending an educational institution.",
+      "source_targets": [
+        {
+          "source": "Student",
+          "target": "VocationalSchool"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "name": "REPORTS_ON",
+      "description": "A journalist or media entity covers a story about an individual, organization, or event.",
+      "source_targets": [
+        {
+          "source": "TechJournalist",
+          "target": "Student"
+        },
+        {
+          "source": "TechJournalist",
+          "target": "Programmer"
+        },
+        {
+          "source": "TechJournalist",
+          "target": "VocationalSchool"
+        },
+        {
+          "source": "TechJournalist",
+          "target": "SoftwareCompany"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "name": "ANALYZES_ACHIEVEMENT",
+      "description": "An expert or analyst provides assessment or commentary on a specific technical achievement.",
+      "source_targets": [
+        {
+          "source": "ExpertAnalyst",
+          "target": "Student"
+        },
+        {
+          "source": "ExpertAnalyst",
+          "target": "Programmer"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "name": "SUPPORTS",
+      "description": "One entity expresses approval or backing for another entity or its actions/endeavors.",
+      "source_targets": [
+        {
+          "source": "LocalGovernmentOfficial",
+          "target": "Student"
+        },
+        {
+          "source": "LocalGovernmentOfficial",
+          "target": "VocationalSchool"
+        },
+        {
+          "source": "TechCommunityMember",
+          "target": "Student"
+        },
+        {
+          "source": "Person",
+          "target": "Student"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "name": "DISCUSSES_TOPIC",
+      "description": "An entity engages in conversation, debate, or shares information about a topic or another entity.",
+      "source_targets": [
+        {
+          "source": "TechCommunityMember",
+          "target": "Programmer"
+        },
+        {
+          "source": "TechCommunityMember",
+          "target": "SoftwareCompany"
+        },
+        {
+          "source": "Person",
+          "target": "Student"
+        },
+        {
+          "source": "Person",
+          "target": "VocationalSchool"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "name": "ACKNOWLEDGES",
+      "description": "An entity formally or informally recognizes another entity's effort or achievement.",
+      "source_targets": [
+        {
+          "source": "VocationalSchool",
+          "target": "Student"
+        },
+        {
+          "source": "SoftwareCompany",
+          "target": "Programmer"
+        }
+      ],
+      "attributes": []
+    }
+  ]
+}

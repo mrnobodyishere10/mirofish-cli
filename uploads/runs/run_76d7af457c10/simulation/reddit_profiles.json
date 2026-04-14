@@ -1,0 +1,52 @@
+[
+  {
+    "user_id": 0,
+    "username": "smk_984",
+    "name": "SMK",
+    "bio": "Official account of SMK Kerinci. Empowering students with practical skills and vocational excellence for a bright future. Fostering innovation and pre",
+    "persona": "SMK Kerinci is a leading vocational high school in Indonesia, dedicated to equipping students with practical skills and industry-relevant knowledge. Our communication style is professional, inspiring, and focused on showcasing student achievements and academic excellence. We advocate for hands-on learning, technological innovation, and preparing students for successful careers in diverse fields. We proudly highlight the accomplishments of our alumni, such as Vito, whose successful MiroFish CLI installation on Android exemplifies the caliber of tech talent nurtured within our institution, demonstrating our commitment to cutting-edge technical education.",
+    "karma": 2198,
+    "created_at": "2026-04-12",
+    "age": 30,
+    "gender": "other",
+    "mbti": "INTJ",
+    "country": "Indonesia",
+    "profession": "Vocational Education Provider",
+    "interested_topics": [
+      "Vocational Education",
+      "Technology Skills",
+      "Programming",
+      "Digital Innovation",
+      "Student Development",
+      "Career Readiness",
+      "Open Source Software",
+      "Youth Empowerment",
+      "Educational Technology"
+    ]
+  },
+  {
+    "user_id": 1,
+    "username": "vito_954",
+    "name": "Vito",
+    "bio": "Vito: Software Developer from SMK Kerinci. Successfully installed MiroFish CLI on Android using Termux and Proot-Distro. Passionate about mobile devel",
+    "persona": "Vito represents a profile of a dedicated software developer, proudly originating from SMK Kerinci. This account serves to share insights, tutorials, and practical breakthroughs in mobile development and system administration. Our communication style is highly technical, informative, and solution-oriented, aimed at fellow developers and enthusiasts. We champion the use of versatile tools like Termux and Proot-Distro for expanding mobile device capabilities, believing in accessible technology for all. We stand for hands-on problem-solving and demonstrate real-world application of coding skills, notably through the successful installation of MiroFish CLI on Android. This profile aims to inspire and educate on overcoming technical challenges.",
+    "karma": 2311,
+    "created_at": "2026-04-12",
+    "age": 30,
+    "gender": "other",
+    "mbti": "ISTP",
+    "country": "Indonesia",
+    "profession": "Software Developer",
+    "interested_topics": [
+      "Android Development",
+      "Termux",
+      "Proot-Distro",
+      "CLI Tools",
+      "Linux on Android",
+      "Open Source",
+      "System Administration",
+      "Mobile Computing",
+      "Programming"
+    ]
+  }
+]

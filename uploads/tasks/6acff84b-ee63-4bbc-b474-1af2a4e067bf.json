@@ -1,0 +1,24 @@
+{
+  "task_id": "6acff84b-ee63-4bbc-b474-1af2a4e067bf",
+  "task_type": "graph_build",
+  "status": "completed",
+  "created_at": "2026-04-11T14:37:57.532519",
+  "updated_at": "2026-04-11T14:38:08.422374",
+  "progress": 100,
+  "message": "Task completed",
+  "progress_detail": {},
+  "result": {
+    "project_id": "proj_2c5ff50a4a3d",
+    "session_id": "wb_5d563fc06aff",
+    "graph_id": "mirofish_696b328c87b94735",
+    "node_count": 2,
+    "edge_count": 1,
+    "chunk_count": 1
+  },
+  "error": null,
+  "metadata": {
+    "project_id": "proj_2c5ff50a4a3d",
+    "graph_name": "tugas",
+    "session_id": "wb_5d563fc06aff"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "run_id": "run_132f0c7ce19f",
+  "status": "failed",
+  "project_name": "tugas",
+  "requirement": "Analisis pencapaian teknik Vito dalam menginstal sistem MiroFish-CLI ini di Android dan berikan saran untuk langkah selanjutnya",
+  "source_files": [
+    "/root/mirofish-cli/tugas.txt"
+  ],
+  "project_id": null,
+  "graph_id": null,
+  "simulation_id": null,
+  "report_id": null,
+  "graph_build_task_id": null,
+  "prepare_task_id": null,
+  "report_task_id": null,
+  "task_progress": 0,
+  "task_message": "Codex CLI failed: Bridge Error: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY58DPB0ZB98\n",
+  "artifacts": {
+    "requirement": "input/requirement.txt",
+    "source_files_dir": "input/source_files"
+  },
+  "created_at": "2026-04-11T20:26:27.764283",
+  "updated_at": "2026-04-11T20:27:05.812356",
+  "error": "Codex CLI failed: Bridge Error: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY58DPB0ZB98\n"
+}

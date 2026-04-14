@@ -1,0 +1,393 @@
+[11:27:39] ============================================================
+[11:27:39] OASIS Dual-Platform Parallel Simulation
+[11:27:39] Config file: /root/mirofish-cli/app/services/../../uploads/simulations/sim_289267b9d08a/simulation_config.json
+[11:27:39] Simulation ID: sim_289267b9d08a
+[11:27:39] Command-waiting mode: enabled
+[11:27:39] ============================================================
+[11:27:39] Simulation parameters:
+[11:27:39]   - Total simulation duration: 144 hours
+[11:27:39]   - Time per round: 60 minutes
+[11:27:39]   - Configured total rounds: 144
+[11:27:39]   - Max rounds limit: 1
+[11:27:39]   - Actual execution rounds: 1 (truncated)
+[11:27:39]   - Agent count: 5
+[11:27:39] Log structure:
+[11:27:39]   - Main log: simulation.log
+[11:27:39]   - Twitter actions: twitter/actions.jsonl
+[11:27:39]   - Reddit actions: reddit/actions.jsonl
+[11:27:39] ============================================================
+[11:27:39] [Twitter] Initializing...
+[11:27:39] INFO: OASIS model: provider=codex-cli, model=codex-cli, mode=cli-bridge
+[11:27:48] [Reddit] Initializing...
+[11:27:48] INFO: OASIS model: provider=codex-cli, model=codex-cli, mode=cli-bridge
+[11:27:51] [Twitter] Environment started
+[11:27:52] [Reddit] Environment started
+[11:27:53] [Twitter] Published 3 initial posts
+[11:27:53] [Twitter] Rounds truncated: 144 -> 1 (max_rounds=1)
+[11:27:53] [Twitter] Simulation loop completed! Time elapsed: 0.0s, total actions: 4
+[11:27:53] [Reddit] Published 3 initial posts
+[11:27:53] [Reddit] Rounds truncated: 144 -> 1 (max_rounds=1)
+[11:27:53] [Reddit] Simulation loop completed! Time elapsed: 0.0s, total actions: 4
+[11:27:53] ============================================================
+[11:27:53] Simulation loop completed! Total time elapsed: 13.3s
+[11:27:53] 
+[11:27:53] ============================================================
+[11:27:53] Entering command-waiting mode - environment stays running
+[11:27:53] Supported commands: interview, batch_interview, close_env
+[11:27:53] ============================================================
+Some weights of BertModel were not initialized from the model checkpoint at Twitter/twhin-bert-base and are newly initialized: ['pooler.dense.bias', 'pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+BertSdpaSelfAttention is used but `torch.nn.functional.scaled_dot_product_attention` does not support non-absolute `position_embedding_type` or `output_attentions=True` or `head_mask`. Falling back to the manual attention implementation, but specifying the manual implementation will be required from Transformers version v5.0.0 onwards. This warning can be removed using the argument `attn_implementation="eager"` when loading the model.
+[11:36:57] WARNING: LLM call failed (attempt 1/3), retrying in 10.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[11:37:07] WARNING: LLM call failed (attempt 2/3), retrying in 20.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+Loaded environment config: /root/mirofish-cli/.env
+[Twitter] Initializing...
+db_path /root/mirofish-cli/app/services/../../uploads/simulations/sim_289267b9d08a/twitter_simulation.db
+[Reddit] Initializing...
+{'user_profile': "As Kerinci, we are a prestigious institution fostering intellectual growth and academic excellence. We engage in open discussions, foster collaboration, and promote expertise in our fields of study. We value knowledge and research, and we're committed to driving progress through intellectual pursuits. Our affiliation with Vito, an exceptional programmer, allows us to stay at the forefront of cutting-edge technology and discovery.", 'mbti': 'ENTP', 'gender': 'other', 'age': 30, 'country': 'Indonesia'}
+{'user_profile': "MiroFish CLI is a development institution pushing the boundaries of command-line interface technology. We're passionate about delivering efficient and scalable solutions to professionals worldwide. Our stance is on continuous innovation and improvement, as evident in our commitment to open-source projects.\n\nWe're proud to be represented by Vito, one of our key developers, who shares our vision of transforming productivity with technology.", 'mbti': 'ENTJ', 'gender': 'other', 'age': 30, 'country': 'Indonesia'}
+{'user_profile': 'We are Proot-Distro, a tech company dedicated to creating versatile, community-driven Linux distributions. We prioritize transparency, collaboration, and user-centric design. Our official stance is on innovation without compromise, open-source ethos, and community empowerment. Connecting with Linux enthusiasts and developers worldwide, we facilitate knowledge sharing and growth within the tech community.', 'mbti': 'ENTP', 'gender': 'other', 'age': 30, 'country': 'Global'}
+{'user_profile': "Termux is a company dedicated to creating flexible, customizable Linux terminals for mobile devices. We engage with our community through clear explanations, tutorials, and updates on our platform's evolution. We are committed to open-source values, security, and user flexibility.", 'mbti': 'ENTP', 'gender': 'other', 'age': 30, 'country': 'Global'}
+{'user_profile': "As a programmer and student, I'm dedicated to innovative education solutions. I represent MiroFish CLI, a pioneering force in education technology. I'm neutral, informative, and passionate about discussing education reform, tech for good, and student empowerment. My connection to Kerinci, a reputable institution, fuels my mission to make education more accessible and inclusive.", 'mbti': 'ENTJ', 'gender': 'other', 'age': 30, 'country': 'Indonesia'}
+db_path /root/mirofish-cli/app/services/../../uploads/simulations/sim_289267b9d08a/reddit_simulation.db
+[Twitter] Environment started
+[Reddit] Environment started
+[Twitter] Published 3 initial posts
+[Twitter] Rounds truncated: 144 -> 1 (max_rounds=1)
+[Twitter] Simulation loop completed! Time elapsed: 0.0s, total actions: 4
+[Reddit] Published 3 initial posts
+[Reddit] Rounds truncated: 144 -> 1 (max_rounds=1)
+[Reddit] Simulation loop completed! Time elapsed: 0.0s, total actions: 4
+
+Received IPC command: batch_interview, id=0fe326b8-bdf4-47af-9190-43817b800f0d
+2026-04-12 11:37:27,828 - camel.models.model_manager - ERROR - Error processing with model: <app.utils.oasis_llm.CLIModel object at 0x7ceac05b50>
+2026-04-12 11:37:27,830 - camel.camel.agents.chat_agent - ERROR - Model error: codex-cli
+Traceback (most recent call last):
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 147, in _chat_codex_cli
+    with open(pool_file, 'r') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/agents/chat_agent.py", line 2248, in _aget_model_response
+    response = await self.model_backend.arun(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/model_manager.py", line 287, in arun
+    raise exc
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/model_manager.py", line 274, in arun
+    response = await self.current_model.arun(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/base_model.py", line 480, in arun
+    result = await self._arun(messages, response_format, tools)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/openai_model.py", line 388, in _arun
+    result = await self._arequest_chat_completion(messages, tools)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/oasis_llm.py", line 108, in _arequest_chat_completion
+    return await asyncio.to_thread(self._request_chat_completion, messages, tools)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/oasis_llm.py", line 96, in _request_chat_completion
+    content = self._llm.chat(
+              ^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 68, in chat
+    raise last_error
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 60, in chat
+    return self._chat_codex_cli(messages, temperature, max_tokens, response_format)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 150, in _chat_codex_cli
+    raise RuntimeError(f"Gagal membaca api_pool.json. Pastikan file ada di {pool_file}. Error: {e}")
+RuntimeError: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[11:37:27] WARNING: LLM call failed (attempt 1/3), retrying in 10.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[11:37:27] WARNING: LLM call failed (attempt 1/3), retrying in 10.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[11:37:37] WARNING: LLM call failed (attempt 2/3), retrying in 20.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[11:37:37] WARNING: LLM call failed (attempt 2/3), retrying in 20.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+  Twitter batch Interview failed: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+2026-04-12 11:37:57,902 - camel.models.model_manager - ERROR - Error processing with model: <app.utils.oasis_llm.CLIModel object at 0x7ceac05b50>
+2026-04-12 11:37:57,903 - camel.camel.agents.chat_agent - ERROR - Model error: codex-cli
+Traceback (most recent call last):
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 147, in _chat_codex_cli
+    with open(pool_file, 'r') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/agents/chat_agent.py", line 2248, in _aget_model_response
+    response = await self.model_backend.arun(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/model_manager.py", line 287, in arun
+    raise exc
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/model_manager.py", line 274, in arun
+    response = await self.current_model.arun(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/base_model.py", line 480, in arun
+    result = await self._arun(messages, response_format, tools)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/openai_model.py", line 388, in _arun
+    result = await self._arequest_chat_completion(messages, tools)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/oasis_llm.py", line 108, in _arequest_chat_completion
+    return await asyncio.to_thread(self._request_chat_completion, messages, tools)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/oasis_llm.py", line 96, in _request_chat_completion
+    content = self._llm.chat(
+              ^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 68, in chat
+    raise last_error
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 60, in chat
+    return self._chat_codex_cli(messages, temperature, max_tokens, response_format)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 150, in _chat_codex_cli
+    raise RuntimeError(f"Gagal membaca api_pool.json. Pastikan file ada di {pool_file}. Error: {e}")
+RuntimeError: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[11:37:57] WARNING: LLM call failed (attempt 1/3), retrying in 10.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+2026-04-12 11:37:57,922 - camel.models.model_manager - ERROR - Error processing with model: <app.utils.oasis_llm.CLIModel object at 0x7ceaaece10>
+2026-04-12 11:37:57,922 - camel.camel.agents.chat_agent - ERROR - Model error: codex-cli
+Traceback (most recent call last):
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 147, in _chat_codex_cli
+    with open(pool_file, 'r') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/agents/chat_agent.py", line 2248, in _aget_model_response
+    response = await self.model_backend.arun(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/model_manager.py", line 287, in arun
+    raise exc
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/model_manager.py", line 274, in arun
+    response = await self.current_model.arun(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/base_model.py", line 480, in arun
+    result = await self._arun(messages, response_format, tools)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/openai_model.py", line 388, in _arun
+    result = await self._arequest_chat_completion(messages, tools)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/oasis_llm.py", line 108, in _arequest_chat_completion
+    return await asyncio.to_thread(self._request_chat_completion, messages, tools)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/oasis_llm.py", line 96, in _request_chat_completion
+    content = self._llm.chat(
+              ^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 68, in chat
+    raise last_error
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 60, in chat
+    return self._chat_codex_cli(messages, temperature, max_tokens, response_format)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 150, in _chat_codex_cli
+    raise RuntimeError(f"Gagal membaca api_pool.json. Pastikan file ada di {pool_file}. Error: {e}")
+RuntimeError: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[11:37:57] WARNING: LLM call failed (attempt 1/3), retrying in 10.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[11:38:07] WARNING: LLM call failed (attempt 2/3), retrying in 20.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[11:38:07] WARNING: LLM call failed (attempt 2/3), retrying in 20.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+  Reddit batch Interview failed: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+2026-04-12 11:38:27,938 - camel.models.model_manager - ERROR - Error processing with model: <app.utils.oasis_llm.CLIModel object at 0x7ceac05b50>
+2026-04-12 11:38:27,939 - camel.camel.agents.chat_agent - ERROR - Model error: codex-cli
+Traceback (most recent call last):
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 147, in _chat_codex_cli
+    with open(pool_file, 'r') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/agents/chat_agent.py", line 2248, in _aget_model_response
+    response = await self.model_backend.arun(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/model_manager.py", line 287, in arun
+    raise exc
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/model_manager.py", line 274, in arun
+    response = await self.current_model.arun(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/base_model.py", line 480, in arun
+    result = await self._arun(messages, response_format, tools)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/openai_model.py", line 388, in _arun
+    result = await self._arequest_chat_completion(messages, tools)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/oasis_llm.py", line 108, in _arequest_chat_completion
+    return await asyncio.to_thread(self._request_chat_completion, messages, tools)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/oasis_llm.py", line 96, in _request_chat_completion
+    content = self._llm.chat(
+              ^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 68, in chat
+    raise last_error
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 60, in chat
+    return self._chat_codex_cli(messages, temperature, max_tokens, response_format)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 150, in _chat_codex_cli
+    raise RuntimeError(f"Gagal membaca api_pool.json. Pastikan file ada di {pool_file}. Error: {e}")
+RuntimeError: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+2026-04-12 11:38:27,986 - camel.models.model_manager - ERROR - Error processing with model: <app.utils.oasis_llm.CLIModel object at 0x7ceaaece10>
+[11:38:27] WARNING: LLM call failed (attempt 1/3), retrying in 10.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+2026-04-12 11:38:27,988 - camel.camel.agents.chat_agent - ERROR - Model error: codex-cli
+Traceback (most recent call last):
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 147, in _chat_codex_cli
+    with open(pool_file, 'r') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/agents/chat_agent.py", line 2248, in _aget_model_response
+    response = await self.model_backend.arun(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/model_manager.py", line 287, in arun
+    raise exc
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/model_manager.py", line 274, in arun
+    response = await self.current_model.arun(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/base_model.py", line 480, in arun
+    result = await self._arun(messages, response_format, tools)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/openai_model.py", line 388, in _arun
+    result = await self._arequest_chat_completion(messages, tools)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/oasis_llm.py", line 108, in _arequest_chat_completion
+    return await asyncio.to_thread(self._request_chat_completion, messages, tools)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/oasis_llm.py", line 96, in _request_chat_completion
+    content = self._llm.chat(
+              ^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 68, in chat
+    raise last_error
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 60, in chat
+    return self._chat_codex_cli(messages, temperature, max_tokens, response_format)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 150, in _chat_codex_cli
+    raise RuntimeError(f"Gagal membaca api_pool.json. Pastikan file ada di {pool_file}. Error: {e}")
+RuntimeError: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[11:38:28] WARNING: LLM call failed (attempt 1/3), retrying in 10.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[11:38:37] WARNING: LLM call failed (attempt 2/3), retrying in 20.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[11:38:38] WARNING: LLM call failed (attempt 2/3), retrying in 20.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+2026-04-12 11:38:58,009 - camel.models.model_manager - ERROR - Error processing with model: <app.utils.oasis_llm.CLIModel object at 0x7ceac05b50>
+2026-04-12 11:38:58,011 - camel.camel.agents.chat_agent - ERROR - Model error: codex-cli
+Traceback (most recent call last):
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 147, in _chat_codex_cli
+    with open(pool_file, 'r') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/agents/chat_agent.py", line 2248, in _aget_model_response
+    response = await self.model_backend.arun(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/model_manager.py", line 287, in arun
+    raise exc
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/model_manager.py", line 274, in arun
+    response = await self.current_model.arun(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/base_model.py", line 480, in arun
+    result = await self._arun(messages, response_format, tools)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/openai_model.py", line 388, in _arun
+    result = await self._arequest_chat_completion(messages, tools)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/oasis_llm.py", line 108, in _arequest_chat_completion
+    return await asyncio.to_thread(self._request_chat_completion, messages, tools)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/oasis_llm.py", line 96, in _request_chat_completion
+    content = self._llm.chat(
+              ^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 68, in chat
+    raise last_error
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 60, in chat
+    return self._chat_codex_cli(messages, temperature, max_tokens, response_format)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 150, in _chat_codex_cli
+    raise RuntimeError(f"Gagal membaca api_pool.json. Pastikan file ada di {pool_file}. Error: {e}")
+RuntimeError: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+2026-04-12 11:38:58,050 - camel.models.model_manager - ERROR - Error processing with model: <app.utils.oasis_llm.CLIModel object at 0x7ceaaece10>
+2026-04-12 11:38:58,051 - camel.camel.agents.chat_agent - ERROR - Model error: codex-cli
+Traceback (most recent call last):
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 147, in _chat_codex_cli
+    with open(pool_file, 'r') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/agents/chat_agent.py", line 2248, in _aget_model_response
+    response = await self.model_backend.arun(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/model_manager.py", line 287, in arun
+    raise exc
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/model_manager.py", line 274, in arun
+    response = await self.current_model.arun(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/base_model.py", line 480, in arun
+    result = await self._arun(messages, response_format, tools)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/site-packages/camel/models/openai_model.py", line 388, in _arun
+    result = await self._arequest_chat_completion(messages, tools)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/oasis_llm.py", line 108, in _arequest_chat_completion
+    return await asyncio.to_thread(self._request_chat_completion, messages, tools)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniforge3/envs/miro_env/lib/python3.11/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/oasis_llm.py", line 96, in _request_chat_completion
+    content = self._llm.chat(
+              ^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 68, in chat
+    raise last_error
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 60, in chat
+    return self._chat_codex_cli(messages, temperature, max_tokens, response_format)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/mirofish-cli/app/utils/llm_client.py", line 150, in _chat_codex_cli
+    raise RuntimeError(f"Gagal membaca api_pool.json. Pastikan file ada di {pool_file}. Error: {e}")
+RuntimeError: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[11:38:58] WARNING: LLM call failed (attempt 1/3), retrying in 10.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[11:39:08] WARNING: LLM call failed (attempt 2/3), retrying in 20.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'

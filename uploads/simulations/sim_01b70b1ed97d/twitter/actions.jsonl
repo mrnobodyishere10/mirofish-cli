@@ -1,0 +1,8 @@
+{"timestamp": "2026-04-12T10:32:17.104065", "event_type": "simulation_start", "platform": "twitter", "total_rounds": 144, "agents_count": 2}
+{"round": 0, "timestamp": "2026-04-12T10:32:17.105557", "event_type": "round_start", "simulated_hour": 0}
+{"round": 0, "timestamp": "2026-04-12T10:32:17.108364", "agent_id": 1, "agent_name": "Vito", "action_type": "CREATE_POST", "action_args": {"content": "Vito, a programmer from SMK Kerinci, shares his successful installation of MiroFish-CLI on Android using Termux and Proot-Distro, highlighting key technical steps."}, "result": null, "success": true}
+{"round": 0, "timestamp": "2026-04-12T10:32:17.109399", "agent_id": 0, "agent_name": "SMK", "action_type": "CREATE_POST", "action_args": {"content": "SMK Kerinci congratulates Vito on his innovative work with MiroFish-CLI on Android and encourages students to explore similar mobile development projects."}, "result": null, "success": true}
+{"round": 0, "timestamp": "2026-04-12T10:32:18.050775", "event_type": "round_end", "actions_count": 2}
+{"round": 1, "timestamp": "2026-04-12T10:32:18.052452", "event_type": "round_start", "simulated_hour": 0}
+{"round": 1, "timestamp": "2026-04-12T10:32:18.053486", "event_type": "round_end", "actions_count": 0}
+{"timestamp": "2026-04-12T10:32:18.054704", "event_type": "simulation_end", "platform": "twitter", "total_rounds": 1, "total_actions": 2}

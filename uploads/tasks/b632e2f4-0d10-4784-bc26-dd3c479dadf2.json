@@ -1,0 +1,36 @@
+{
+  "task_id": "b632e2f4-0d10-4784-bc26-dd3c479dadf2",
+  "task_type": "simulation_prepare",
+  "status": "completed",
+  "created_at": "2026-04-11T20:24:45.232625",
+  "updated_at": "2026-04-11T20:24:45.336971",
+  "progress": 100,
+  "message": "Task completed",
+  "progress_detail": {
+    "current_stage": "reading",
+    "current_stage_name": "Reading graph entities",
+    "stage_index": 1,
+    "total_stages": 4,
+    "stage_progress": 100,
+    "current_item": 0,
+    "total_items": 0,
+    "item_description": "Completed, 0 entities total"
+  },
+  "result": {
+    "simulation_id": "sim_0c8d5afc7cca",
+    "project_id": "proj_b05601e162c4",
+    "graph_id": "mirofish_a2b96783dda2474d",
+    "status": "failed",
+    "entities_count": 0,
+    "profiles_count": 0,
+    "entity_types": [],
+    "config_generated": false,
+    "error": "No matching entities found, please check if the graph is correctly built"
+  },
+  "error": null,
+  "metadata": {
+    "simulation_id": "sim_0c8d5afc7cca",
+    "project_id": "proj_b05601e162c4",
+    "session_id": "wb_0a84a9c983cd"
+  }
+}

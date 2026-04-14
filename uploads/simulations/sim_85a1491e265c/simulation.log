@@ -1,0 +1,3 @@
+Loaded environment config: /root/mirofish-cli/.env
+Error: missing dependency cannot import name 'deserialize' from 'safetensors' (unknown location)
+Please install first: pip install oasis-ai camel-ai

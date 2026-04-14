@@ -1,0 +1,129 @@
+{
+  "simulation_id": "sim_01b70b1ed97d",
+  "project_id": "proj_ecdc3984958b",
+  "graph_id": "mirofish_22b67f88092d404d",
+  "simulation_requirement": "Analisis pencapaian teknik Vito dalam menginstal sistem MiroFish-CLI ini di Android dan berikan saran untuk langkah selanjutnya",
+  "time_config": {
+    "total_simulation_hours": 72,
+    "minutes_per_round": 60,
+    "agents_per_hour_min": 1,
+    "agents_per_hour_max": 2,
+    "peak_hours": [
+      20,
+      21,
+      22,
+      23
+    ],
+    "peak_activity_multiplier": 1.5,
+    "off_peak_hours": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "off_peak_activity_multiplier": 0.05,
+    "morning_hours": [
+      6,
+      7,
+      8
+    ],
+    "morning_activity_multiplier": 0.4,
+    "work_hours": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "work_activity_multiplier": 0.7
+  },
+  "agent_configs": [
+    {
+      "agent_id": 0,
+      "entity_uuid": "655277bb-4e80-44ea-be1f-6edef22a9134",
+      "entity_name": "SMK",
+      "entity_type": "EducationalInstitution",
+      "activity_level": 0.2,
+      "posts_per_hour": 0.05,
+      "comments_per_hour": 0.1,
+      "active_hours": [
+        "09:00-17:00",
+        "19:00-22:00"
+      ],
+      "response_delay_min": 60,
+      "response_delay_max": 240,
+      "sentiment_bias": 0.1,
+      "stance": "neutral",
+      "influence_weight": 2.7
+    },
+    {
+      "agent_id": 1,
+      "entity_uuid": "6cc68e8d-79b8-4170-9a9a-509ac9108bb2",
+      "entity_name": "Vito",
+      "entity_type": "SoftwareDeveloper",
+      "activity_level": 0.8,
+      "posts_per_hour": 0.5,
+      "comments_per_hour": 1.0,
+      "active_hours": [
+        "18:00-23:00"
+      ],
+      "response_delay_min": 5,
+      "response_delay_max": 15,
+      "sentiment_bias": 0.3,
+      "stance": "supportive",
+      "influence_weight": 1.0
+    }
+  ],
+  "event_config": {
+    "initial_posts": [
+      {
+        "content": "Vito, a programmer from SMK Kerinci, shares his successful installation of MiroFish-CLI on Android using Termux and Proot-Distro, highlighting key technical steps.",
+        "poster_type": "SoftwareDeveloper",
+        "poster_agent_id": 1
+      },
+      {
+        "content": "SMK Kerinci congratulates Vito on his innovative work with MiroFish-CLI on Android and encourages students to explore similar mobile development projects.",
+        "poster_type": "EducationalInstitution",
+        "poster_agent_id": 0
+      }
+    ],
+    "scheduled_events": [],
+    "hot_topics": [
+      "MiroFish-CLI",
+      "Android",
+      "Termux",
+      "Proot-Distro",
+      "Vito"
+    ],
+    "narrative_direction": "Analyze Vito's technical achievement in installing MiroFish-CLI on Android and propose next steps for further development and learning."
+  },
+  "twitter_config": {
+    "platform": "twitter",
+    "recency_weight": 0.4,
+    "popularity_weight": 0.3,
+    "relevance_weight": 0.3,
+    "viral_threshold": 10,
+    "echo_chamber_strength": 0.5
+  },
+  "reddit_config": {
+    "platform": "reddit",
+    "recency_weight": 0.3,
+    "popularity_weight": 0.4,
+    "relevance_weight": 0.3,
+    "viral_threshold": 15,
+    "echo_chamber_strength": 0.6
+  },
+  "llm_provider": "codex-cli",
+  "llm_model": "codex-cli",
+  "llm_base_url": "",
+  "generated_at": "2026-04-12T10:29:04.451749",
+  "generation_reasoning": "Time config: The simulation concerns a technical achievement by Vito, an SMK student. The target audience includes students and tech enthusiasts. Activity patterns are adjusted to reflect typical student behavior, with peak engagement occurring in the late evening (8 PM - 11 PM) after school and daily routines. Moderate activity is expected during school/daytime hours and early evening. Off-peak hours are set for early morning. The simulation runs for 3 days (72 hours) to allow for initial discussion, detailed analysis, and follow-up suggestions. | Event config: Keywords extracted from the requirement and document; narrative focuses on technical analysis and future suggestions; posts assigned to appropriate entity types. | Agent config: successfully generated 2 | Initial post assignment: 2 posts assigned to publishers"
+}

@@ -1,0 +1,459 @@
+{
+  "entity_types": [
+    {
+      "name": "VocationalStudent",
+      "description": "An individual student enrolled in a vocational education program, often with practical technical ...",
+      "attributes": [
+        {
+          "name": "full_name",
+          "type": "text",
+          "description": "The full name of the student."
+        },
+        {
+          "name": "student_id",
+          "type": "text",
+          "description": "Unique identifier for the student at their institution."
+        },
+        {
+          "name": "specialization",
+          "type": "text",
+          "description": "The field of study or technical specialization (e.g., Software Engineering, Networking)."
+        }
+      ],
+      "examples": [
+        "Vito",
+        "SMK Network Student Budi"
+      ]
+    },
+    {
+      "name": "VocationalSchool",
+      "description": "An educational institution that provides vocational education and training for specific trades.",
+      "attributes": [
+        {
+          "name": "org_name",
+          "type": "text",
+          "description": "The official name of the vocational school."
+        },
+        {
+          "name": "location",
+          "type": "text",
+          "description": "Geographical location of the school."
+        },
+        {
+          "name": "school_type",
+          "type": "text",
+          "description": "Specific type of vocational school (e.g., Technical, Agricultural)."
+        }
+      ],
+      "examples": [
+        "SMK N 1 Kerinci",
+        "Vocational High School of Computing"
+      ]
+    },
+    {
+      "name": "TechCompany",
+      "description": "A company operating in the technology sector, developing software, hardware, or services.",
+      "attributes": [
+        {
+          "name": "org_name",
+          "type": "text",
+          "description": "The official name of the technology company."
+        },
+        {
+          "name": "industry",
+          "type": "text",
+          "description": "Specific sub-industry within tech (e.g., Software, AI, Hardware)."
+        },
+        {
+          "name": "product_focus",
+          "type": "text",
+          "description": "Main area of product development or service offering."
+        }
+      ],
+      "examples": [
+        "MiroFish Solutions",
+        "Google",
+        "Microsoft"
+      ]
+    },
+    {
+      "name": "TechInfluencer",
+      "description": "An individual with significant reach and credibility in the technology domain on social media.",
+      "attributes": [
+        {
+          "name": "full_name",
+          "type": "text",
+          "description": "The full name or common public name of the influencer."
+        },
+        {
+          "name": "platform_handle",
+          "type": "text",
+          "description": "Their primary social media handle or username."
+        },
+        {
+          "name": "expertise_area",
+          "type": "text",
+          "description": "Specific area of technology they specialize in or review (e.g., Android Dev, Linux, Cybersecurity)."
+        }
+      ],
+      "examples": [
+        "Linus Sebastian (Linus Tech Tips)",
+        "Marques Brownlee (MKBHD)"
+      ]
+    },
+    {
+      "name": "SoftwareEngineer",
+      "description": "A professional involved in the design, development, testing, and maintenance of software systems.",
+      "attributes": [
+        {
+          "name": "full_name",
+          "type": "text",
+          "description": "The full name of the software engineer."
+        },
+        {
+          "name": "current_position",
+          "type": "text",
+          "description": "Their current job title or role (e.g., Senior Developer, Lead Engineer)."
+        },
+        {
+          "name": "specialization",
+          "type": "text",
+          "description": "Specific area of software engineering expertise (e.g., Mobile Development, Backend Systems)."
+        }
+      ],
+      "examples": [
+        "Open Source Developer Sarah",
+        "Android Dev at ABC Corp"
+      ]
+    },
+    {
+      "name": "MediaOutlet",
+      "description": "An organization that disseminates news and information through various channels (e.g., online, TV...",
+      "attributes": [
+        {
+          "name": "org_name",
+          "type": "text",
+          "description": "The official name of the media organization."
+        },
+        {
+          "name": "media_type",
+          "type": "text",
+          "description": "Type of media (e.g., News Website, TV Station, Blog)."
+        },
+        {
+          "name": "focus_area",
+          "type": "text",
+          "description": "Primary topics or demographics the media outlet covers (e.g., Technology News, Local News)."
+        }
+      ],
+      "examples": [
+        "TechCrunch",
+        "Kompas.com",
+        "Local Daily News"
+      ]
+    },
+    {
+      "name": "GovernmentAgency",
+      "description": "A permanent or semi-permanent organization in the machinery of government responsible for specifi...",
+      "attributes": [
+        {
+          "name": "org_name",
+          "type": "text",
+          "description": "The official name of the government agency."
+        },
+        {
+          "name": "jurisdiction",
+          "type": "text",
+          "description": "Geographical or topical area of authority (e.g., National, Provincial, Education, IT)."
+        },
+        {
+          "name": "mandate",
+          "type": "text",
+          "description": "Primary responsibilities or objectives of the agency."
+        }
+      ],
+      "examples": [
+        "Ministry of Education",
+        "Ministry of Communication and Informatics"
+      ]
+    },
+    {
+      "name": "SocialMediaPlatform",
+      "description": "The digital service or application where users create and share content and interact with each ot...",
+      "attributes": [
+        {
+          "name": "platform_name",
+          "type": "text",
+          "description": "The common name of the social media platform."
+        },
+        {
+          "name": "owner_company",
+          "type": "text",
+          "description": "The company that owns or operates the platform."
+        },
+        {
+          "name": "user_base_size",
+          "type": "text",
+          "description": "Approximate number of active users (e.g., 'billions', 'millions')."
+        }
+      ],
+      "examples": [
+        "Twitter (X)",
+        "Facebook",
+        "Reddit"
+      ]
+    },
+    {
+      "name": "Person",
+      "description": "Fallback type for any individual person not fitting more specific categories.",
+      "attributes": [
+        {
+          "name": "full_name",
+          "type": "text",
+          "description": "The full name of the person."
+        },
+        {
+          "name": "occupation",
+          "type": "text",
+          "description": "The general occupation or role of the person."
+        },
+        {
+          "name": "location",
+          "type": "text",
+          "description": "The geographical location associated with the person."
+        }
+      ],
+      "examples": [
+        "Random netizen A",
+        "A concerned parent",
+        "Local community member"
+      ]
+    },
+    {
+      "name": "Organization",
+      "description": "Fallback type for any organization or institution not fitting more specific categories.",
+      "attributes": [
+        {
+          "name": "org_name",
+          "type": "text",
+          "description": "The official name of the organization."
+        },
+        {
+          "name": "org_type",
+          "type": "text",
+          "description": "The general type of organization (e.g., non-profit, club, local group)."
+        },
+        {
+          "name": "industry",
+          "type": "text",
+          "description": "The industry or sector the organization operates in."
+        }
+      ],
+      "examples": [
+        "Local Gaming Club",
+        "Temporary Project Team",
+        "Neighborhood Association"
+      ]
+    }
+  ],
+  "edge_types": [
+    {
+      "name": "STUDIES_AT",
+      "description": "An individual is enrolled as a student at an educational institution.",
+      "source_targets": [
+        {
+          "source": "VocationalStudent",
+          "target": "VocationalSchool"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "name": "WORKS_FOR",
+      "description": "An individual is employed by or performs work for an organization.",
+      "source_targets": [
+        {
+          "source": "SoftwareEngineer",
+          "target": "TechCompany"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "name": "POSTS_CONTENT",
+      "description": "An agent publishes content on a social media platform.",
+      "source_targets": [
+        {
+          "source": "VocationalStudent",
+          "target": "SocialMediaPlatform"
+        },
+        {
+          "source": "TechInfluencer",
+          "target": "SocialMediaPlatform"
+        },
+        {
+          "source": "MediaOutlet",
+          "target": "SocialMediaPlatform"
+        },
+        {
+          "source": "Person",
+          "target": "SocialMediaPlatform"
+        },
+        {
+          "source": "Organization",
+          "target": "SocialMediaPlatform"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "name": "COMMENTS_ON",
+      "description": "An agent provides feedback or a remark on another agent's content or actions.",
+      "source_targets": [
+        {
+          "source": "Person",
+          "target": "Person"
+        },
+        {
+          "source": "Person",
+          "target": "Organization"
+        },
+        {
+          "source": "Organization",
+          "target": "Person"
+        },
+        {
+          "source": "Organization",
+          "target": "Organization"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "name": "REPORTS_ON",
+      "description": "A media organization publishes news or analysis about an entity or related event.",
+      "source_targets": [
+        {
+          "source": "MediaOutlet",
+          "target": "VocationalStudent"
+        },
+        {
+          "source": "MediaOutlet",
+          "target": "TechCompany"
+        },
+        {
+          "source": "MediaOutlet",
+          "target": "VocationalSchool"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "name": "FOLLOWS",
+      "description": "An agent subscribes to receive updates from another agent on social media.",
+      "source_targets": [
+        {
+          "source": "Person",
+          "target": "Person"
+        },
+        {
+          "source": "Person",
+          "target": "Organization"
+        },
+        {
+          "source": "Organization",
+          "target": "Person"
+        },
+        {
+          "source": "Organization",
+          "target": "Organization"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "name": "MENTIONS",
+      "description": "An agent references another agent in their social media post or interaction.",
+      "source_targets": [
+        {
+          "source": "Person",
+          "target": "Person"
+        },
+        {
+          "source": "Person",
+          "target": "Organization"
+        },
+        {
+          "source": "Organization",
+          "target": "Person"
+        },
+        {
+          "source": "Organization",
+          "target": "Organization"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "name": "RECOGNIZES",
+      "description": "An entity formally acknowledges the achievements, skills, or status of another entity.",
+      "source_targets": [
+        {
+          "source": "GovernmentAgency",
+          "target": "VocationalStudent"
+        },
+        {
+          "source": "TechCompany",
+          "target": "VocationalStudent"
+        },
+        {
+          "source": "VocationalSchool",
+          "target": "VocationalStudent"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "name": "SUPPORTS",
+      "description": "An agent publicly expresses agreement with or backing for another entity.",
+      "source_targets": [
+        {
+          "source": "Person",
+          "target": "Person"
+        },
+        {
+          "source": "Person",
+          "target": "Organization"
+        },
+        {
+          "source": "Organization",
+          "target": "Person"
+        },
+        {
+          "source": "Organization",
+          "target": "Organization"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "name": "INFLUENCES",
+      "description": "An entity's actions, content, or reputation sways the opinions or behaviors of others.",
+      "source_targets": [
+        {
+          "source": "TechInfluencer",
+          "target": "VocationalStudent"
+        },
+        {
+          "source": "TechInfluencer",
+          "target": "Person"
+        },
+        {
+          "source": "MediaOutlet",
+          "target": "Person"
+        }
+      ],
+      "attributes": []
+    }
+  ]
+}

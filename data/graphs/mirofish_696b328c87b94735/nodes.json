@@ -1,0 +1,22 @@
+[
+  {
+    "id": "1ed17cda-cb3d-433a-b90d-f111573908f8",
+    "name": "Vito",
+    "label": "StudentProgrammer",
+    "summary": "Seorang programmer SMK dari Kerinci.",
+    "facts": [],
+    "attributes": {},
+    "created_at": "2026-04-11T14:38:08.396622",
+    "updated_at": "2026-04-11T14:38:08.396642"
+  },
+  {
+    "id": "b7ed5cb3-59d0-44af-826c-78533675f5a7",
+    "name": "SMK",
+    "label": "VocationalSchool",
+    "summary": "Sebuah Sekolah Menengah Kejuruan (vocational high school) dari Kerinci.",
+    "facts": [],
+    "attributes": {},
+    "created_at": "2026-04-11T14:38:08.398501",
+    "updated_at": "2026-04-11T14:38:08.398511"
+  }
+]

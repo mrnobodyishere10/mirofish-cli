@@ -1,0 +1,809 @@
+{
+  "graph_meta": {
+    "value": {
+      "graph_id": "mirofish_a2b96783dda2474d",
+      "name": "tugas",
+      "description": "MiroFish Social Simulation Graph",
+      "created_at": "2026-04-11T20:24:07.055224"
+    },
+    "updated_at": "2026-04-11T20:24:07.055283"
+  },
+  "ontology": {
+    "value": {
+      "entity_types": [
+        {
+          "name": "Programmer",
+          "description": "An individual skilled in software development and coding.",
+          "attributes": [
+            {
+              "name": "full_name",
+              "type": "text",
+              "description": "The full name of the programmer."
+            },
+            {
+              "name": "specialization",
+              "type": "text",
+              "description": "The programming area or language they specialize in."
+            }
+          ],
+          "examples": [
+            "Vito",
+            "Software Engineer at Google"
+          ]
+        },
+        {
+          "name": "Student",
+          "description": "An individual currently enrolled in an educational institution.",
+          "attributes": [
+            {
+              "name": "full_name",
+              "type": "text",
+              "description": "The full name of the student."
+            },
+            {
+              "name": "student_id",
+              "type": "text",
+              "description": "Unique identifier for the student."
+            }
+          ],
+          "examples": [
+            "Vito (SMK student)",
+            "University Student"
+          ]
+        },
+        {
+          "name": "Educator",
+          "description": "A teacher, professor, or instructor involved in education.",
+          "attributes": [
+            {
+              "name": "full_name",
+              "type": "text",
+              "description": "The full name of the educator."
+            },
+            {
+              "name": "subject_taught",
+              "type": "text",
+              "description": "The academic subject or field taught by the educator."
+            }
+          ],
+          "examples": [
+            "SMK Teacher",
+            "University Professor of Computer Science"
+          ]
+        },
+        {
+          "name": "MediaOutlet",
+          "description": "An organization that publishes or broadcasts news and information.",
+          "attributes": [
+            {
+              "name": "org_name",
+              "type": "text",
+              "description": "The name of the media organization."
+            },
+            {
+              "name": "outlet_type",
+              "type": "text",
+              "description": "The type of media outlet (e.g., newspaper, blog, TV)."
+            }
+          ],
+          "examples": [
+            "Local News Daily",
+            "Tech Blog X"
+          ]
+        },
+        {
+          "name": "TechEnthusiast",
+          "description": "An individual with a keen interest in technology, often active in tech communities.",
+          "attributes": [
+            {
+              "name": "full_name",
+              "type": "text",
+              "description": "The full name of the tech enthusiast."
+            },
+            {
+              "name": "preferred_tech_area",
+              "type": "text",
+              "description": "Specific area of technology they are interested in (e.g., Android, Linux)."
+            }
+          ],
+          "examples": [
+            "Android User Community Member",
+            "Linux Fan"
+          ]
+        },
+        {
+          "name": "VocationalSchool",
+          "description": "An institution providing practical, skills-based education for specific trades or careers.",
+          "attributes": [
+            {
+              "name": "org_name",
+              "type": "text",
+              "description": "The name of the vocational school."
+            },
+            {
+              "name": "location",
+              "type": "text",
+              "description": "Geographical location of the school."
+            }
+          ],
+          "examples": [
+            "SMK Kerinci",
+            "Vocational College of Technology"
+          ]
+        },
+        {
+          "name": "Parent",
+          "description": "An individual who is a parent, typically reacting to news concerning children/youth.",
+          "attributes": [
+            {
+              "name": "full_name",
+              "type": "text",
+              "description": "The full name of the parent."
+            },
+            {
+              "name": "child_relation",
+              "type": "text",
+              "description": "Relationship to a child (e.g., 'parent of a student')."
+            }
+          ],
+          "examples": [
+            "Vito's Mother",
+            "Concerned Parent"
+          ]
+        },
+        {
+          "name": "LocalCommunityRepresentative",
+          "description": "An individual representing a local community or regional interests.",
+          "attributes": [
+            {
+              "name": "full_name",
+              "type": "text",
+              "description": "The full name of the representative."
+            },
+            {
+              "name": "represented_area",
+              "type": "text",
+              "description": "The geographical area or community they represent."
+            }
+          ],
+          "examples": [
+            "Kerinci Youth Leader",
+            "Local Government Official"
+          ]
+        },
+        {
+          "name": "Person",
+          "description": "A fallback type for any individual person not fitting more specific roles.",
+          "attributes": [
+            {
+              "name": "full_name",
+              "type": "text",
+              "description": "The full name of the person."
+            },
+            {
+              "name": "occupation",
+              "type": "text",
+              "description": "General occupation or role."
+            }
+          ],
+          "examples": [
+            "Random Netizen",
+            "Bystander"
+          ]
+        },
+        {
+          "name": "Organization",
+          "description": "A fallback type for any organization or institution not fitting more specific categories.",
+          "attributes": [
+            {
+              "name": "org_name",
+              "type": "text",
+              "description": "The official name of the organization."
+            },
+            {
+              "name": "org_industry",
+              "type": "text",
+              "description": "The industry or sector the organization operates in."
+            }
+          ],
+          "examples": [
+            "Small NGO",
+            "Local Business Association"
+          ]
+        }
+      ],
+      "edge_types": [
+        {
+          "name": "POSTS_ABOUT",
+          "description": "An agent creates and publishes content related to an entity or event on social media.",
+          "source_targets": [
+            {
+              "source": "Programmer",
+              "target": "Programmer"
+            },
+            {
+              "source": "Programmer",
+              "target": "Student"
+            },
+            {
+              "source": "Programmer",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "Programmer",
+              "target": "Organization"
+            },
+            {
+              "source": "Student",
+              "target": "Programmer"
+            },
+            {
+              "source": "Student",
+              "target": "Student"
+            },
+            {
+              "source": "Student",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "Student",
+              "target": "Organization"
+            },
+            {
+              "source": "Educator",
+              "target": "Programmer"
+            },
+            {
+              "source": "Educator",
+              "target": "Student"
+            },
+            {
+              "source": "Educator",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "Educator",
+              "target": "Organization"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Programmer"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Student"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Organization"
+            },
+            {
+              "source": "TechEnthusiast",
+              "target": "Programmer"
+            },
+            {
+              "source": "TechEnthusiast",
+              "target": "Student"
+            },
+            {
+              "source": "TechEnthusiast",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "TechEnthusiast",
+              "target": "Organization"
+            },
+            {
+              "source": "Parent",
+              "target": "Programmer"
+            },
+            {
+              "source": "Parent",
+              "target": "Student"
+            },
+            {
+              "source": "Parent",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "Parent",
+              "target": "Organization"
+            },
+            {
+              "source": "LocalCommunityRepresentative",
+              "target": "Programmer"
+            },
+            {
+              "source": "LocalCommunityRepresentative",
+              "target": "Student"
+            },
+            {
+              "source": "LocalCommunityRepresentative",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "LocalCommunityRepresentative",
+              "target": "Organization"
+            },
+            {
+              "source": "Person",
+              "target": "Programmer"
+            },
+            {
+              "source": "Person",
+              "target": "Student"
+            },
+            {
+              "source": "Person",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "Person",
+              "target": "Organization"
+            },
+            {
+              "source": "Organization",
+              "target": "Programmer"
+            },
+            {
+              "source": "Organization",
+              "target": "Student"
+            },
+            {
+              "source": "Organization",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "Organization",
+              "target": "Organization"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "COMMENTS_ON",
+          "description": "An agent provides feedback or a reaction to content posted by another agent.",
+          "source_targets": [
+            {
+              "source": "Programmer",
+              "target": "Programmer"
+            },
+            {
+              "source": "Programmer",
+              "target": "Student"
+            },
+            {
+              "source": "Programmer",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "Programmer",
+              "target": "Organization"
+            },
+            {
+              "source": "Student",
+              "target": "Programmer"
+            },
+            {
+              "source": "Student",
+              "target": "Student"
+            },
+            {
+              "source": "Student",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "Student",
+              "target": "Organization"
+            },
+            {
+              "source": "Educator",
+              "target": "Programmer"
+            },
+            {
+              "source": "Educator",
+              "target": "Student"
+            },
+            {
+              "source": "Educator",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "Educator",
+              "target": "Organization"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Programmer"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Student"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Organization"
+            },
+            {
+              "source": "TechEnthusiast",
+              "target": "Programmer"
+            },
+            {
+              "source": "TechEnthusiast",
+              "target": "Student"
+            },
+            {
+              "source": "TechEnthusiast",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "TechEnthusiast",
+              "target": "Organization"
+            },
+            {
+              "source": "Parent",
+              "target": "Programmer"
+            },
+            {
+              "source": "Parent",
+              "target": "Student"
+            },
+            {
+              "source": "Parent",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "Parent",
+              "target": "Organization"
+            },
+            {
+              "source": "LocalCommunityRepresentative",
+              "target": "Programmer"
+            },
+            {
+              "source": "LocalCommunityRepresentative",
+              "target": "Student"
+            },
+            {
+              "source": "LocalCommunityRepresentative",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "LocalCommunityRepresentative",
+              "target": "Organization"
+            },
+            {
+              "source": "Person",
+              "target": "Programmer"
+            },
+            {
+              "source": "Person",
+              "target": "Student"
+            },
+            {
+              "source": "Person",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "Person",
+              "target": "Organization"
+            },
+            {
+              "source": "Organization",
+              "target": "Programmer"
+            },
+            {
+              "source": "Organization",
+              "target": "Student"
+            },
+            {
+              "source": "Organization",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "Organization",
+              "target": "Organization"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "REPORTS_ON",
+          "description": "A media entity publishes news or an account about another entity or event.",
+          "source_targets": [
+            {
+              "source": "MediaOutlet",
+              "target": "Programmer"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Student"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Educator"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Organization"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "STUDIES_AT",
+          "description": "A student is currently enrolled in an educational institution.",
+          "source_targets": [
+            {
+              "source": "Student",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "Student",
+              "target": "Organization"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "SUPPORTS",
+          "description": "An agent expresses approval, endorsement, or encouragement towards another agent.",
+          "source_targets": [
+            {
+              "source": "Educator",
+              "target": "Student"
+            },
+            {
+              "source": "Educator",
+              "target": "Programmer"
+            },
+            {
+              "source": "Parent",
+              "target": "Student"
+            },
+            {
+              "source": "Parent",
+              "target": "Programmer"
+            },
+            {
+              "source": "LocalCommunityRepresentative",
+              "target": "Student"
+            },
+            {
+              "source": "LocalCommunityRepresentative",
+              "target": "Programmer"
+            },
+            {
+              "source": "Person",
+              "target": "Student"
+            },
+            {
+              "source": "Person",
+              "target": "Programmer"
+            },
+            {
+              "source": "Organization",
+              "target": "Student"
+            },
+            {
+              "source": "Organization",
+              "target": "Programmer"
+            },
+            {
+              "source": "TechEnthusiast",
+              "target": "Programmer"
+            },
+            {
+              "source": "TechEnthusiast",
+              "target": "Student"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "FOLLOWS",
+          "description": "An agent subscribes to or tracks another agent's social media content.",
+          "source_targets": [
+            {
+              "source": "Person",
+              "target": "Person"
+            },
+            {
+              "source": "Person",
+              "target": "Organization"
+            },
+            {
+              "source": "Organization",
+              "target": "Person"
+            },
+            {
+              "source": "Organization",
+              "target": "Organization"
+            },
+            {
+              "source": "Programmer",
+              "target": "TechEnthusiast"
+            },
+            {
+              "source": "TechEnthusiast",
+              "target": "Programmer"
+            },
+            {
+              "source": "Student",
+              "target": "Educator"
+            },
+            {
+              "source": "Educator",
+              "target": "Student"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "REPOSTS",
+          "description": "An agent shares content originally posted by another agent to their own social media feed.",
+          "source_targets": [
+            {
+              "source": "Programmer",
+              "target": "Programmer"
+            },
+            {
+              "source": "Programmer",
+              "target": "Student"
+            },
+            {
+              "source": "Programmer",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "Programmer",
+              "target": "Organization"
+            },
+            {
+              "source": "Student",
+              "target": "Programmer"
+            },
+            {
+              "source": "Student",
+              "target": "Student"
+            },
+            {
+              "source": "Student",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "Student",
+              "target": "Organization"
+            },
+            {
+              "source": "Educator",
+              "target": "Programmer"
+            },
+            {
+              "source": "Educator",
+              "target": "Student"
+            },
+            {
+              "source": "Educator",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "Educator",
+              "target": "Organization"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Programmer"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Student"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Organization"
+            },
+            {
+              "source": "TechEnthusiast",
+              "target": "Programmer"
+            },
+            {
+              "source": "TechEnthusiast",
+              "target": "Student"
+            },
+            {
+              "source": "TechEnthusiast",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "TechEnthusiast",
+              "target": "Organization"
+            },
+            {
+              "source": "Parent",
+              "target": "Programmer"
+            },
+            {
+              "source": "Parent",
+              "target": "Student"
+            },
+            {
+              "source": "Parent",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "Parent",
+              "target": "Organization"
+            },
+            {
+              "source": "LocalCommunityRepresentative",
+              "target": "Programmer"
+            },
+            {
+              "source": "LocalCommunityRepresentative",
+              "target": "Student"
+            },
+            {
+              "source": "LocalCommunityRepresentative",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "LocalCommunityRepresentative",
+              "target": "Organization"
+            },
+            {
+              "source": "Person",
+              "target": "Programmer"
+            },
+            {
+              "source": "Person",
+              "target": "Student"
+            },
+            {
+              "source": "Person",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "Person",
+              "target": "Organization"
+            },
+            {
+              "source": "Organization",
+              "target": "Programmer"
+            },
+            {
+              "source": "Organization",
+              "target": "Student"
+            },
+            {
+              "source": "Organization",
+              "target": "VocationalSchool"
+            },
+            {
+              "source": "Organization",
+              "target": "Organization"
+            }
+          ],
+          "attributes": []
+        }
+      ]
+    },
+    "updated_at": "2026-04-11T20:24:07.084002"
+  }
+}

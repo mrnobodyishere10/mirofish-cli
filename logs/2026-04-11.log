@@ -1,0 +1,401 @@
+[2026-04-11 12:08:46] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:08:46] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 1/3), retrying in 2.0s: Codex CLI failed: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:08:49] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:08:49] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 2/3), retrying in 4.0s: Codex CLI failed: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:08:54] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:12:11] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:12:11] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 1/3), retrying in 2.0s: Codex CLI failed: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:12:14] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:12:14] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 2/3), retrying in 4.0s: Codex CLI failed: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:12:19] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:15:02] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:15:02] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 1/3), retrying in 2.0s: Codex CLI failed: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:15:05] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:15:05] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 2/3), retrying in 4.0s: Codex CLI failed: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:15:10] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:26:34] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:26:34] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 1/3), retrying in 2.0s: Codex CLI failed: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:26:37] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:26:37] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 2/3), retrying in 4.0s: Codex CLI failed: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:26:41] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:36:09] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:36:09] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 1/3), retrying in 2.0s: Codex CLI failed: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:36:12] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:36:12] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 2/3), retrying in 4.0s: Codex CLI failed: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:36:17] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:40:51] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:40:51] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 1/3), retrying in 2.0s: Codex CLI failed: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:40:54] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:40:54] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 2/3), retrying in 4.0s: Codex CLI failed: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:40:59] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Failed to load c++ bson extension, using pure JS version
+
+[2026-04-11 12:45:04] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: file:///data/data/com.termux/files/usr/lib/node_modules/@openai/codex/bin/codex.js:100
+    throw new Error(
+          ^
+
+Error: Missing optional dependency @openai/codex-linux-arm64. Reinstall Codex: 
+[2026-04-11 12:45:04] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 1/3), retrying in 2.0s: Codex CLI failed: file:///data/data/com.termux/files/usr/lib/node_modules/@openai/codex/bin/codex.js:100
+    throw new Error(
+          ^
+
+Error: Missing optional dependency @openai/codex-linux-arm64. Reinstall Codex: 
+[2026-04-11 12:45:06] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: file:///data/data/com.termux/files/usr/lib/node_modules/@openai/codex/bin/codex.js:100
+    throw new Error(
+          ^
+
+Error: Missing optional dependency @openai/codex-linux-arm64. Reinstall Codex: 
+[2026-04-11 12:45:06] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 2/3), retrying in 4.0s: Codex CLI failed: file:///data/data/com.termux/files/usr/lib/node_modules/@openai/codex/bin/codex.js:100
+    throw new Error(
+          ^
+
+Error: Missing optional dependency @openai/codex-linux-arm64. Reinstall Codex: 
+[2026-04-11 12:45:10] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: file:///data/data/com.termux/files/usr/lib/node_modules/@openai/codex/bin/codex.js:100
+    throw new Error(
+          ^
+
+Error: Missing optional dependency @openai/codex-linux-arm64. Reinstall Codex: 
+[2026-04-11 12:50:14] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/bin/codex", line 3, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+
+[2026-04-11 12:50:14] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 1/3), retrying in 2.0s: Codex CLI failed: Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/bin/codex", line 3, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+
+[2026-04-11 12:50:16] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/bin/codex", line 3, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+
+[2026-04-11 12:50:16] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 2/3), retrying in 4.0s: Codex CLI failed: Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/bin/codex", line 3, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+
+[2026-04-11 12:50:21] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/bin/codex", line 3, in <module>
+    import requests
+ModuleNotFoundError: No module named 'requests'
+
+[2026-04-11 13:01:08] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Bridge Error: 404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions
+
+[2026-04-11 13:01:08] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 1/3), retrying in 2.0s: Codex CLI failed: Bridge Error: 404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions
+
+[2026-04-11 13:01:13] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Bridge Error: 404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions
+
+[2026-04-11 13:01:13] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 2/3), retrying in 4.0s: Codex CLI failed: Bridge Error: 404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions
+
+[2026-04-11 13:01:20] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Bridge Error: 404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions
+
+[2026-04-11 13:06:55] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Bridge Error: 404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY58DPB0ZB98
+
+[2026-04-11 13:06:55] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 1/3), retrying in 2.0s: Codex CLI failed: Bridge Error: 404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY58DPB0ZB98
+
+[2026-04-11 13:06:59] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Bridge Error: 404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY58DPB0ZB98
+
+[2026-04-11 13:06:59] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 2/3), retrying in 4.0s: Codex CLI failed: Bridge Error: 404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY58DPB0ZB98
+
+[2026-04-11 13:07:07] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Bridge Error: 404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY58DPB0ZB98
+
+[2026-04-11 13:30:08] INFO [mirofish.tools.generate_ontology.execute:113] Ontology generated for project proj_8ed5d8008f0c
+[2026-04-11 13:30:08] INFO [mirofish.build.run_build:93] [848a3028-196a-4608-aac0-4b38ed38c1d1] Starting graph build...
+[2026-04-11 13:30:08] INFO [mirofish.graph_db.create_graph:207] Created graph: mirofish_ffe4e22c1fb64dce (tugas)
+[2026-04-11 13:30:08] INFO [mirofish.graph_db.set_ontology:222] Set ontology for graph mirofish_ffe4e22c1fb64dce: 10 entity types, 8 edge types
+[2026-04-11 13:30:18] DEBUG [mirofish.entity_extractor.extract:134] Extracted 2 entities, 1 relationships
+[2026-04-11 13:30:18] INFO [mirofish.entity_extractor.extract_batch:215] Batch extraction complete: 2 unique entities, 1 unique relationships from 1 chunks
+[2026-04-11 13:30:18] INFO [mirofish.graph_builder._populate_graph:334] Graph mirofish_ffe4e22c1fb64dce populated: 2 nodes, 1 edges
+[2026-04-11 13:30:18] INFO [mirofish.simulation.create_simulation:270] Created simulation: sim_85a1491e265c, project=proj_8ed5d8008f0c, graph=mirofish_ffe4e22c1fb64dce
+[2026-04-11 13:30:18] INFO [mirofish.entity_reader.filter_defined_entities:216] Filtering entities in graph mirofish_ffe4e22c1fb64dce...
+[2026-04-11 13:30:18] INFO [mirofish.entity_reader.get_all_nodes:117] Fetching all nodes from graph mirofish_ffe4e22c1fb64dce...
+[2026-04-11 13:30:18] INFO [mirofish.entity_reader.get_all_nodes:130] Fetched 2 nodes
+[2026-04-11 13:30:18] INFO [mirofish.entity_reader.filter_defined_entities:290] Filtering complete: 2 total nodes, 2 matched, types: {'Student', 'EducationalInstitution'}
+[2026-04-11 13:30:18] INFO [mirofish.tools.prepare_simulation.start:115] Expected entity count for sim_85a1491e265c: 2
+[2026-04-11 13:30:18] INFO [mirofish.entity_reader.filter_defined_entities:216] Filtering entities in graph mirofish_ffe4e22c1fb64dce...
+[2026-04-11 13:30:18] INFO [mirofish.entity_reader.get_all_nodes:117] Fetching all nodes from graph mirofish_ffe4e22c1fb64dce...
+[2026-04-11 13:30:18] INFO [mirofish.entity_reader.get_all_nodes:130] Fetched 2 nodes
+[2026-04-11 13:30:18] INFO [mirofish.entity_reader.get_all_edges:143] Fetching all edges from graph mirofish_ffe4e22c1fb64dce...
+[2026-04-11 13:30:18] INFO [mirofish.entity_reader.get_all_edges:157] Fetched 1 edges
+[2026-04-11 13:30:18] INFO [mirofish.entity_reader.filter_defined_entities:290] Filtering complete: 2 total nodes, 2 matched, types: {'Student', 'EducationalInstitution'}
+[2026-04-11 13:30:18] INFO [mirofish.oasis_profile.generate_profiles_from_entities:804] CLI LLM provider detected (codex-cli), reducing profile generation parallelism from 5 to 4
+[2026-04-11 13:30:18] INFO [mirofish.oasis_profile.generate_profiles_from_entities:876] Starting parallel generation of 2 Agent personas (parallelism: 4)...
+[2026-04-11 13:30:18] INFO [mirofish.oasis_profile._search_kuzu_for_entity:341] Graph search completed: Vito, retrieved 1 facts, 3 related nodes
+[2026-04-11 13:30:18] INFO [mirofish.oasis_profile._search_kuzu_for_entity:341] Graph search completed: SMK Kerinci, retrieved 1 facts, 3 related nodes
+[2026-04-11 13:30:26] DEBUG [mirofish.oasis_profile._print_generated_profile:961] 
+----------------------------------------------------------------------
+[Generated] SMK Kerinci (EducationalInstitution)
+----------------------------------------------------------------------
+Username: smk_kerinci_720
+
+[Bio]
+SMK Kerinci: Fostering vocational excellence and innovation in Kerinci. We empower students like Vito with practical skills for the future, building a foundation for success in technology and industry. Dedicated to quality education and community growth.
+
+[Detailed Persona]
+SMK Kerinci serves as a leading vocational high school dedicated to equipping students with practical skills and innovative knowledge for diverse industries. Our communication style is professional, encouraging, and informative, highlighting student achievements and educational programs. We officially support hands-on learning, technological literacy, and community engagement. Our institution takes pride in students like Vito, whose success in installing MiroFish CLI on Android exemplifies our commitment to fostering tech-savvy individuals prepared for real-world challenges. We continuously strive to create an environment where students can excel in vocational pursuits.
+
+[Basic Attributes]
+Age: 30 | Gender: other | MBTI: ESTJ
+Profession: Vocational High School | Country: Indonesia
+Interested Topics: Vocational education, Technology, Student development, Innovation, Skill training, Community development, Android development, CLI tools
+----------------------------------------------------------------------
+[2026-04-11 13:30:26] INFO [mirofish.oasis_profile.generate_profiles_from_entities:912] [1/2] Successfully generated persona: SMK Kerinci (EducationalInstitution)
+[2026-04-11 13:30:28] DEBUG [mirofish.oasis_profile._print_generated_profile:961] 
+----------------------------------------------------------------------
+[Generated] Vito (Student)
+----------------------------------------------------------------------
+Username: vito_967
+
+[Bio]
+SMK Kerinci student & Android modder. Successfully installed MiroFish CLI on Android with Termux & Proot-Distro. Passionate about mobile tech and Linux. Always tinkering, always learning. Future developer in the making!
+
+[Detailed Persona]
+Vito is a bright vocational high school student from SMK Kerinci, Indonesia, specializing in IT. He's an ambitious self-learner, driven by a passion for exploring the capabilities of mobile technology, especially Android. His recent success in installing MiroFish CLI on Android using Termux and Proot-Distro highlights his practical problem-solving skills and tenacity. Vito communicates with a confident, helpful, and slightly technical tone, often sharing his discoveries, troubleshooting tips, or asking nuanced questions in online tech communities. He champions open-source solutions and believes in hands-on experimentation to push technological boundaries. He's always keen to learn and apply new skills.
+
+[Basic Attributes]
+Age: 17 | Gender: male | MBTI: ISTP
+Profession: Student | Country: Indonesia
+Interested Topics: Android, Linux, CLI Tools, Termux, Proot-Distro, Mobile Computing, Open Source, Tech Hacks, Programming
+----------------------------------------------------------------------
+[2026-04-11 13:30:28] INFO [mirofish.oasis_profile.generate_profiles_from_entities:912] [2/2] Successfully generated persona: Vito (Student)
+[2026-04-11 13:30:28] INFO [mirofish.oasis_profile.generate_profiles_from_entities:930] Persona generation complete: 2 agents
+[2026-04-11 13:30:28] INFO [mirofish.oasis_profile._save_reddit_json:1109] Saved 2 Reddit Profiles to /root/mirofish-cli/app/services/../../uploads/simulations/sim_85a1491e265c/reddit_profiles.json (JSON format, includes user_id field)
+[2026-04-11 13:30:28] INFO [mirofish.oasis_profile._save_twitter_csv:1035] Saved 2 Twitter Profiles to /root/mirofish-cli/app/services/../../uploads/simulations/sim_85a1491e265c/twitter_profiles.csv (OASIS CSV format)
+[2026-04-11 13:30:28] INFO [mirofish.simulation_config.generate_config:260] Starting intelligent simulation config generation: simulation_id=sim_85a1491e265c, entity_count=2
+[2026-04-11 13:30:28] INFO [mirofish.simulation_config.report_progress:272] [1/4] Generating time configuration...
+[2026-04-11 13:30:38] WARNING [mirofish.simulation_config._parse_time_config:587] agents_per_hour_min >= max, corrected to 1
+[2026-04-11 13:30:38] INFO [mirofish.simulation_config.report_progress:272] [2/4] Generating event configuration and trending topics...
+[2026-04-11 13:30:48] INFO [mirofish.simulation_config.report_progress:272] [3/4] Generating Agent configs (1-2/2)...
+[2026-04-11 13:31:00] INFO [mirofish.simulation_config.generate_config:319] Assigning suitable publisher Agents to initial posts...
+[2026-04-11 13:31:00] INFO [mirofish.simulation_config._assign_initial_post_agents:765] Initial post assignment: poster_type='educationalinstitution' -> agent_id=0
+[2026-04-11 13:31:00] INFO [mirofish.simulation_config._assign_initial_post_agents:765] Initial post assignment: poster_type='student' -> agent_id=1
+[2026-04-11 13:31:00] INFO [mirofish.simulation_config.report_progress:272] [4/4] Generating platform configuration...
+[2026-04-11 13:31:00] INFO [mirofish.simulation_config.generate_config:366] Simulation config generation complete: 2 Agent configs
+[2026-04-11 13:31:00] INFO [mirofish.simulation.prepare_simulation:493] Simulation preparation completed: sim_85a1491e265c, entities=2, profiles=2
+[2026-04-11 13:31:00] INFO [mirofish.simulation_runner.start_simulation:447] Simulation started successfully: sim_85a1491e265c, pid=31895, platform=parallel
+[2026-04-11 13:31:33] ERROR [mirofish.simulation_runner._monitor_simulation:524] Simulation failed: sim_85a1491e265c, error=Process exit code: 1, error: Loaded environment config: /root/mirofish-cli/.env
+Error: missing dependency cannot import name 'deserialize' from 'safetensors' (unknown location)
+Please install first: pip install oasis-ai camel-ai
+
+[2026-04-11 14:37:57] INFO [mirofish.tools.generate_ontology.execute:113] Ontology generated for project proj_2c5ff50a4a3d
+[2026-04-11 14:37:57] INFO [mirofish.build.run_build:93] [6acff84b-ee63-4bbc-b474-1af2a4e067bf] Starting graph build...
+[2026-04-11 14:37:57] INFO [mirofish.graph_db.create_graph:207] Created graph: mirofish_696b328c87b94735 (tugas)
+[2026-04-11 14:37:57] INFO [mirofish.graph_db.set_ontology:222] Set ontology for graph mirofish_696b328c87b94735: 10 entity types, 8 edge types
+[2026-04-11 14:38:08] DEBUG [mirofish.entity_extractor.extract:134] Extracted 2 entities, 1 relationships
+[2026-04-11 14:38:08] INFO [mirofish.entity_extractor.extract_batch:215] Batch extraction complete: 2 unique entities, 1 unique relationships from 1 chunks
+[2026-04-11 14:38:08] INFO [mirofish.graph_builder._populate_graph:334] Graph mirofish_696b328c87b94735 populated: 2 nodes, 1 edges
+[2026-04-11 14:38:08] INFO [mirofish.simulation.create_simulation:270] Created simulation: sim_fec3b4b70af6, project=proj_2c5ff50a4a3d, graph=mirofish_696b328c87b94735
+[2026-04-11 14:38:08] INFO [mirofish.entity_reader.filter_defined_entities:216] Filtering entities in graph mirofish_696b328c87b94735...
+[2026-04-11 14:38:08] INFO [mirofish.entity_reader.get_all_nodes:117] Fetching all nodes from graph mirofish_696b328c87b94735...
+[2026-04-11 14:38:08] INFO [mirofish.entity_reader.get_all_nodes:130] Fetched 2 nodes
+[2026-04-11 14:38:08] INFO [mirofish.entity_reader.filter_defined_entities:290] Filtering complete: 2 total nodes, 2 matched, types: {'StudentProgrammer', 'VocationalSchool'}
+[2026-04-11 14:38:08] INFO [mirofish.tools.prepare_simulation.start:115] Expected entity count for sim_fec3b4b70af6: 2
+[2026-04-11 14:38:08] INFO [mirofish.entity_reader.filter_defined_entities:216] Filtering entities in graph mirofish_696b328c87b94735...
+[2026-04-11 14:38:08] INFO [mirofish.entity_reader.get_all_nodes:117] Fetching all nodes from graph mirofish_696b328c87b94735...
+[2026-04-11 14:38:08] INFO [mirofish.entity_reader.get_all_nodes:130] Fetched 2 nodes
+[2026-04-11 14:38:08] INFO [mirofish.entity_reader.get_all_edges:143] Fetching all edges from graph mirofish_696b328c87b94735...
+[2026-04-11 14:38:08] INFO [mirofish.entity_reader.get_all_edges:157] Fetched 1 edges
+[2026-04-11 14:38:08] INFO [mirofish.entity_reader.filter_defined_entities:290] Filtering complete: 2 total nodes, 2 matched, types: {'StudentProgrammer', 'VocationalSchool'}
+[2026-04-11 14:38:08] INFO [mirofish.oasis_profile.generate_profiles_from_entities:804] CLI LLM provider detected (codex-cli), reducing profile generation parallelism from 5 to 4
+[2026-04-11 14:38:08] INFO [mirofish.oasis_profile.generate_profiles_from_entities:876] Starting parallel generation of 2 Agent personas (parallelism: 4)...
+[2026-04-11 14:38:08] INFO [mirofish.oasis_profile._search_kuzu_for_entity:341] Graph search completed: Vito, retrieved 1 facts, 1 related nodes
+[2026-04-11 14:38:08] INFO [mirofish.oasis_profile._search_kuzu_for_entity:341] Graph search completed: SMK, retrieved 1 facts, 3 related nodes
+[2026-04-11 14:38:18] DEBUG [mirofish.oasis_profile._print_generated_profile:961] 
+----------------------------------------------------------------------
+[Generated] Vito (StudentProgrammer)
+----------------------------------------------------------------------
+Username: vito_615
+
+[Bio]
+Vito, a passionate Student Programmer from Kerinci's Vocational High School. Exploring the world of code, building innovative solutions, and sharpening skills in software development. Follow my journey!
+
+[Detailed Persona]
+Vito represents a dedicated student programmer from a Vocational High School (SMK) in Kerinci, Indonesia. This profile functions to document and showcase their journey in software development, highlighting projects and acquired skills. Communication is enthusiastic, informative, and collaborative, aimed at engaging with the broader tech community. The tone is professional yet approachable, reflecting a learner eager to share and grow. Vito strongly advocates for the practical, skill-based education offered by vocational schools and believes in the power of technology to drive local innovation. Their identity is intrinsically linked to being a programmer from an SMK in Kerinci, embodying the spirit of local talent in the tech field.
+
+[Basic Attributes]
+Age: 30 | Gender: other | MBTI: INTP
+Profession: Vocational Student Programmer | Country: Indonesia
+Interested Topics: Programming, Web Development, Mobile Development, Software Engineering, Vocational Education, Indonesian Tech Community, Problem Solving, Open Source
+----------------------------------------------------------------------
+[2026-04-11 14:38:18] INFO [mirofish.oasis_profile.generate_profiles_from_entities:912] [1/2] Successfully generated persona: Vito (StudentProgrammer)
+[2026-04-11 14:38:19] DEBUG [mirofish.oasis_profile._print_generated_profile:961] 
+----------------------------------------------------------------------
+[Generated] SMK (VocationalSchool)
+----------------------------------------------------------------------
+Username: smk_839
+
+[Bio]
+Official account for SMK Kerinci. Fostering future-ready professionals through practical skills, innovation, and dedicated vocational training. Empowering youth for Indonesia's skilled workforce. #VocationalEducation #Kerinci
+
+[Detailed Persona]
+SMK Kerinci serves as a leading vocational high school dedicated to equipping students with practical skills and industry-relevant knowledge for immediate employment or higher education. Our communication is professional, inspiring, and informative, highlighting student achievements, program advancements, and partnerships. We firmly advocate for robust vocational training as a cornerstone for national development, emphasizing hands-on learning, technological proficiency, and strong industry linkages. We are the proud institution where students like Vito, a promising programmer from Kerinci, hone their talents, demonstrating our commitment to producing skilled professionals and contributing to the local and national workforce.
+
+[Basic Attributes]
+Age: 30 | Gender: other | MBTI: ESTJ
+Profession: Vocational High School Education | Country: Indonesia
+Interested Topics: vocational training, skill development, youth employment, technology education, industry partnerships, Kerinci development, student success, programming, practical skills
+----------------------------------------------------------------------
+[2026-04-11 14:38:19] INFO [mirofish.oasis_profile.generate_profiles_from_entities:912] [2/2] Successfully generated persona: SMK (VocationalSchool)
+[2026-04-11 14:38:19] INFO [mirofish.oasis_profile.generate_profiles_from_entities:930] Persona generation complete: 2 agents
+[2026-04-11 14:38:19] INFO [mirofish.oasis_profile._save_reddit_json:1109] Saved 2 Reddit Profiles to /root/mirofish-cli/app/services/../../uploads/simulations/sim_fec3b4b70af6/reddit_profiles.json (JSON format, includes user_id field)
+[2026-04-11 14:38:19] INFO [mirofish.oasis_profile._save_twitter_csv:1035] Saved 2 Twitter Profiles to /root/mirofish-cli/app/services/../../uploads/simulations/sim_fec3b4b70af6/twitter_profiles.csv (OASIS CSV format)
+[2026-04-11 14:38:19] INFO [mirofish.simulation_config.generate_config:260] Starting intelligent simulation config generation: simulation_id=sim_fec3b4b70af6, entity_count=2
+[2026-04-11 14:38:19] INFO [mirofish.simulation_config.report_progress:272] [1/4] Generating time configuration...
+[2026-04-11 14:38:28] WARNING [mirofish.simulation_config._parse_time_config:587] agents_per_hour_min >= max, corrected to 1
+[2026-04-11 14:38:28] INFO [mirofish.simulation_config.report_progress:272] [2/4] Generating event configuration and trending topics...
+[2026-04-11 14:38:36] INFO [mirofish.simulation_config.report_progress:272] [3/4] Generating Agent configs (1-2/2)...
+[2026-04-11 14:38:47] INFO [mirofish.simulation_config.generate_config:319] Assigning suitable publisher Agents to initial posts...
+[2026-04-11 14:38:47] INFO [mirofish.simulation_config._assign_initial_post_agents:765] Initial post assignment: poster_type='studentprogrammer' -> agent_id=1
+[2026-04-11 14:38:47] INFO [mirofish.simulation_config._assign_initial_post_agents:765] Initial post assignment: poster_type='vocationalschool' -> agent_id=0
+[2026-04-11 14:38:47] INFO [mirofish.simulation_config.report_progress:272] [4/4] Generating platform configuration...
+[2026-04-11 14:38:47] INFO [mirofish.simulation_config.generate_config:366] Simulation config generation complete: 2 Agent configs
+[2026-04-11 14:38:47] INFO [mirofish.simulation.prepare_simulation:493] Simulation preparation completed: sim_fec3b4b70af6, entities=2, profiles=2
+[2026-04-11 14:38:47] INFO [mirofish.simulation_runner.start_simulation:447] Simulation started successfully: sim_fec3b4b70af6, pid=3547, platform=parallel
+[2026-04-11 14:39:58] ERROR [mirofish.simulation_runner._monitor_simulation:524] Simulation failed: sim_fec3b4b70af6, error=Process exit code: 1, error: Loaded environment config: /root/mirofish-cli/.env
+Error: missing dependency cannot import name 'HashTrieMap' from 'rpds' (unknown location)
+Please install first: pip install oasis-ai camel-ai
+
+[2026-04-11 14:43:43] INFO [mirofish.tools.generate_ontology.execute:113] Ontology generated for project proj_511ff709d669
+[2026-04-11 14:43:43] INFO [mirofish.build.run_build:93] [c0bb5893-fdfb-4af3-880b-72ebf4644d77] Starting graph build...
+[2026-04-11 14:43:43] INFO [mirofish.graph_db.create_graph:207] Created graph: mirofish_632696b9e6084c99 (tugas)
+[2026-04-11 14:43:43] INFO [mirofish.graph_db.set_ontology:222] Set ontology for graph mirofish_632696b9e6084c99: 10 entity types, 10 edge types
+[2026-04-11 14:43:49] DEBUG [mirofish.entity_extractor.extract:134] Extracted 1 entities, 0 relationships
+[2026-04-11 14:43:49] INFO [mirofish.entity_extractor.extract_batch:215] Batch extraction complete: 1 unique entities, 0 unique relationships from 1 chunks
+[2026-04-11 14:43:49] INFO [mirofish.graph_builder._populate_graph:334] Graph mirofish_632696b9e6084c99 populated: 1 nodes, 0 edges
+[2026-04-11 14:43:49] INFO [mirofish.simulation.create_simulation:270] Created simulation: sim_83db21343364, project=proj_511ff709d669, graph=mirofish_632696b9e6084c99
+[2026-04-11 14:43:49] INFO [mirofish.entity_reader.filter_defined_entities:216] Filtering entities in graph mirofish_632696b9e6084c99...
+[2026-04-11 14:43:49] INFO [mirofish.entity_reader.get_all_nodes:117] Fetching all nodes from graph mirofish_632696b9e6084c99...
+[2026-04-11 14:43:49] INFO [mirofish.entity_reader.get_all_nodes:130] Fetched 1 nodes
+[2026-04-11 14:43:49] INFO [mirofish.entity_reader.filter_defined_entities:290] Filtering complete: 1 total nodes, 1 matched, types: {'VocationalStudent'}
+[2026-04-11 14:43:49] INFO [mirofish.tools.prepare_simulation.start:115] Expected entity count for sim_83db21343364: 1
+[2026-04-11 14:43:49] INFO [mirofish.entity_reader.filter_defined_entities:216] Filtering entities in graph mirofish_632696b9e6084c99...
+[2026-04-11 14:43:49] INFO [mirofish.entity_reader.get_all_nodes:117] Fetching all nodes from graph mirofish_632696b9e6084c99...
+[2026-04-11 14:43:49] INFO [mirofish.entity_reader.get_all_nodes:130] Fetched 1 nodes
+[2026-04-11 14:43:49] INFO [mirofish.entity_reader.get_all_edges:143] Fetching all edges from graph mirofish_632696b9e6084c99...
+[2026-04-11 14:43:49] INFO [mirofish.entity_reader.get_all_edges:157] Fetched 0 edges
+[2026-04-11 14:43:49] INFO [mirofish.entity_reader.filter_defined_entities:290] Filtering complete: 1 total nodes, 1 matched, types: {'VocationalStudent'}
+[2026-04-11 14:43:50] INFO [mirofish.oasis_profile.generate_profiles_from_entities:804] CLI LLM provider detected (codex-cli), reducing profile generation parallelism from 5 to 4
+[2026-04-11 14:43:50] INFO [mirofish.oasis_profile.generate_profiles_from_entities:876] Starting parallel generation of 1 Agent personas (parallelism: 4)...
+[2026-04-11 14:43:50] INFO [mirofish.oasis_profile._search_kuzu_for_entity:341] Graph search completed: Vito, retrieved 0 facts, 1 related nodes
+[2026-04-11 14:43:58] DEBUG [mirofish.oasis_profile._print_generated_profile:961] 
+----------------------------------------------------------------------
+[Generated] Vito (VocationalStudent)
+----------------------------------------------------------------------
+Username: vito_629
+
+[Bio]
+Vito, a vocational high school programmer from Kerinci, celebrates hands-on innovation. Known for successfully installing MiroFish CLI on Android, I share practical tech insights and explore new frontiers in mobile development. Passionate about empowering fellow students with real-world skills and open-source solutions.
+
+[Detailed Persona]
+Vito represents the spirit of practical innovation within vocational education. As a programmer from Kerinci, his function is to explore, experiment, and share technical achievements, particularly in mobile development and CLI tools. His communication style is direct, enthusiastic, and highly technical, focusing on problem-solving and sharing detailed steps for complex tasks. Vito advocates for the accessibility of open-source tools and the power of hands-on learning, demonstrating that significant technical feats are achievable with vocational training. His profile is intrinsically linked to the successful installation of MiroFish CLI on Android, a practical demonstration of his skills and a beacon for aspiring young developers. He aims to inspire and educate others through his journey and discoveries.
+
+[Basic Attributes]
+Age: 30 | Gender: other | MBTI: ISTP
+Profession: Vocational Student Programmer & Android CLI Specialist | Country: Indonesia
+Interested Topics: Android development, CLI tools, MiroFish, Vocational education, Programming, Open Source, Mobile tech innovation
+----------------------------------------------------------------------
+[2026-04-11 14:43:58] INFO [mirofish.oasis_profile.generate_profiles_from_entities:912] [1/1] Successfully generated persona: Vito (VocationalStudent)
+[2026-04-11 14:43:58] INFO [mirofish.oasis_profile.generate_profiles_from_entities:930] Persona generation complete: 1 agents
+[2026-04-11 14:43:58] INFO [mirofish.oasis_profile._save_reddit_json:1109] Saved 1 Reddit Profiles to /root/mirofish-cli/app/services/../../uploads/simulations/sim_83db21343364/reddit_profiles.json (JSON format, includes user_id field)
+[2026-04-11 14:43:58] INFO [mirofish.oasis_profile._save_twitter_csv:1035] Saved 1 Twitter Profiles to /root/mirofish-cli/app/services/../../uploads/simulations/sim_83db21343364/twitter_profiles.csv (OASIS CSV format)
+[2026-04-11 14:43:58] INFO [mirofish.simulation_config.generate_config:260] Starting intelligent simulation config generation: simulation_id=sim_83db21343364, entity_count=1
+[2026-04-11 14:43:58] INFO [mirofish.simulation_config.report_progress:272] [1/4] Generating time configuration...
+[2026-04-11 14:44:18] WARNING [mirofish.simulation_config._parse_time_config:587] agents_per_hour_min >= max, corrected to 1
+[2026-04-11 14:44:18] INFO [mirofish.simulation_config.report_progress:272] [2/4] Generating event configuration and trending topics...
+[2026-04-11 14:44:29] INFO [mirofish.simulation_config.report_progress:272] [3/4] Generating Agent configs (1-1/1)...
+[2026-04-11 14:44:38] INFO [mirofish.simulation_config.generate_config:319] Assigning suitable publisher Agents to initial posts...
+[2026-04-11 14:44:38] INFO [mirofish.simulation_config._assign_initial_post_agents:765] Initial post assignment: poster_type='vocationalstudent' -> agent_id=0
+[2026-04-11 14:44:38] INFO [mirofish.simulation_config._assign_initial_post_agents:765] Initial post assignment: poster_type='vocationalstudent' -> agent_id=0
+[2026-04-11 14:44:38] INFO [mirofish.simulation_config._assign_initial_post_agents:765] Initial post assignment: poster_type='vocationalstudent' -> agent_id=0
+[2026-04-11 14:44:38] INFO [mirofish.simulation_config.report_progress:272] [4/4] Generating platform configuration...
+[2026-04-11 14:44:38] INFO [mirofish.simulation_config.generate_config:366] Simulation config generation complete: 1 Agent configs
+[2026-04-11 14:44:38] INFO [mirofish.simulation.prepare_simulation:493] Simulation preparation completed: sim_83db21343364, entities=1, profiles=1
+[2026-04-11 14:44:39] INFO [mirofish.simulation_runner.start_simulation:447] Simulation started successfully: sim_83db21343364, pid=5615, platform=parallel
+[2026-04-11 14:46:46] INFO [mirofish.oasis_llm.create_oasis_model:148] OASIS model: provider=codex-cli, model=codex-cli, mode=cli-bridge
+[2026-04-11 14:46:55] INFO [mirofish.oasis_llm.create_oasis_model:148] OASIS model: provider=codex-cli, model=codex-cli, mode=cli-bridge
+[2026-04-11 17:51:38] INFO [mirofish.simulation_runner.cleanup_all_simulations:1202] Cleaning up all simulation processes...
+[2026-04-11 17:51:38] INFO [mirofish.graph_memory_updater.stop_all:434] All graph memory updaters stopped
+[2026-04-11 17:51:38] INFO [mirofish.simulation_runner.cleanup_all_simulations:1215] Terminating simulation process: sim_83db21343364, pid=5615
+[2026-04-11 17:51:38] INFO [mirofish.simulation_runner._terminate_process:736] Terminating process group (Unix): simulation=sim_83db21343364, pgid=5615
+[2026-04-11 17:51:43] WARNING [mirofish.simulation_runner._terminate_process:745] Process group did not respond to SIGTERM, force terminating: sim_83db21343364
+[2026-04-11 17:51:43] INFO [mirofish.simulation_runner.cleanup_all_simulations:1242] Attempting to update state.json: /root/mirofish-cli/app/services/../../uploads/simulations/sim_83db21343364/state.json
+[2026-04-11 17:51:43] INFO [mirofish.simulation_runner.cleanup_all_simulations:1250] Updated state.json status to stopped: sim_83db21343364
+[2026-04-11 17:51:43] INFO [mirofish.simulation_runner.cleanup_all_simulations:1274] Simulation process cleanup completed
+[2026-04-11 17:58:17] INFO [mirofish.tools.generate_ontology.execute:113] Ontology generated for project proj_92a66095bd2b
+[2026-04-11 17:58:17] INFO [mirofish.build.run_build:93] [a0a535c9-ba34-4068-8f30-dfb90eda6de1] Starting graph build...
+[2026-04-11 17:58:17] INFO [mirofish.graph_db.create_graph:207] Created graph: mirofish_febbb7573d2c43da (tugas)
+[2026-04-11 17:58:17] INFO [mirofish.graph_db.set_ontology:222] Set ontology for graph mirofish_febbb7573d2c43da: 10 entity types, 6 edge types
+[2026-04-11 17:58:20] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Bridge Error: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY58DPB0ZB98
+
+[2026-04-11 17:58:20] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 1/3), retrying in 2.0s: Codex CLI failed: Bridge Error: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY58DPB0ZB98
+
+[2026-04-11 17:58:25] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Bridge Error: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY58DPB0ZB98
+
+[2026-04-11 17:58:25] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 2/3), retrying in 4.0s: Codex CLI failed: Bridge Error: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY58DPB0ZB98
+
+[2026-04-11 17:58:33] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Bridge Error: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY58DPB0ZB98
+
+[2026-04-11 17:58:33] WARNING [mirofish.entity_extractor.extract:138] Entity extraction failed for chunk: Codex CLI failed: Bridge Error: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY5
+[2026-04-11 17:58:33] INFO [mirofish.entity_extractor.extract_batch:215] Batch extraction complete: 0 unique entities, 0 unique relationships from 1 chunks
+[2026-04-11 17:58:33] INFO [mirofish.graph_builder._populate_graph:334] Graph mirofish_febbb7573d2c43da populated: 0 nodes, 0 edges
+[2026-04-11 17:58:33] INFO [mirofish.simulation.create_simulation:270] Created simulation: sim_9c45f5128d26, project=proj_92a66095bd2b, graph=mirofish_febbb7573d2c43da
+[2026-04-11 17:58:33] INFO [mirofish.entity_reader.filter_defined_entities:216] Filtering entities in graph mirofish_febbb7573d2c43da...
+[2026-04-11 17:58:33] INFO [mirofish.entity_reader.get_all_nodes:117] Fetching all nodes from graph mirofish_febbb7573d2c43da...
+[2026-04-11 17:58:33] INFO [mirofish.entity_reader.get_all_nodes:130] Fetched 0 nodes
+[2026-04-11 17:58:33] INFO [mirofish.entity_reader.filter_defined_entities:290] Filtering complete: 0 total nodes, 0 matched, types: set()
+[2026-04-11 17:58:33] INFO [mirofish.tools.prepare_simulation.start:115] Expected entity count for sim_9c45f5128d26: 0
+[2026-04-11 17:58:33] INFO [mirofish.entity_reader.filter_defined_entities:216] Filtering entities in graph mirofish_febbb7573d2c43da...
+[2026-04-11 17:58:33] INFO [mirofish.entity_reader.get_all_nodes:117] Fetching all nodes from graph mirofish_febbb7573d2c43da...
+[2026-04-11 17:58:33] INFO [mirofish.entity_reader.get_all_nodes:130] Fetched 0 nodes
+[2026-04-11 17:58:33] INFO [mirofish.entity_reader.get_all_edges:143] Fetching all edges from graph mirofish_febbb7573d2c43da...
+[2026-04-11 17:58:33] INFO [mirofish.entity_reader.get_all_edges:157] Fetched 0 edges
+[2026-04-11 17:58:33] INFO [mirofish.entity_reader.filter_defined_entities:290] Filtering complete: 0 total nodes, 0 matched, types: set()
+[2026-04-11 18:42:22] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Bridge Error: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY58DPB0ZB98
+
+[2026-04-11 18:42:22] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 1/3), retrying in 2.0s: Codex CLI failed: Bridge Error: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY58DPB0ZB98
+
+[2026-04-11 18:42:28] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Bridge Error: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY58DPB0ZB98
+
+[2026-04-11 18:42:28] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 2/3), retrying in 4.0s: Codex CLI failed: Bridge Error: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY58DPB0ZB98
+
+[2026-04-11 18:42:36] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Bridge Error: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY58DPB0ZB98
+
+[2026-04-11 18:49:24] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Bridge Error: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY58DPB0ZB98
+
+[2026-04-11 18:49:24] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 1/3), retrying in 2.0s: Codex CLI failed: Bridge Error: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY58DPB0ZB98
+
+[2026-04-11 18:49:30] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Bridge Error: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY58DPB0ZB98
+
+[2026-04-11 18:49:30] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 2/3), retrying in 4.0s: Codex CLI failed: Bridge Error: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY58DPB0ZB98
+
+[2026-04-11 18:49:38] ERROR [mirofish.llm_client._chat_codex_cli:147] Codex CLI error: Bridge Error: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyDbU5Iy9-nHY1xN7X9caApPY58DPB0ZB98
+

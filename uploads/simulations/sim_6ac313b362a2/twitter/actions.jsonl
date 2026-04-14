@@ -1,0 +1,8 @@
+{"timestamp": "2026-04-12T09:34:21.742684", "event_type": "simulation_start", "platform": "twitter", "total_rounds": 96, "agents_count": 2}
+{"round": 0, "timestamp": "2026-04-12T09:34:21.745119", "event_type": "round_start", "simulated_hour": 0}
+{"round": 0, "timestamp": "2026-04-12T09:34:21.746607", "agent_id": 1, "agent_name": "Vito", "action_type": "CREATE_POST", "action_args": {"content": "Bangga sekali bisa berhasil menginstal MiroFish CLI di Android saya pakai Termux dan Proot-Distro! Tantangannya lumayan, tapi akhirnya bisa jalan. Semoga ini bisa membuka banyak kemungkinan baru untuk pengembangan mobile. #MiroFishCLI #Android #Termux #ProotDistro #SMKBerinovasi"}, "result": null, "success": true}
+{"round": 0, "timestamp": "2026-04-12T09:34:21.747927", "agent_id": 0, "agent_name": "SMK Kerinci", "action_type": "CREATE_POST", "action_args": {"content": "Kami sangat mengapresiasi inovasi dan dedikasi Vito, salah satu siswa terbaik kami, yang telah berhasil menginstal MiroFish CLI di Android. Ini adalah bukti nyata bahwa talenta dari SMK Kerinci mampu bersaing dan menciptakan solusi teknologi. Sebuah pencapaian yang membanggakan! #SMKKerinci #PencapaianSiswa #InovasiTeknik #MiroFishCLI"}, "result": null, "success": true}
+{"round": 0, "timestamp": "2026-04-12T09:34:22.945263", "event_type": "round_end", "actions_count": 2}
+{"round": 1, "timestamp": "2026-04-12T09:34:22.947888", "event_type": "round_start", "simulated_hour": 0}
+{"round": 1, "timestamp": "2026-04-12T09:34:22.949245", "event_type": "round_end", "actions_count": 0}
+{"timestamp": "2026-04-12T09:34:22.950680", "event_type": "simulation_end", "platform": "twitter", "total_rounds": 1, "total_actions": 2}

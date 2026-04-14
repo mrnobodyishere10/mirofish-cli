@@ -1,0 +1,4 @@
+
+
+=== tugas.txt ===
+Vito, seorang programmer SMK dari Kerinci, berhasil menginstal MiroFish CLI di Android menggunakan Termux dan Proot-Distro. Analisis pencapaian teknis ini.

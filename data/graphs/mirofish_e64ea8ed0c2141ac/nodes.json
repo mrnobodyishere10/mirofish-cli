@@ -1,0 +1,52 @@
+[
+  {
+    "id": "de3b2dcf-aada-40bb-9d44-efde4a29701f",
+    "name": "Vito",
+    "label": "User",
+    "summary": "A social media user who is also a programmer from SMK Kerinci",
+    "facts": [],
+    "attributes": {},
+    "created_at": "2026-04-12T11:23:22.209587",
+    "updated_at": "2026-04-12T11:23:22.209630"
+  },
+  {
+    "id": "7736c606-58d4-4e1b-b61d-786f15d40d41",
+    "name": "Kerinci",
+    "label": "Organization",
+    "summary": "An organization or institution where Vito studies",
+    "facts": [],
+    "attributes": {},
+    "created_at": "2026-04-12T11:23:22.214753",
+    "updated_at": "2026-04-12T11:23:22.214795"
+  },
+  {
+    "id": "046403a7-eb50-4c04-af26-fcd2f0d319c1",
+    "name": "MiroFish CLI",
+    "label": "Organization",
+    "summary": "A company or institution that develops MiroFish CLI",
+    "facts": [],
+    "attributes": {},
+    "created_at": "2026-04-12T11:23:22.221637",
+    "updated_at": "2026-04-12T11:23:22.221677"
+  },
+  {
+    "id": "9c8d1460-78f2-40b4-b8db-3e2011e19e01",
+    "name": "Termux",
+    "label": "Organization",
+    "summary": "A company or institution that develops Termux",
+    "facts": [],
+    "attributes": {},
+    "created_at": "2026-04-12T11:23:22.228188",
+    "updated_at": "2026-04-12T11:23:22.228243"
+  },
+  {
+    "id": "fc592a11-51d6-48d5-80a1-f5f6d34ad1de",
+    "name": "Proot-Distro",
+    "label": "Organization",
+    "summary": "A company or institution that develops Proot-Distro",
+    "facts": [],
+    "attributes": {},
+    "created_at": "2026-04-12T11:23:22.236913",
+    "updated_at": "2026-04-12T11:23:22.236958"
+  }
+]

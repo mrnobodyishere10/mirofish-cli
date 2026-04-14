@@ -1,0 +1,21 @@
+{
+  "report_id": "report_c68371875264",
+  "simulation_id": "sim_01b70b1ed97d",
+  "graph_id": "mirofish_22b67f88092d404d",
+  "simulation_requirement": "Analisis pencapaian teknik Vito dalam menginstal sistem MiroFish-CLI ini di Android dan berikan saran untuk langkah selanjutnya",
+  "status": "completed",
+  "outline": {
+    "title": "Simulation Report",
+    "summary": "",
+    "sections": [
+      {
+        "title": "Simulation Report",
+        "content": "{\"title\":\"Predictive Analysis of Vito’s MiroFish‑CLI Deployment on Android and Strategic Recommendations\",\"executive_summary\":\"Vito’s successful Termux + Proot‑Distro installation of MiroFish‑CLI signals a nascent mobile‑first dev culture in Indonesian vocational schools, likely sparking curriculum shifts, community‑driven tooling, and both security‑related risks and open‑source growth opportunities over the next 12‑18 months.\"}"
+      }
+    ]
+  },
+  "markdown_content": "{\"title\":\"Predictive Analysis of Vito’s MiroFish‑CLI Deployment on Android and Strategic Recommendations\",\"executive_summary\":\"Vito’s successful Termux + Proot‑Distro installation of MiroFish‑CLI signals a nascent mobile‑first dev culture in Indonesian vocational schools, likely sparking curriculum shifts, community‑driven tooling, and both security‑related risks and open‑source growth opportunities over the next 12‑18 months.\"}",
+  "created_at": "2026-04-12T10:32:19.465997",
+  "completed_at": "2026-04-12T10:36:17.648947",
+  "error": null
+}

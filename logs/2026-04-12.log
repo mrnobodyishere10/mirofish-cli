@@ -1,0 +1,449 @@
+[2026-04-12 08:49:28] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [Gemini AI Studio 1] | Model: gemini-2.5-flash | Jeda 5s...
+[2026-04-12 08:49:40] WARNING [mirofish.llm_client._chat_codex_cli:206] System Error: Codex Bridge Error: HTTP_ERROR: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILAB. Rotasi ke provider selanjutnya...
+[2026-04-12 08:49:40] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [Gemini AI Studio 2] | Model: gemini-2.5-flash | Jeda 5s...
+[2026-04-12 08:49:51] WARNING [mirofish.llm_client._chat_codex_cli:206] System Error: Codex Bridge Error: HTTP_ERROR: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILAB. Rotasi ke provider selanjutnya...
+[2026-04-12 08:49:51] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [Gemini AI Studio 3] | Model: gemini-2.5-flash | Jeda 5s...
+[2026-04-12 08:50:03] WARNING [mirofish.llm_client._chat_codex_cli:206] System Error: Codex Bridge Error: HTTP_ERROR: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILAB. Rotasi ke provider selanjutnya...
+[2026-04-12 08:50:03] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [Groq Llama 3 8B] | Model: llama3-8b-8192 | Jeda 5s...
+[2026-04-12 08:50:13] WARNING [mirofish.llm_client._chat_codex_cli:206] System Error: Codex Bridge Error: HTTP_ERROR: {"error":{"message":"The model `llama3-8b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which. Rotasi ke provider selanjutnya...
+[2026-04-12 08:50:13] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [Groq Mixtral] | Model: mixtral-8x7b-32768 | Jeda 5s...
+[2026-04-12 08:50:23] WARNING [mirofish.llm_client._chat_codex_cli:206] System Error: Codex Bridge Error: HTTP_ERROR: {"error":{"message":"The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on w. Rotasi ke provider selanjutnya...
+[2026-04-12 08:50:23] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [Groq Llama 3 70B] | Model: llama3-70b-8192 | Jeda 5s...
+[2026-04-12 08:50:32] WARNING [mirofish.llm_client._chat_codex_cli:206] System Error: Codex Bridge Error: HTTP_ERROR: {"error":{"message":"The model `llama3-70b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on whic. Rotasi ke provider selanjutnya...
+[2026-04-12 08:50:32] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [OpenRouter (Gemini Free)] | Model: google/gemini-2.5-flash:free | Jeda 5s...
+[2026-04-12 08:50:43] WARNING [mirofish.llm_client._chat_codex_cli:206] System Error: Codex Bridge Error: HTTP_ERROR: {"error":{"message":"No endpoints found for google/gemini-2.5-flash:free.","code":404},"user_id":"user_3Bq1k8vmqJLd4tpsinUJgmHqo9Q"}
+. Rotasi ke provider selanjutnya...
+[2026-04-12 08:50:43] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [OpenRouter (Llama 3 Free)] | Model: meta-llama/llama-3-8b-instruct:free | Jeda 5s...
+[2026-04-12 08:50:53] WARNING [mirofish.llm_client._chat_codex_cli:206] System Error: Codex Bridge Error: HTTP_ERROR: {"error":{"message":"No endpoints found for meta-llama/llama-3-8b-instruct:free.","code":404},"user_id":"user_3Bq1k8vmqJLd4tpsinUJgmHqo9Q"}
+. Rotasi ke provider selanjutnya...
+[2026-04-12 08:50:53] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [OpenRouter (Cohere Free)] | Model: cohere/command-r-plus:free | Jeda 5s...
+[2026-04-12 08:51:04] WARNING [mirofish.llm_client._chat_codex_cli:206] System Error: Codex Bridge Error: HTTP_ERROR: {"error":{"message":"No endpoints found for cohere/command-r-plus:free.","code":404},"user_id":"user_3Bq1k8vmqJLd4tpsinUJgmHqo9Q"}
+. Rotasi ke provider selanjutnya...
+[2026-04-12 08:51:04] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [GitHub Models (GPT-4o mini)] | Model: openai/gpt-4o-mini | Jeda 5s...
+[2026-04-12 08:51:14] WARNING [mirofish.llm_client._chat_codex_cli:206] System Error: Codex Bridge Error: HTTP_ERROR: {"error":{"code":"unknown_model","message":"Unknown model: openai/gpt-4o-mini","details":"Unknown model: openai/gpt-4o-mini"}}
+. Rotasi ke provider selanjutnya...
+[2026-04-12 08:51:14] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [Gemini AI Studio 1] | Model: gemini-2.5-flash | Jeda 5s...
+[2026-04-12 08:51:43] WARNING [mirofish.llm_client._chat_codex_cli:206] System Error: Codex Bridge Error: HTTP_ERROR: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILAB. Rotasi ke provider selanjutnya...
+[2026-04-12 08:51:43] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [Gemini AI Studio 2] | Model: gemini-2.5-flash | Jeda 5s...
+[2026-04-12 09:29:26] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [Gemini AI Studio 1] | Model: gemini-2.5-flash | Jeda 5s...
+[2026-04-12 09:30:04] INFO [mirofish.tools.generate_ontology.execute:113] Ontology generated for project proj_64530b92da4f
+[2026-04-12 09:30:04] INFO [mirofish.build.run_build:93] [fe44513e-7b8d-4236-908a-2aa7b6f8fbc3] Starting graph build...
+[2026-04-12 09:30:04] INFO [mirofish.graph_db.create_graph:207] Created graph: mirofish_3feb90c074c54bbd (tugas)
+[2026-04-12 09:30:04] INFO [mirofish.graph_db.set_ontology:222] Set ontology for graph mirofish_3feb90c074c54bbd: 10 entity types, 8 edge types
+[2026-04-12 09:30:04] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [Gemini AI Studio 1] | Model: gemini-2.5-flash | Jeda 5s...
+[2026-04-12 09:30:28] DEBUG [mirofish.entity_extractor.extract:134] Extracted 2 entities, 0 relationships
+[2026-04-12 09:30:28] INFO [mirofish.entity_extractor.extract_batch:215] Batch extraction complete: 2 unique entities, 0 unique relationships from 1 chunks
+[2026-04-12 09:30:29] INFO [mirofish.graph_builder._populate_graph:334] Graph mirofish_3feb90c074c54bbd populated: 2 nodes, 0 edges
+[2026-04-12 09:30:29] INFO [mirofish.simulation.create_simulation:270] Created simulation: sim_6ac313b362a2, project=proj_64530b92da4f, graph=mirofish_3feb90c074c54bbd
+[2026-04-12 09:30:29] INFO [mirofish.entity_reader.filter_defined_entities:216] Filtering entities in graph mirofish_3feb90c074c54bbd...
+[2026-04-12 09:30:29] INFO [mirofish.entity_reader.get_all_nodes:117] Fetching all nodes from graph mirofish_3feb90c074c54bbd...
+[2026-04-12 09:30:29] INFO [mirofish.entity_reader.get_all_nodes:130] Fetched 2 nodes
+[2026-04-12 09:30:29] INFO [mirofish.entity_reader.filter_defined_entities:290] Filtering complete: 2 total nodes, 2 matched, types: {'VocationalSchool', 'Programmer'}
+[2026-04-12 09:30:29] INFO [mirofish.tools.prepare_simulation.start:115] Expected entity count for sim_6ac313b362a2: 2
+[2026-04-12 09:30:29] INFO [mirofish.entity_reader.filter_defined_entities:216] Filtering entities in graph mirofish_3feb90c074c54bbd...
+[2026-04-12 09:30:29] INFO [mirofish.entity_reader.get_all_nodes:117] Fetching all nodes from graph mirofish_3feb90c074c54bbd...
+[2026-04-12 09:30:29] INFO [mirofish.entity_reader.get_all_nodes:130] Fetched 2 nodes
+[2026-04-12 09:30:29] INFO [mirofish.entity_reader.get_all_edges:143] Fetching all edges from graph mirofish_3feb90c074c54bbd...
+[2026-04-12 09:30:29] INFO [mirofish.entity_reader.get_all_edges:157] Fetched 0 edges
+[2026-04-12 09:30:29] INFO [mirofish.entity_reader.filter_defined_entities:290] Filtering complete: 2 total nodes, 2 matched, types: {'VocationalSchool', 'Programmer'}
+[2026-04-12 09:30:29] INFO [mirofish.oasis_profile.generate_profiles_from_entities:804] CLI LLM provider detected (codex-cli), reducing profile generation parallelism from 5 to 4
+[2026-04-12 09:30:29] INFO [mirofish.oasis_profile.generate_profiles_from_entities:876] Starting parallel generation of 2 Agent personas (parallelism: 4)...
+[2026-04-12 09:30:29] INFO [mirofish.oasis_profile._search_kuzu_for_entity:341] Graph search completed: SMK Kerinci, retrieved 0 facts, 1 related nodes
+[2026-04-12 09:30:29] INFO [mirofish.oasis_profile._search_kuzu_for_entity:341] Graph search completed: Vito, retrieved 0 facts, 1 related nodes
+[2026-04-12 09:30:29] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [Gemini AI Studio 1] | Model: gemini-2.5-flash | Jeda 5s...
+[2026-04-12 09:30:29] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [Gemini AI Studio 1] | Model: gemini-2.5-flash | Jeda 5s...
+[2026-04-12 09:30:48] DEBUG [mirofish.oasis_profile._print_generated_profile:961] 
+----------------------------------------------------------------------
+[Generated] Vito (Programmer)
+----------------------------------------------------------------------
+Username: vito_106
+
+[Bio]
+Empowering Android with Linux capabilities. Documenting the successful installation of MiroFish CLI via Termux and Proot-Distro. Exploring mobile development and system customization.
+
+[Detailed Persona]
+Vito is a dedicated programmer showcasing advanced Android system customization. This account functions as a technical resource, detailing successful projects like installing MiroFish CLI on Android using Termux and Proot-Distro. The communication style is highly informative and precise, aimed at guiding fellow tech enthusiasts through complex setups. Vito advocates for open-source exploration and the expansion of mobile device capabilities beyond conventional limits, emphasizing practical, reproducible solutions. This profile chronicles hands-on technical achievements and provides valuable insights into mobile development and system hacking.
+
+[Basic Attributes]
+Age: 30 | Gender: other | MBTI: ISTP
+Profession: Mobile System Customization Expert | Country: Global
+Interested Topics: Android Development, Linux CLI, Termux, Proot-Distro, MiroFish CLI, Open Source, System Hacking, Mobile Computing
+----------------------------------------------------------------------
+[2026-04-12 09:30:48] INFO [mirofish.oasis_profile.generate_profiles_from_entities:912] [1/2] Successfully generated persona: Vito (Programmer)
+[2026-04-12 09:30:48] DEBUG [mirofish.oasis_profile._print_generated_profile:961] 
+----------------------------------------------------------------------
+[Generated] SMK Kerinci (VocationalSchool)
+----------------------------------------------------------------------
+Username: smk_kerinci_789
+
+[Bio]
+Official account of SMK Kerinci. Empowering students with practical skills and career readiness in various vocational fields. Fostering excellence, innovation, and community engagement for a brighter future.
+
+[Detailed Persona]
+SMK Kerinci is a leading vocational high school dedicated to equipping students in Kerinci with practical, industry-relevant skills for successful careers. Our communication is professional, informative, and encouraging, highlighting student achievements, program benefits, and industry partnerships. We strongly advocate for vocational education as a pathway to national development and youth employment. Our official stance emphasizes hands-on learning and collaboration with local industries to ensure our graduates meet market demands. As a foundational educational institution in Kerinci, we are central to local skill development and economic growth.
+
+[Basic Attributes]
+Age: 30 | Gender: other | MBTI: ISTJ
+Profession: Vocational High School | Country: Indonesia
+Interested Topics: Vocational education, Skill development, Career readiness, Industry collaboration, Youth employment, Technical training, Indonesian education policy, Community development
+----------------------------------------------------------------------
+[2026-04-12 09:30:48] INFO [mirofish.oasis_profile.generate_profiles_from_entities:912] [2/2] Successfully generated persona: SMK Kerinci (VocationalSchool)
+[2026-04-12 09:30:48] INFO [mirofish.oasis_profile.generate_profiles_from_entities:930] Persona generation complete: 2 agents
+[2026-04-12 09:30:48] INFO [mirofish.oasis_profile._save_reddit_json:1109] Saved 2 Reddit Profiles to /root/mirofish-cli/app/services/../../uploads/simulations/sim_6ac313b362a2/reddit_profiles.json (JSON format, includes user_id field)
+[2026-04-12 09:30:48] INFO [mirofish.oasis_profile._save_twitter_csv:1035] Saved 2 Twitter Profiles to /root/mirofish-cli/app/services/../../uploads/simulations/sim_6ac313b362a2/twitter_profiles.csv (OASIS CSV format)
+[2026-04-12 09:30:48] INFO [mirofish.simulation_config.generate_config:260] Starting intelligent simulation config generation: simulation_id=sim_6ac313b362a2, entity_count=2
+[2026-04-12 09:30:48] INFO [mirofish.simulation_config.report_progress:272] [1/4] Generating time configuration...
+[2026-04-12 09:30:48] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [Gemini AI Studio 1] | Model: gemini-2.5-flash | Jeda 5s...
+[2026-04-12 09:31:04] WARNING [mirofish.simulation_config._parse_time_config:587] agents_per_hour_min >= max, corrected to 1
+[2026-04-12 09:31:04] INFO [mirofish.simulation_config.report_progress:272] [2/4] Generating event configuration and trending topics...
+[2026-04-12 09:31:04] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [Gemini AI Studio 1] | Model: gemini-2.5-flash | Jeda 5s...
+[2026-04-12 09:31:17] INFO [mirofish.simulation_config.report_progress:272] [3/4] Generating Agent configs (1-2/2)...
+[2026-04-12 09:31:17] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [Gemini AI Studio 1] | Model: gemini-2.5-flash | Jeda 5s...
+[2026-04-12 09:31:34] INFO [mirofish.simulation_config.generate_config:319] Assigning suitable publisher Agents to initial posts...
+[2026-04-12 09:31:34] INFO [mirofish.simulation_config._assign_initial_post_agents:765] Initial post assignment: poster_type='programmer' -> agent_id=1
+[2026-04-12 09:31:34] INFO [mirofish.simulation_config._assign_initial_post_agents:765] Initial post assignment: poster_type='vocationalschool' -> agent_id=0
+[2026-04-12 09:31:34] INFO [mirofish.simulation_config.report_progress:272] [4/4] Generating platform configuration...
+[2026-04-12 09:31:34] INFO [mirofish.simulation_config.generate_config:366] Simulation config generation complete: 2 Agent configs
+[2026-04-12 09:31:34] INFO [mirofish.simulation.prepare_simulation:493] Simulation preparation completed: sim_6ac313b362a2, entities=2, profiles=2
+[2026-04-12 09:31:35] INFO [mirofish.simulation_runner.start_simulation:357] Rounds truncated: 48 -> 1 (max_rounds=1)
+[2026-04-12 09:31:35] INFO [mirofish.simulation_runner.start_simulation:447] Simulation started successfully: sim_6ac313b362a2, pid=3065, platform=parallel
+[2026-04-12 09:34:13] INFO [mirofish.oasis_llm.create_oasis_model:148] OASIS model: provider=codex-cli, model=codex-cli, mode=cli-bridge
+[2026-04-12 09:34:20] INFO [mirofish.oasis_llm.create_oasis_model:148] OASIS model: provider=codex-cli, model=codex-cli, mode=cli-bridge
+[2026-04-12 09:34:24] INFO [mirofish.simulation_runner._read_action_log:600] Twitter simulation completed: sim_6ac313b362a2, total_rounds=1, total_actions=2
+[2026-04-12 09:34:24] INFO [mirofish.simulation_runner._read_action_log:604] Reddit simulation completed: sim_6ac313b362a2, total_rounds=1, total_actions=2
+[2026-04-12 09:34:24] INFO [mirofish.simulation_runner._read_action_log:613] All platform simulations completed: sim_6ac313b362a2
+[2026-04-12 09:34:25] INFO [mirofish.report_agent.__init__:125] ReportAgent initialized: graph_id=mirofish_3feb90c074c54bbd, simulation_id=sim_6ac313b362a2
+[2026-04-12 09:34:26] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [Gemini AI Studio 1] | Model: gemini-2.5-flash | Jeda 5s...
+[2026-04-12 09:34:44] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [Gemini AI Studio 1] | Model: gemini-2.5-flash | Jeda 5s...
+[2026-04-12 09:34:56] INFO [mirofish.simulation_runner.interview_agents_batch:1332] Sending batch Interview command: simulation_id=sim_6ac313b362a2, count=1, platform=None
+[2026-04-12 09:34:56] INFO [mirofish.simulation_ipc.send_command:151] Sent IPC command: batch_interview, command_id=79a9d76a-3cbd-466a-a980-a3d1e4d8e6ea
+[2026-04-12 09:37:57] ERROR [mirofish.simulation_ipc.send_command:179] Timed out waiting for IPC response: command_id=79a9d76a-3cbd-466a-a980-a3d1e4d8e6ea
+[2026-04-12 09:37:57] ERROR [mirofish.graph_tools.interview_agents:412] Interview API call exception: Timed out waiting for command response (180.0s)
+[2026-04-12 09:37:57] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [Gemini AI Studio 1] | Model: gemini-2.5-flash | Jeda 5s...
+[2026-04-12 09:38:21] INFO [mirofish.report_agent.generate_report_fast:299] Single-pass report generated: report_947f5d12e118
+[2026-04-12 09:38:22] WARNING [mirofish.llm_client._chat_codex_cli:168] Engine: [Gemini AI Studio 1] | Model: gemini-2.5-flash | Jeda 5s...
+[2026-04-12 09:38:39] INFO [mirofish.simulation_runner.cleanup_all_simulations:1202] Cleaning up all simulation processes...
+[2026-04-12 09:38:39] INFO [mirofish.graph_memory_updater.stop_all:434] All graph memory updaters stopped
+[2026-04-12 09:38:39] INFO [mirofish.simulation_runner.cleanup_all_simulations:1215] Terminating simulation process: sim_6ac313b362a2, pid=3065
+[2026-04-12 09:38:39] INFO [mirofish.simulation_runner._terminate_process:736] Terminating process group (Unix): simulation=sim_6ac313b362a2, pgid=3065
+[2026-04-12 09:38:44] WARNING [mirofish.simulation_runner._terminate_process:745] Process group did not respond to SIGTERM, force terminating: sim_6ac313b362a2
+[2026-04-12 09:38:45] INFO [mirofish.simulation_runner.cleanup_all_simulations:1242] Attempting to update state.json: /root/mirofish-cli/app/services/../../uploads/simulations/sim_6ac313b362a2/state.json
+[2026-04-12 09:38:45] INFO [mirofish.simulation_runner.cleanup_all_simulations:1250] Updated state.json status to stopped: sim_6ac313b362a2
+[2026-04-12 09:38:45] INFO [mirofish.simulation_runner.cleanup_all_simulations:1274] Simulation process cleanup completed
+[2026-04-12 10:24:23] INFO [mirofish.llm_client._chat_codex_cli:174] [*] MENGGUNAKAN ENGINE: Gemini AI Studio 1 | Model: gemini-2.5-flash
+[2026-04-12 10:26:33] INFO [mirofish.tools.generate_ontology.execute:113] Ontology generated for project proj_ecdc3984958b
+[2026-04-12 10:26:33] INFO [mirofish.build.run_build:93] [926fc577-add9-4318-b859-21bb915b6cbe] Starting graph build...
+[2026-04-12 10:26:33] INFO [mirofish.graph_db.create_graph:207] Created graph: mirofish_22b67f88092d404d (tugas)
+[2026-04-12 10:26:33] INFO [mirofish.graph_db.set_ontology:222] Set ontology for graph mirofish_22b67f88092d404d: 10 entity types, 8 edge types
+[2026-04-12 10:27:01] DEBUG [mirofish.entity_extractor.extract:134] Extracted 2 entities, 0 relationships
+[2026-04-12 10:27:01] INFO [mirofish.entity_extractor.extract_batch:215] Batch extraction complete: 2 unique entities, 0 unique relationships from 1 chunks
+[2026-04-12 10:27:01] INFO [mirofish.graph_builder._populate_graph:334] Graph mirofish_22b67f88092d404d populated: 2 nodes, 0 edges
+[2026-04-12 10:27:01] INFO [mirofish.simulation.create_simulation:270] Created simulation: sim_01b70b1ed97d, project=proj_ecdc3984958b, graph=mirofish_22b67f88092d404d
+[2026-04-12 10:27:01] INFO [mirofish.entity_reader.filter_defined_entities:216] Filtering entities in graph mirofish_22b67f88092d404d...
+[2026-04-12 10:27:01] INFO [mirofish.entity_reader.get_all_nodes:117] Fetching all nodes from graph mirofish_22b67f88092d404d...
+[2026-04-12 10:27:01] INFO [mirofish.entity_reader.get_all_nodes:130] Fetched 2 nodes
+[2026-04-12 10:27:01] INFO [mirofish.entity_reader.filter_defined_entities:290] Filtering complete: 2 total nodes, 2 matched, types: {'EducationalInstitution', 'SoftwareDeveloper'}
+[2026-04-12 10:27:01] INFO [mirofish.tools.prepare_simulation.start:115] Expected entity count for sim_01b70b1ed97d: 2
+[2026-04-12 10:27:01] INFO [mirofish.entity_reader.filter_defined_entities:216] Filtering entities in graph mirofish_22b67f88092d404d...
+[2026-04-12 10:27:01] INFO [mirofish.entity_reader.get_all_nodes:117] Fetching all nodes from graph mirofish_22b67f88092d404d...
+[2026-04-12 10:27:01] INFO [mirofish.entity_reader.get_all_nodes:130] Fetched 2 nodes
+[2026-04-12 10:27:01] INFO [mirofish.entity_reader.get_all_edges:143] Fetching all edges from graph mirofish_22b67f88092d404d...
+[2026-04-12 10:27:01] INFO [mirofish.entity_reader.get_all_edges:157] Fetched 0 edges
+[2026-04-12 10:27:01] INFO [mirofish.entity_reader.filter_defined_entities:290] Filtering complete: 2 total nodes, 2 matched, types: {'EducationalInstitution', 'SoftwareDeveloper'}
+[2026-04-12 10:27:01] INFO [mirofish.oasis_profile.generate_profiles_from_entities:804] CLI LLM provider detected (codex-cli), reducing profile generation parallelism from 5 to 4
+[2026-04-12 10:27:01] INFO [mirofish.oasis_profile.generate_profiles_from_entities:876] Starting parallel generation of 2 Agent personas (parallelism: 4)...
+[2026-04-12 10:27:01] INFO [mirofish.oasis_profile._search_kuzu_for_entity:341] Graph search completed: SMK, retrieved 0 facts, 3 related nodes
+[2026-04-12 10:27:01] INFO [mirofish.oasis_profile._search_kuzu_for_entity:341] Graph search completed: Vito, retrieved 0 facts, 3 related nodes
+[2026-04-12 10:27:18] DEBUG [mirofish.oasis_profile._print_generated_profile:961] 
+----------------------------------------------------------------------
+[Generated] Vito (SoftwareDeveloper)
+----------------------------------------------------------------------
+Username: vito_954
+
+[Bio]
+Vito: Software Developer from SMK Kerinci. Successfully installed MiroFish CLI on Android using Termux and Proot-Distro. Passionate about mobile development, open-source tools, and practical tech solutions.
+
+[Detailed Persona]
+Vito represents a profile of a dedicated software developer, proudly originating from SMK Kerinci. This account serves to share insights, tutorials, and practical breakthroughs in mobile development and system administration. Our communication style is highly technical, informative, and solution-oriented, aimed at fellow developers and enthusiasts. We champion the use of versatile tools like Termux and Proot-Distro for expanding mobile device capabilities, believing in accessible technology for all. We stand for hands-on problem-solving and demonstrate real-world application of coding skills, notably through the successful installation of MiroFish CLI on Android. This profile aims to inspire and educate on overcoming technical challenges.
+
+[Basic Attributes]
+Age: 30 | Gender: other | MBTI: ISTP
+Profession: Software Developer | Country: Indonesia
+Interested Topics: Android Development, Termux, Proot-Distro, CLI Tools, Linux on Android, Open Source, System Administration, Mobile Computing, Programming
+----------------------------------------------------------------------
+[2026-04-12 10:27:18] INFO [mirofish.oasis_profile.generate_profiles_from_entities:912] [1/2] Successfully generated persona: Vito (SoftwareDeveloper)
+[2026-04-12 10:27:21] DEBUG [mirofish.oasis_profile._print_generated_profile:961] 
+----------------------------------------------------------------------
+[Generated] SMK (EducationalInstitution)
+----------------------------------------------------------------------
+Username: smk_984
+
+[Bio]
+Official account of SMK Kerinci. Empowering students with practical skills and vocational excellence for a bright future. Fostering innovation and preparing skilled professionals in technology and various industries.
+
+[Detailed Persona]
+SMK Kerinci is a leading vocational high school in Indonesia, dedicated to equipping students with practical skills and industry-relevant knowledge. Our communication style is professional, inspiring, and focused on showcasing student achievements and academic excellence. We advocate for hands-on learning, technological innovation, and preparing students for successful careers in diverse fields. We proudly highlight the accomplishments of our alumni, such as Vito, whose successful MiroFish CLI installation on Android exemplifies the caliber of tech talent nurtured within our institution, demonstrating our commitment to cutting-edge technical education.
+
+[Basic Attributes]
+Age: 30 | Gender: other | MBTI: INTJ
+Profession: Vocational Education Provider | Country: Indonesia
+Interested Topics: Vocational Education, Technology Skills, Programming, Digital Innovation, Student Development, Career Readiness, Open Source Software, Youth Empowerment, Educational Technology
+----------------------------------------------------------------------
+[2026-04-12 10:27:21] INFO [mirofish.oasis_profile.generate_profiles_from_entities:912] [2/2] Successfully generated persona: SMK (EducationalInstitution)
+[2026-04-12 10:27:21] INFO [mirofish.oasis_profile.generate_profiles_from_entities:930] Persona generation complete: 2 agents
+[2026-04-12 10:27:21] INFO [mirofish.oasis_profile._save_reddit_json:1109] Saved 2 Reddit Profiles to /root/mirofish-cli/app/services/../../uploads/simulations/sim_01b70b1ed97d/reddit_profiles.json (JSON format, includes user_id field)
+[2026-04-12 10:27:21] INFO [mirofish.oasis_profile._save_twitter_csv:1035] Saved 2 Twitter Profiles to /root/mirofish-cli/app/services/../../uploads/simulations/sim_01b70b1ed97d/twitter_profiles.csv (OASIS CSV format)
+[2026-04-12 10:27:21] INFO [mirofish.simulation_config.generate_config:260] Starting intelligent simulation config generation: simulation_id=sim_01b70b1ed97d, entity_count=2
+[2026-04-12 10:27:21] INFO [mirofish.simulation_config.report_progress:272] [1/4] Generating time configuration...
+[2026-04-12 10:27:46] WARNING [mirofish.simulation_config._parse_time_config:577] agents_per_hour_min (3) exceeds total Agent count (2), corrected
+[2026-04-12 10:27:46] WARNING [mirofish.simulation_config._parse_time_config:581] agents_per_hour_max (25) exceeds total Agent count (2), corrected
+[2026-04-12 10:27:46] INFO [mirofish.simulation_config.report_progress:272] [2/4] Generating event configuration and trending topics...
+[2026-04-12 10:27:56] INFO [mirofish.llm_client._chat_codex_cli:192] [!] LIMIT pada Gemini AI Studio 1! Memutar ke kunci selanjutnya...
+[2026-04-12 10:27:59] INFO [mirofish.llm_client._chat_codex_cli:174] [*] MENGGUNAKAN ENGINE: Gemini AI Studio 2 | Model: gemini-2.5-flash
+[2026-04-12 10:28:09] INFO [mirofish.llm_client._chat_codex_cli:192] [!] LIMIT pada Gemini AI Studio 2! Memutar ke kunci selanjutnya...
+[2026-04-12 10:28:12] INFO [mirofish.llm_client._chat_codex_cli:174] [*] MENGGUNAKAN ENGINE: Gemini AI Studio 3 | Model: gemini-2.5-flash
+[2026-04-12 10:28:23] INFO [mirofish.llm_client._chat_codex_cli:192] [!] LIMIT pada Gemini AI Studio 3! Memutar ke kunci selanjutnya...
+[2026-04-12 10:28:26] INFO [mirofish.llm_client._chat_codex_cli:174] [*] MENGGUNAKAN ENGINE: Groq Compound | Model: groq/compound
+[2026-04-12 10:28:38] INFO [mirofish.simulation_config.report_progress:272] [3/4] Generating Agent configs (1-2/2)...
+[2026-04-12 10:28:51] INFO [mirofish.llm_client._chat_codex_cli:192] [!] LIMIT pada Groq Compound! Memutar ke kunci selanjutnya...
+[2026-04-12 10:28:54] INFO [mirofish.llm_client._chat_codex_cli:174] [*] MENGGUNAKAN ENGINE: Groq Instant | Model: llama-3.1-8b-instant
+[2026-04-12 10:29:04] INFO [mirofish.simulation_config.generate_config:319] Assigning suitable publisher Agents to initial posts...
+[2026-04-12 10:29:04] INFO [mirofish.simulation_config._assign_initial_post_agents:765] Initial post assignment: poster_type='softwaredeveloper' -> agent_id=1
+[2026-04-12 10:29:04] INFO [mirofish.simulation_config._assign_initial_post_agents:765] Initial post assignment: poster_type='educationalinstitution' -> agent_id=0
+[2026-04-12 10:29:04] INFO [mirofish.simulation_config.report_progress:272] [4/4] Generating platform configuration...
+[2026-04-12 10:29:04] INFO [mirofish.simulation_config.generate_config:366] Simulation config generation complete: 2 Agent configs
+[2026-04-12 10:29:04] INFO [mirofish.simulation.prepare_simulation:493] Simulation preparation completed: sim_01b70b1ed97d, entities=2, profiles=2
+[2026-04-12 10:29:05] INFO [mirofish.simulation_runner.start_simulation:357] Rounds truncated: 72 -> 1 (max_rounds=1)
+[2026-04-12 10:29:05] INFO [mirofish.simulation_runner.start_simulation:447] Simulation started successfully: sim_01b70b1ed97d, pid=17975, platform=parallel
+[2026-04-12 10:32:12] INFO [mirofish.oasis_llm.create_oasis_model:148] OASIS model: provider=codex-cli, model=codex-cli, mode=cli-bridge
+[2026-04-12 10:32:16] INFO [mirofish.oasis_llm.create_oasis_model:148] OASIS model: provider=codex-cli, model=codex-cli, mode=cli-bridge
+[2026-04-12 10:32:18] INFO [mirofish.simulation_runner._read_action_log:600] Twitter simulation completed: sim_01b70b1ed97d, total_rounds=1, total_actions=2
+[2026-04-12 10:32:18] INFO [mirofish.simulation_runner._read_action_log:604] Reddit simulation completed: sim_01b70b1ed97d, total_rounds=1, total_actions=2
+[2026-04-12 10:32:18] INFO [mirofish.simulation_runner._read_action_log:613] All platform simulations completed: sim_01b70b1ed97d
+[2026-04-12 10:32:19] INFO [mirofish.report_agent.__init__:125] ReportAgent initialized: graph_id=mirofish_22b67f88092d404d, simulation_id=sim_01b70b1ed97d
+[2026-04-12 10:32:41] INFO [mirofish.simulation_runner.interview_agents_batch:1332] Sending batch Interview command: simulation_id=sim_01b70b1ed97d, count=2, platform=None
+[2026-04-12 10:32:41] INFO [mirofish.simulation_ipc.send_command:151] Sent IPC command: batch_interview, command_id=36699ba8-fd2d-48b4-a75e-248b74da5bc4
+[2026-04-12 10:35:41] ERROR [mirofish.simulation_ipc.send_command:179] Timed out waiting for IPC response: command_id=36699ba8-fd2d-48b4-a75e-248b74da5bc4
+[2026-04-12 10:35:41] ERROR [mirofish.graph_tools.interview_agents:412] Interview API call exception: Timed out waiting for command response (180.0s)
+[2026-04-12 10:35:52] INFO [mirofish.llm_client._chat_codex_cli:215] [!] System Error: Codex Bridge Error: HTTP_ERROR: {"error":{"message":"'messages' must contain the word 'json' in some form, to use 'response_format' of type 'json_object'.","type":"invalid_request_error"}}
+
+. Memutar kunci...
+[2026-04-12 10:35:52] INFO [mirofish.llm_client._chat_codex_cli:174] [*] MENGGUNAKAN ENGINE: Groq oss-120b | Model: openai/gpt-oss-120b
+[2026-04-12 10:36:02] INFO [mirofish.llm_client._chat_codex_cli:215] [!] System Error: Codex Bridge Error: HTTP_ERROR: {"error":{"message":"'messages' must contain the word 'json' in some form, to use 'response_format' of type 'json_object'.","type":"invalid_request_error"}}
+
+. Memutar kunci...
+[2026-04-12 10:36:02] INFO [mirofish.llm_client._chat_codex_cli:174] [*] MENGGUNAKAN ENGINE: OpenRouter (ChatGPT Free) | Model: openai/gpt-oss-120b:free
+[2026-04-12 10:36:17] INFO [mirofish.report_agent.generate_report_fast:299] Single-pass report generated: report_c68371875264
+[2026-04-12 10:36:38] INFO [mirofish.simulation_runner.cleanup_all_simulations:1202] Cleaning up all simulation processes...
+[2026-04-12 10:36:38] INFO [mirofish.graph_memory_updater.stop_all:434] All graph memory updaters stopped
+[2026-04-12 10:36:38] INFO [mirofish.simulation_runner.cleanup_all_simulations:1215] Terminating simulation process: sim_01b70b1ed97d, pid=17975
+[2026-04-12 10:36:38] INFO [mirofish.simulation_runner._terminate_process:736] Terminating process group (Unix): simulation=sim_01b70b1ed97d, pgid=17975
+[2026-04-12 10:36:43] WARNING [mirofish.simulation_runner._terminate_process:745] Process group did not respond to SIGTERM, force terminating: sim_01b70b1ed97d
+[2026-04-12 10:36:44] INFO [mirofish.simulation_runner.cleanup_all_simulations:1242] Attempting to update state.json: /root/mirofish-cli/app/services/../../uploads/simulations/sim_01b70b1ed97d/state.json
+[2026-04-12 10:36:44] INFO [mirofish.simulation_runner.cleanup_all_simulations:1250] Updated state.json status to stopped: sim_01b70b1ed97d
+[2026-04-12 10:36:44] INFO [mirofish.simulation_runner.cleanup_all_simulations:1274] Simulation process cleanup completed
+[2026-04-12 11:21:08] INFO [mirofish.llm_client._chat_codex_cli:174] [*] MENGGUNAKAN ENGINE: Gemini AI Studio 1 | Model: gemini-2.5-flash
+[2026-04-12 11:21:25] INFO [mirofish.llm_client._chat_codex_cli:192] [!] LIMIT pada Gemini AI Studio 1! Memutar ke kunci selanjutnya...
+[2026-04-12 11:21:28] INFO [mirofish.llm_client._chat_codex_cli:174] [*] MENGGUNAKAN ENGINE: Gemini AI Studio 2 | Model: gemini-2.5-flash
+[2026-04-12 11:21:40] INFO [mirofish.llm_client._chat_codex_cli:192] [!] LIMIT pada Gemini AI Studio 2! Memutar ke kunci selanjutnya...
+[2026-04-12 11:21:43] INFO [mirofish.llm_client._chat_codex_cli:174] [*] MENGGUNAKAN ENGINE: Gemini AI Studio 3 | Model: gemini-2.5-flash
+[2026-04-12 11:22:23] INFO [mirofish.llm_client._chat_codex_cli:215] [!] System Error: Codex Bridge Error: HTTP_ERROR: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyDiVXFqLq8LyDOfiNrbzAjuYMA2. Memutar kunci...
+[2026-04-12 11:22:23] INFO [mirofish.llm_client._chat_codex_cli:174] [*] MENGGUNAKAN ENGINE: Groq Compound | Model: groq/compound
+[2026-04-12 11:22:48] INFO [mirofish.llm_client._chat_codex_cli:215] [!] System Error: Codex Bridge Error: HTTP_ERROR: {"error":{"message":"Request Entity Too Large","type":"invalid_request_error","code":"request_too_large"}}
+
+. Memutar kunci...
+[2026-04-12 11:22:48] INFO [mirofish.llm_client._chat_codex_cli:174] [*] MENGGUNAKAN ENGINE: Groq Instant | Model: llama-3.1-8b-instant
+[2026-04-12 11:23:08] INFO [mirofish.tools.generate_ontology.execute:113] Ontology generated for project proj_0c34f01b7f01
+[2026-04-12 11:23:08] INFO [mirofish.build.run_build:93] [bcf65dbc-fcff-4f68-acb4-74fde64b4be0] Starting graph build...
+[2026-04-12 11:23:08] INFO [mirofish.graph_db.create_graph:207] Created graph: mirofish_e64ea8ed0c2141ac (tugas)
+[2026-04-12 11:23:08] INFO [mirofish.graph_db.set_ontology:222] Set ontology for graph mirofish_e64ea8ed0c2141ac: 10 entity types, 6 edge types
+[2026-04-12 11:23:22] DEBUG [mirofish.entity_extractor.extract:134] Extracted 5 entities, 2 relationships
+[2026-04-12 11:23:22] INFO [mirofish.entity_extractor.extract_batch:215] Batch extraction complete: 5 unique entities, 2 unique relationships from 1 chunks
+[2026-04-12 11:23:22] INFO [mirofish.graph_builder._populate_graph:334] Graph mirofish_e64ea8ed0c2141ac populated: 5 nodes, 2 edges
+[2026-04-12 11:23:22] INFO [mirofish.simulation.create_simulation:270] Created simulation: sim_289267b9d08a, project=proj_0c34f01b7f01, graph=mirofish_e64ea8ed0c2141ac
+[2026-04-12 11:23:22] INFO [mirofish.entity_reader.filter_defined_entities:216] Filtering entities in graph mirofish_e64ea8ed0c2141ac...
+[2026-04-12 11:23:22] INFO [mirofish.entity_reader.get_all_nodes:117] Fetching all nodes from graph mirofish_e64ea8ed0c2141ac...
+[2026-04-12 11:23:22] INFO [mirofish.entity_reader.get_all_nodes:130] Fetched 5 nodes
+[2026-04-12 11:23:22] INFO [mirofish.entity_reader.filter_defined_entities:290] Filtering complete: 5 total nodes, 5 matched, types: {'User', 'Organization'}
+[2026-04-12 11:23:22] INFO [mirofish.tools.prepare_simulation.start:115] Expected entity count for sim_289267b9d08a: 5
+[2026-04-12 11:23:23] INFO [mirofish.entity_reader.filter_defined_entities:216] Filtering entities in graph mirofish_e64ea8ed0c2141ac...
+[2026-04-12 11:23:23] INFO [mirofish.entity_reader.get_all_nodes:117] Fetching all nodes from graph mirofish_e64ea8ed0c2141ac...
+[2026-04-12 11:23:23] INFO [mirofish.entity_reader.get_all_nodes:130] Fetched 5 nodes
+[2026-04-12 11:23:23] INFO [mirofish.entity_reader.get_all_edges:143] Fetching all edges from graph mirofish_e64ea8ed0c2141ac...
+[2026-04-12 11:23:23] INFO [mirofish.entity_reader.get_all_edges:157] Fetched 2 edges
+[2026-04-12 11:23:23] INFO [mirofish.entity_reader.filter_defined_entities:290] Filtering complete: 5 total nodes, 5 matched, types: {'User', 'Organization'}
+[2026-04-12 11:23:23] INFO [mirofish.oasis_profile.generate_profiles_from_entities:804] CLI LLM provider detected (codex-cli), reducing profile generation parallelism from 5 to 4
+[2026-04-12 11:23:23] INFO [mirofish.oasis_profile.generate_profiles_from_entities:876] Starting parallel generation of 5 Agent personas (parallelism: 4)...
+[2026-04-12 11:23:23] INFO [mirofish.oasis_profile._search_kuzu_for_entity:341] Graph search completed: Proot-Distro, retrieved 0 facts, 1 related nodes
+[2026-04-12 11:23:23] INFO [mirofish.oasis_profile._search_kuzu_for_entity:341] Graph search completed: MiroFish CLI, retrieved 1 facts, 1 related nodes
+[2026-04-12 11:23:23] INFO [mirofish.oasis_profile._search_kuzu_for_entity:341] Graph search completed: Kerinci, retrieved 1 facts, 3 related nodes
+[2026-04-12 11:23:23] INFO [mirofish.oasis_profile._search_kuzu_for_entity:341] Graph search completed: Termux, retrieved 0 facts, 1 related nodes
+[2026-04-12 11:23:38] DEBUG [mirofish.oasis_profile._print_generated_profile:961] 
+----------------------------------------------------------------------
+[Generated] Termux (Organization)
+----------------------------------------------------------------------
+Username: termux_136
+
+[Bio]
+Official Termux account: providing updates, tutorials, and community news for our mobile Linux terminal platform.
+
+[Detailed Persona]
+Termux is a company dedicated to creating flexible, customizable Linux terminals for mobile devices. We engage with our community through clear explanations, tutorials, and updates on our platform's evolution. We are committed to open-source values, security, and user flexibility.
+
+[Basic Attributes]
+Age: 30 | Gender: other | MBTI: ENTP
+Profession: Software Development and Distribution | Country: Global
+Interested Topics: Linux, Mobile Development, Open-source, Security, Community Building
+----------------------------------------------------------------------
+[2026-04-12 11:23:38] INFO [mirofish.oasis_profile.generate_profiles_from_entities:912] [1/5] Successfully generated persona: Termux (Organization)
+[2026-04-12 11:23:38] INFO [mirofish.oasis_profile._search_kuzu_for_entity:341] Graph search completed: Vito, retrieved 2 facts, 3 related nodes
+[2026-04-12 11:23:38] DEBUG [mirofish.oasis_profile._print_generated_profile:961] 
+----------------------------------------------------------------------
+[Generated] Kerinci (Organization)
+----------------------------------------------------------------------
+Username: kerinci_920
+
+[Bio]
+Empowering knowledge and innovation through expert studies and collaborative research.
+
+[Detailed Persona]
+As Kerinci, we are a prestigious institution fostering intellectual growth and academic excellence. We engage in open discussions, foster collaboration, and promote expertise in our fields of study. We value knowledge and research, and we're committed to driving progress through intellectual pursuits. Our affiliation with Vito, an exceptional programmer, allows us to stay at the forefront of cutting-edge technology and discovery.
+
+[Basic Attributes]
+Age: 30 | Gender: other | MBTI: ENTP
+Profession: Research Institution and Educational Facility | Country: Indonesia
+Interested Topics: Education, Research, Innovation, Technology, Collaboration
+----------------------------------------------------------------------
+[2026-04-12 11:23:38] INFO [mirofish.oasis_profile.generate_profiles_from_entities:912] [2/5] Successfully generated persona: Kerinci (Organization)
+[2026-04-12 11:23:38] DEBUG [mirofish.oasis_profile._print_generated_profile:961] 
+----------------------------------------------------------------------
+[Generated] Proot-Distro (Organization)
+----------------------------------------------------------------------
+Username: prootdistro_768
+
+[Bio]
+Official account of Proot-Distro, developing innovative open-source Linux distributions.
+
+[Detailed Persona]
+We are Proot-Distro, a tech company dedicated to creating versatile, community-driven Linux distributions. We prioritize transparency, collaboration, and user-centric design. Our official stance is on innovation without compromise, open-source ethos, and community empowerment. Connecting with Linux enthusiasts and developers worldwide, we facilitate knowledge sharing and growth within the tech community.
+
+[Basic Attributes]
+Age: 30 | Gender: other | MBTI: ENTP
+Profession: Software Development and Distribution | Country: Global
+Interested Topics: Linux Development, Open-Source Software, Community Building, Innovation in Tech
+----------------------------------------------------------------------
+[2026-04-12 11:23:38] INFO [mirofish.oasis_profile.generate_profiles_from_entities:912] [3/5] Successfully generated persona: Proot-Distro (Organization)
+[2026-04-12 11:23:38] DEBUG [mirofish.oasis_profile._print_generated_profile:961] 
+----------------------------------------------------------------------
+[Generated] MiroFish CLI (Organization)
+----------------------------------------------------------------------
+Username: mirofish_cli_601
+
+[Bio]
+Transforming productivity with innovative CLI solutions.
+
+[Detailed Persona]
+MiroFish CLI is a development institution pushing the boundaries of command-line interface technology. We're passionate about delivering efficient and scalable solutions to professionals worldwide. Our stance is on continuous innovation and improvement, as evident in our commitment to open-source projects.
+
+We're proud to be represented by Vito, one of our key developers, who shares our vision of transforming productivity with technology.
+
+[Basic Attributes]
+Age: 30 | Gender: other | MBTI: ENTJ
+Profession: Software Development | Country: Indonesia
+Interested Topics: CLI Development, Open-Source Software, Productivity Solutions, Technology Innovation, Software Engineering
+----------------------------------------------------------------------
+[2026-04-12 11:23:38] INFO [mirofish.oasis_profile.generate_profiles_from_entities:912] [4/5] Successfully generated persona: MiroFish CLI (Organization)
+[2026-04-12 11:23:49] DEBUG [mirofish.oasis_profile._print_generated_profile:961] 
+----------------------------------------------------------------------
+[Generated] Vito (User)
+----------------------------------------------------------------------
+Username: vito_642
+
+[Bio]
+I'm a SMK Kerinci programmer, bridging tech and education. Discover MiroFish CLI.
+
+[Detailed Persona]
+As a programmer and student, I'm dedicated to innovative education solutions. I represent MiroFish CLI, a pioneering force in education technology. I'm neutral, informative, and passionate about discussing education reform, tech for good, and student empowerment. My connection to Kerinci, a reputable institution, fuels my mission to make education more accessible and inclusive.
+
+[Basic Attributes]
+Age: 30 | Gender: other | MBTI: ENTJ
+Profession: Programmer & Education Technologist | Country: Indonesia
+Interested Topics: education technology, student empowerment, education reform
+----------------------------------------------------------------------
+[2026-04-12 11:23:49] INFO [mirofish.oasis_profile.generate_profiles_from_entities:912] [5/5] Successfully generated persona: Vito (User)
+[2026-04-12 11:23:49] INFO [mirofish.oasis_profile.generate_profiles_from_entities:930] Persona generation complete: 5 agents
+[2026-04-12 11:23:49] INFO [mirofish.oasis_profile._save_reddit_json:1109] Saved 5 Reddit Profiles to /root/mirofish-cli/app/services/../../uploads/simulations/sim_289267b9d08a/reddit_profiles.json (JSON format, includes user_id field)
+[2026-04-12 11:23:49] INFO [mirofish.oasis_profile._save_twitter_csv:1035] Saved 5 Twitter Profiles to /root/mirofish-cli/app/services/../../uploads/simulations/sim_289267b9d08a/twitter_profiles.csv (OASIS CSV format)
+[2026-04-12 11:23:49] INFO [mirofish.simulation_config.generate_config:260] Starting intelligent simulation config generation: simulation_id=sim_289267b9d08a, entity_count=5
+[2026-04-12 11:23:49] INFO [mirofish.simulation_config.report_progress:272] [1/4] Generating time configuration...
+[2026-04-12 11:23:59] WARNING [mirofish.simulation_config._parse_time_config:581] agents_per_hour_max (50) exceeds total Agent count (5), corrected
+[2026-04-12 11:23:59] INFO [mirofish.simulation_config.report_progress:272] [2/4] Generating event configuration and trending topics...
+[2026-04-12 11:24:20] INFO [mirofish.simulation_config.report_progress:272] [3/4] Generating Agent configs (1-5/5)...
+[2026-04-12 11:24:32] INFO [mirofish.simulation_config.generate_config:319] Assigning suitable publisher Agents to initial posts...
+[2026-04-12 11:24:32] INFO [mirofish.simulation_config._assign_initial_post_agents:765] Initial post assignment: poster_type='user' -> agent_id=4
+[2026-04-12 11:24:32] INFO [mirofish.simulation_config._assign_initial_post_agents:765] Initial post assignment: poster_type='organization' -> agent_id=0
+[2026-04-12 11:24:32] INFO [mirofish.simulation_config._assign_initial_post_agents:765] Initial post assignment: poster_type='user' -> agent_id=4
+[2026-04-12 11:24:32] INFO [mirofish.simulation_config._assign_initial_post_agents:765] Initial post assignment: poster_type='organization' -> agent_id=1
+[2026-04-12 11:24:32] INFO [mirofish.simulation_config.report_progress:272] [4/4] Generating platform configuration...
+[2026-04-12 11:24:32] INFO [mirofish.simulation_config.generate_config:366] Simulation config generation complete: 5 Agent configs
+[2026-04-12 11:24:32] INFO [mirofish.simulation.prepare_simulation:493] Simulation preparation completed: sim_289267b9d08a, entities=5, profiles=5
+[2026-04-12 11:24:33] INFO [mirofish.simulation_runner.start_simulation:357] Rounds truncated: 144 -> 1 (max_rounds=1)
+[2026-04-12 11:24:33] INFO [mirofish.simulation_runner.start_simulation:447] Simulation started successfully: sim_289267b9d08a, pid=1739, platform=parallel
+[2026-04-12 11:27:39] INFO [mirofish.oasis_llm.create_oasis_model:148] OASIS model: provider=codex-cli, model=codex-cli, mode=cli-bridge
+[2026-04-12 11:27:48] INFO [mirofish.oasis_llm.create_oasis_model:148] OASIS model: provider=codex-cli, model=codex-cli, mode=cli-bridge
+[2026-04-12 11:27:54] INFO [mirofish.simulation_runner._read_action_log:600] Twitter simulation completed: sim_289267b9d08a, total_rounds=1, total_actions=4
+[2026-04-12 11:27:54] INFO [mirofish.simulation_runner._read_action_log:604] Reddit simulation completed: sim_289267b9d08a, total_rounds=1, total_actions=4
+[2026-04-12 11:27:54] INFO [mirofish.simulation_runner._read_action_log:613] All platform simulations completed: sim_289267b9d08a
+[2026-04-12 11:27:55] INFO [mirofish.report_agent.__init__:125] ReportAgent initialized: graph_id=mirofish_e64ea8ed0c2141ac, simulation_id=sim_289267b9d08a
+[2026-04-12 11:28:15] INFO [mirofish.simulation_runner.interview_agents_batch:1332] Sending batch Interview command: simulation_id=sim_289267b9d08a, count=4, platform=None
+[2026-04-12 11:28:15] INFO [mirofish.simulation_ipc.send_command:151] Sent IPC command: batch_interview, command_id=0fe326b8-bdf4-47af-9190-43817b800f0d
+[2026-04-12 11:36:57] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 1/3), retrying in 10.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[2026-04-12 11:37:07] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 2/3), retrying in 20.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[2026-04-12 11:37:27] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 1/3), retrying in 10.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[2026-04-12 11:37:27] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 1/3), retrying in 10.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[2026-04-12 11:37:37] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 2/3), retrying in 20.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[2026-04-12 11:37:37] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 2/3), retrying in 20.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[2026-04-12 11:37:57] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 1/3), retrying in 10.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[2026-04-12 11:37:57] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 1/3), retrying in 10.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[2026-04-12 11:37:58] INFO [mirofish.simulation_ipc.send_command:171] Received IPC response: command_id=0fe326b8-bdf4-47af-9190-43817b800f0d, status=failed
+[2026-04-12 11:38:06] INFO [mirofish.llm_client._chat_codex_cli:215] [!] System Error: Codex Bridge Error: HTTP_ERROR: {"error":{"message":"'messages' must contain the word 'json' in some form, to use 'response_format' of type 'json_object'.","type":"invalid_request_error"}}
+
+. Memutar kunci...
+[2026-04-12 11:38:06] INFO [mirofish.llm_client._chat_codex_cli:174] [*] MENGGUNAKAN ENGINE: Groq oss-120b | Model: openai/gpt-oss-120b
+[2026-04-12 11:38:07] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 2/3), retrying in 20.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[2026-04-12 11:38:07] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 2/3), retrying in 20.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[2026-04-12 11:38:14] INFO [mirofish.llm_client._chat_codex_cli:215] [!] System Error: Codex Bridge Error: HTTP_ERROR: {"error":{"message":"'messages' must contain the word 'json' in some form, to use 'response_format' of type 'json_object'.","type":"invalid_request_error"}}
+
+. Memutar kunci...
+[2026-04-12 11:38:14] INFO [mirofish.llm_client._chat_codex_cli:174] [*] MENGGUNAKAN ENGINE: OpenRouter (ChatGPT Free) | Model: openai/gpt-oss-120b:free
+[2026-04-12 11:38:27] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 1/3), retrying in 10.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[2026-04-12 11:38:28] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 1/3), retrying in 10.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[2026-04-12 11:38:37] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 2/3), retrying in 20.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[2026-04-12 11:38:38] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 2/3), retrying in 20.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[2026-04-12 11:38:58] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 1/3), retrying in 10.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[2026-04-12 11:39:07] INFO [mirofish.report_agent.generate_report_fast:299] Single-pass report generated: report_9462b27b9727
+[2026-04-12 11:39:08] WARNING [mirofish.llm_client.chat:66] LLM call failed (attempt 2/3), retrying in 20.0s: Gagal membaca api_pool.json. Pastikan file ada di /root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json. Error: [Errno 2] No such file or directory: '/root/mirofish-cli/uploads/simulations/sim_289267b9d08a/api_pool.json'
+[2026-04-12 11:39:31] INFO [mirofish.simulation_runner.cleanup_all_simulations:1202] Cleaning up all simulation processes...
+[2026-04-12 11:39:31] INFO [mirofish.graph_memory_updater.stop_all:434] All graph memory updaters stopped
+[2026-04-12 11:39:31] INFO [mirofish.simulation_runner.cleanup_all_simulations:1215] Terminating simulation process: sim_289267b9d08a, pid=1739
+[2026-04-12 11:39:31] INFO [mirofish.simulation_runner._terminate_process:736] Terminating process group (Unix): simulation=sim_289267b9d08a, pgid=1739
+[2026-04-12 11:39:36] WARNING [mirofish.simulation_runner._terminate_process:745] Process group did not respond to SIGTERM, force terminating: sim_289267b9d08a
+[2026-04-12 11:39:37] INFO [mirofish.simulation_runner.cleanup_all_simulations:1242] Attempting to update state.json: /root/mirofish-cli/app/services/../../uploads/simulations/sim_289267b9d08a/state.json
+[2026-04-12 11:39:37] INFO [mirofish.simulation_runner.cleanup_all_simulations:1250] Updated state.json status to stopped: sim_289267b9d08a
+[2026-04-12 11:39:37] INFO [mirofish.simulation_runner.cleanup_all_simulations:1274] Simulation process cleanup completed

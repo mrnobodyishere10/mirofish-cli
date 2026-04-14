@@ -1,0 +1,38 @@
+{
+  "prediction": "Vito’s successful installation will trigger rapid adoption of MiroFish‑CLI on Android in Indonesian secondary schools, driven by student evangelism and institutional support, leading to official guides and curriculum integration within the next few months.",
+  "confidence": 0.86,
+  "key_dynamics": [
+    "Student evangelism creates a replication feedback loop",
+    "School curriculum integration amplifies formal adoption",
+    "Vendor and platform co‑publishing of official guides",
+    "Emerging policy risk around rooted/virtualized environments",
+    "Community scaling via dedicated forums and labs"
+  ],
+  "signals": [
+    {
+      "signal": "Technical evangelism on social media",
+      "direction": "positive",
+      "strength": 0.92
+    },
+    {
+      "signal": "Institutional endorsement by Kerinci school",
+      "direction": "positive",
+      "strength": 0.88
+    },
+    {
+      "signal": "Policy risk from Ministry guidelines on rooting",
+      "direction": "negative",
+      "strength": 0.65
+    },
+    {
+      "signal": "Community scaling through subreddits/Discord",
+      "direction": "positive",
+      "strength": 0.81
+    },
+    {
+      "signal": "Security perception concerns about Proot‑Distro",
+      "direction": "negative",
+      "strength": 0.58
+    }
+  ]
+}

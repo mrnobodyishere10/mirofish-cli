@@ -1,0 +1,34 @@
+[
+  {
+    "id": "938c5d0a-6327-41a0-b000-73f4e34caf16",
+    "source_id": "de3b2dcf-aada-40bb-9d44-efde4a29701f",
+    "target_id": "7736c606-58d4-4e1b-b61d-786f15d40d41",
+    "relation": "AFFILIATED_WITH",
+    "weight": 1.0,
+    "fact": "Vito is affiliated with Kerinci, an institution where he studies",
+    "attributes": {},
+    "created_at": "2026-04-12T11:23:22.244829",
+    "valid_at": null,
+    "invalid_at": null,
+    "expired_at": null,
+    "episodes": [
+      "782e37cc-da73-48f9-972b-75347784d6e2"
+    ]
+  },
+  {
+    "id": "dae584e8-cc81-4b55-8f69-cc9a9e63d3d8",
+    "source_id": "de3b2dcf-aada-40bb-9d44-efde4a29701f",
+    "target_id": "046403a7-eb50-4c04-af26-fcd2f0d319c1",
+    "relation": "REPRESENTS",
+    "weight": 1.0,
+    "fact": "Vito may represent MiroFish CLI, the company or institution that develops MiroFish CLI",
+    "attributes": {},
+    "created_at": "2026-04-12T11:23:22.254484",
+    "valid_at": null,
+    "invalid_at": null,
+    "expired_at": null,
+    "episodes": [
+      "782e37cc-da73-48f9-972b-75347784d6e2"
+    ]
+  }
+]

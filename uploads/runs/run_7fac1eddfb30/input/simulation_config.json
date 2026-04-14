@@ -1,0 +1,130 @@
+{
+  "simulation_id": "sim_83db21343364",
+  "project_id": "proj_511ff709d669",
+  "graph_id": "mirofish_632696b9e6084c99",
+  "simulation_requirement": "Analisis pencapaian teknik Vito dalam menginstal sistem MiroFish-CLI ini di Android dan berikan saran untuk langkah selanjutnya.",
+  "time_config": {
+    "total_simulation_hours": 72,
+    "minutes_per_round": 60,
+    "agents_per_hour_min": 1,
+    "agents_per_hour_max": 1,
+    "peak_hours": [
+      19,
+      20,
+      21,
+      22
+    ],
+    "peak_activity_multiplier": 1.5,
+    "off_peak_hours": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "off_peak_activity_multiplier": 0.05,
+    "morning_hours": [
+      6,
+      7,
+      8
+    ],
+    "morning_activity_multiplier": 0.4,
+    "work_hours": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "work_activity_multiplier": 0.7
+  },
+  "agent_configs": [
+    {
+      "agent_id": 0,
+      "entity_uuid": "fbacf656-c684-45c3-a7c8-37b60eb6af48",
+      "entity_name": "Vito",
+      "entity_type": "VocationalStudent",
+      "activity_level": 0.75,
+      "posts_per_hour": 0.15,
+      "comments_per_hour": 0.4,
+      "active_hours": [
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "response_delay_min": 3,
+      "response_delay_max": 10,
+      "sentiment_bias": 0.1,
+      "stance": "supportive",
+      "influence_weight": 1.0
+    }
+  ],
+  "event_config": {
+    "initial_posts": [
+      {
+        "content": "Luar biasa! Vito, programmer muda dari SMK Kerinci, berhasil menginstal MiroFish-CLI di Android menggunakan Termux dan Proot-Distro. Ini adalah pencapaian teknis yang patut diacungi jempol! #MiroFishCLI #AndroidDev #SMKBerprestasi",
+        "poster_type": "VocationalStudent",
+        "poster_agent_id": 0
+      },
+      {
+        "content": "Pencapaian Vito membuktikan bahwa batasan teknologi bisa ditembus dengan kreativitas dan keahlian. Menginstal MiroFish-CLI di Android adalah langkah besar. Apa ya ide langkah selanjutnya untuk eksplorasi lebih lanjut? #TechInnovation #VitoAchievement",
+        "poster_type": "VocationalStudent",
+        "poster_agent_id": 0
+      },
+      {
+        "content": "Salut untuk Vito! Keberhasilan ini membuka mata banyak orang tentang potensi alat CLI di ekosistem mobile. Mungkin langkah selanjutnya adalah membuat dokumentasi lebih rinci atau bahkan mengembangkan wrapper UI sederhana? #MobileCLI #TermuxHacks",
+        "poster_type": "VocationalStudent",
+        "poster_agent_id": 0
+      }
+    ],
+    "scheduled_events": [],
+    "hot_topics": [
+      "Vito",
+      "MiroFish-CLI",
+      "Android",
+      "Termux",
+      "Proot-Distro",
+      "SMK",
+      "Programmer",
+      "Kerinci",
+      "Pencapaian Teknik",
+      "Inovasi Mobile"
+    ],
+    "narrative_direction": "Narasi akan berfokus pada perayaan pencapaian teknis Vito yang luar biasa sebagai siswa SMK dalam menginstal MiroFish-CLI di Android. Ini akan menyoroti inovasinya, memotivasi siswa vokasi lainnya, dan mengeksplorasi potensi serta langkah-langkah selanjutnya yang bisa diambil Vito, seperti berbagi pengetahuannya, mengembangkan integrasi lebih lanjut, atau berkontribusi pada proyek open source."
+  },
+  "twitter_config": {
+    "platform": "twitter",
+    "recency_weight": 0.4,
+    "popularity_weight": 0.3,
+    "relevance_weight": 0.3,
+    "viral_threshold": 10,
+    "echo_chamber_strength": 0.5
+  },
+  "reddit_config": {
+    "platform": "reddit",
+    "recency_weight": 0.3,
+    "popularity_weight": 0.4,
+    "relevance_weight": 0.3,
+    "viral_threshold": 15,
+    "echo_chamber_strength": 0.6
+  },
+  "llm_provider": "codex-cli",
+  "llm_model": "codex-cli",
+  "llm_base_url": "",
+  "generated_at": "2026-04-11T14:44:38.155558",
+  "generation_reasoning": "Time config: This configuration is tailored for a discussion around a vocational student's technical achievement. A 72-hour simulation allows for initial engagement, deeper analysis, and follow-up over several days. Peak hours are set in the evening (7 PM - 10 PM) as vocational students like Vito are typically most active on social media after their school or apprenticeship hours. Off-peak hours cover early morning when activity is minimal. Morning hours reflect gradual awakening and preparation for the day, while work hours (9 AM - 6 PM) represent periods of moderate activity during school or vocational training, consistent with a student's daily routine. | Event config: Hot topics dipilih untuk mencakup semua entitas dan teknologi kunci. Arah narasi difokuskan pada perayaan pencapaian Vito dan saran langkah selanjutnya, sesuai permintaan simulasi. Postingan awal dirancang untuk merayakan pencapaian Vito dan memicu diskusi, dengan semua poster_type diatur sebagai 'VocationalStudent' karena ini adalah satu-satunya tipe entitas yang tersedia. | Agent config: successfully generated 1 | Initial post assignment: 3 posts assigned to publishers"
+}

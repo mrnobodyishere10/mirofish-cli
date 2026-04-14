@@ -1,0 +1,1 @@
+The designed entity types and relationship types are suitable for simulating social opinion on various platforms.

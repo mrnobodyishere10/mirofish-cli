@@ -1,0 +1,27 @@
+[14:46:46] ============================================================
+[14:46:46] OASIS Dual-Platform Parallel Simulation
+[14:46:46] Config file: /root/mirofish-cli/app/services/../../uploads/simulations/sim_83db21343364/simulation_config.json
+[14:46:46] Simulation ID: sim_83db21343364
+[14:46:46] Command-waiting mode: enabled
+[14:46:46] ============================================================
+[14:46:46] Simulation parameters:
+[14:46:46]   - Total simulation duration: 72 hours
+[14:46:46]   - Time per round: 60 minutes
+[14:46:46]   - Configured total rounds: 72
+[14:46:46]   - Agent count: 1
+[14:46:46] Log structure:
+[14:46:46]   - Main log: simulation.log
+[14:46:46]   - Twitter actions: twitter/actions.jsonl
+[14:46:46]   - Reddit actions: reddit/actions.jsonl
+[14:46:46] ============================================================
+[14:46:46] [Twitter] Initializing...
+[14:46:46] INFO: OASIS model: provider=codex-cli, model=codex-cli, mode=cli-bridge
+[14:46:55] [Reddit] Initializing...
+[14:46:55] INFO: OASIS model: provider=codex-cli, model=codex-cli, mode=cli-bridge
+[14:46:55] [Twitter] Environment started
+[14:46:55] [Reddit] Environment started
+[14:46:56] [Twitter] Published 1 initial posts
+FO - [Reddit] Initializing...
+2026-04-11 14:46:55 - INFO - [Twitter] Environment started
+2026-04-11 14:46:55 - INFO - [Reddit] Environment started
+2026-04-11 14:46:56 - INFO - [Twitter] Published 1 initial posts

@@ -1,0 +1,296 @@
+{
+  "graph_meta": {
+    "value": {
+      "graph_id": "mirofish_e64ea8ed0c2141ac",
+      "name": "tugas",
+      "description": "MiroFish Social Simulation Graph",
+      "created_at": "2026-04-12T11:23:08.789023"
+    },
+    "updated_at": "2026-04-12T11:23:08.789080"
+  },
+  "ontology": {
+    "value": {
+      "entity_types": [
+        {
+          "name": "User",
+          "description": "Social media user",
+          "attributes": [
+            {
+              "name": "user_type",
+              "type": "text",
+              "description": "User type (e.g. student, professor, journalist)"
+            },
+            {
+              "name": "full_name",
+              "type": "text",
+              "description": "User full name"
+            }
+          ],
+          "examples": [
+            "Vito",
+            "Student123"
+          ]
+        },
+        {
+          "name": "Professor",
+          "description": "University professor",
+          "attributes": [
+            {
+              "name": "org_name",
+              "type": "text",
+              "description": "University name"
+            },
+            {
+              "name": "title",
+              "type": "text",
+              "description": "Professor title"
+            }
+          ],
+          "examples": [
+            "John Doe",
+            "Jane Smith"
+          ]
+        },
+        {
+          "name": "Journalist",
+          "description": "Media outlet journalist",
+          "attributes": [
+            {
+              "name": "org_name",
+              "type": "text",
+              "description": "Media outlet name"
+            },
+            {
+              "name": "title",
+              "type": "text",
+              "description": "Journalist title"
+            }
+          ],
+          "examples": [
+            "John Doe",
+            "Jane Smith"
+          ]
+        },
+        {
+          "name": "Celebrity",
+          "description": "Social media celebrity",
+          "attributes": [
+            {
+              "name": "full_name",
+              "type": "text",
+              "description": "Celebrity full name"
+            },
+            {
+              "name": "followers",
+              "type": "integer",
+              "description": "Celebrity follower count"
+            }
+          ],
+          "examples": [
+            "John Doe",
+            "Jane Smith"
+          ]
+        },
+        {
+          "name": "Executive",
+          "description": "Company executive",
+          "attributes": [
+            {
+              "name": "org_name",
+              "type": "text",
+              "description": "Company name"
+            },
+            {
+              "name": "title",
+              "type": "text",
+              "description": "Executive title"
+            }
+          ],
+          "examples": [
+            "John Doe",
+            "Jane Smith"
+          ]
+        },
+        {
+          "name": "GovernmentOfficial",
+          "description": "Government official",
+          "attributes": [
+            {
+              "name": "org_name",
+              "type": "text",
+              "description": "Government department name"
+            },
+            {
+              "name": "title",
+              "type": "text",
+              "description": "Official title"
+            }
+          ],
+          "examples": [
+            "John Doe",
+            "Jane Smith"
+          ]
+        },
+        {
+          "name": "Lawyer",
+          "description": "Lawyer or attorney",
+          "attributes": [
+            {
+              "name": "org_name",
+              "type": "text",
+              "description": "Law firm name"
+            },
+            {
+              "name": "title",
+              "type": "text",
+              "description": "Lawyer title"
+            }
+          ],
+          "examples": [
+            "John Doe",
+            "Jane Smith"
+          ]
+        },
+        {
+          "name": "Doctor",
+          "description": "Medical doctor",
+          "attributes": [
+            {
+              "name": "org_name",
+              "type": "text",
+              "description": "Hospital name"
+            },
+            {
+              "name": "title",
+              "type": "text",
+              "description": "Doctor title"
+            }
+          ],
+          "examples": [
+            "John Doe",
+            "Jane Smith"
+          ]
+        },
+        {
+          "name": "Person",
+          "description": "Individual person",
+          "attributes": [
+            {
+              "name": "full_name",
+              "type": "text",
+              "description": "Person full name"
+            }
+          ],
+          "examples": [
+            "Vito",
+            "John Doe"
+          ]
+        },
+        {
+          "name": "Organization",
+          "description": "Organization or institution",
+          "attributes": [
+            {
+              "name": "org_name",
+              "type": "text",
+              "description": "Organization name"
+            }
+          ],
+          "examples": [
+            "University of Indonesia",
+            "Google"
+          ]
+        }
+      ],
+      "edge_types": [
+        {
+          "name": "FOLLOWS",
+          "description": "Follows relationship",
+          "source_targets": [
+            {
+              "source": "User",
+              "target": "User"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "WORKS_FOR",
+          "description": "Works for relationship",
+          "source_targets": [
+            {
+              "source": "User",
+              "target": "Organization"
+            },
+            {
+              "source": "Doctor",
+              "target": "Organization"
+            },
+            {
+              "source": "Lawyer",
+              "target": "Organization"
+            },
+            {
+              "source": "Executive",
+              "target": "Organization"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "STUDIES_AT",
+          "description": "Studies at relationship",
+          "source_targets": [
+            {
+              "source": "User",
+              "target": "Organization"
+            },
+            {
+              "source": "Student",
+              "target": "Organization"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "AFFILIATED_WITH",
+          "description": "Affiliated with relationship",
+          "source_targets": [
+            {
+              "source": "User",
+              "target": "Organization"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "REPRESENTS",
+          "description": "Represents relationship",
+          "source_targets": [
+            {
+              "source": "User",
+              "target": "Organization"
+            },
+            {
+              "source": "Celebrity",
+              "target": "Organization"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "REGULATES",
+          "description": "Regulates relationship",
+          "source_targets": [
+            {
+              "source": "GovernmentOfficial",
+              "target": "Organization"
+            }
+          ],
+          "attributes": []
+        }
+      ]
+    },
+    "updated_at": "2026-04-12T11:23:08.815009"
+  }
+}

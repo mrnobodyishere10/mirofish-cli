@@ -1,0 +1,43 @@
+[09:34:13] ============================================================
+[09:34:13] OASIS Dual-Platform Parallel Simulation
+[09:34:13] Config file: /root/mirofish-cli/app/services/../../uploads/simulations/sim_6ac313b362a2/simulation_config.json
+[09:34:13] Simulation ID: sim_6ac313b362a2
+[09:34:13] Command-waiting mode: enabled
+[09:34:13] ============================================================
+[09:34:13] Simulation parameters:
+[09:34:13]   - Total simulation duration: 48 hours
+[09:34:13]   - Time per round: 60 minutes
+[09:34:13]   - Configured total rounds: 48
+[09:34:13]   - Max rounds limit: 1
+[09:34:13]   - Actual execution rounds: 1 (truncated)
+[09:34:13]   - Agent count: 2
+[09:34:13] Log structure:
+[09:34:13]   - Main log: simulation.log
+[09:34:13]   - Twitter actions: twitter/actions.jsonl
+[09:34:13]   - Reddit actions: reddit/actions.jsonl
+[09:34:13] ============================================================
+[09:34:13] [Twitter] Initializing...
+[09:34:13] INFO: OASIS model: provider=codex-cli, model=codex-cli, mode=cli-bridge
+[09:34:20] [Reddit] Initializing...
+[09:34:20] INFO: OASIS model: provider=codex-cli, model=codex-cli, mode=cli-bridge
+[09:34:21] [Twitter] Environment started
+[09:34:22] [Reddit] Environment started
+[09:34:22] [Twitter] Published 2 initial posts
+[09:34:22] [Twitter] Rounds truncated: 48 -> 1 (max_rounds=1)
+[09:34:22] [Twitter] Simulation loop completed! Time elapsed: 0.0s, total actions: 2
+[09:34:23] [Reddit] Published 2 initial posts
+[09:34:23] [Reddit] Rounds truncated: 48 -> 1 (max_rounds=1)
+[09:34:23] [Reddit] Simulation loop completed! Time elapsed: 0.0s, total actions: 2
+[09:34:23] ============================================================
+[09:34:23] Simulation loop completed! Total time elapsed: 9.9s
+[09:34:23] 
+[09:34:23] ============================================================
+[09:34:23] Entering command-waiting mode - environment stays running
+[09:34:23] Supported commands: interview, batch_interview, close_env
+[09:34:23] ============================================================
+026-04-12 09:34:23 - INFO - Simulation loop completed! Total time elapsed: 9.9s
+2026-04-12 09:34:23 - INFO - 
+2026-04-12 09:34:23 - INFO - ============================================================
+2026-04-12 09:34:23 - INFO - Entering command-waiting mode - environment stays running
+2026-04-12 09:34:23 - INFO - Supported commands: interview, batch_interview, close_env
+2026-04-12 09:34:23 - INFO - ============================================================

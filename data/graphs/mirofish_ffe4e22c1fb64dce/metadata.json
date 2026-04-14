@@ -1,0 +1,490 @@
+{
+  "graph_meta": {
+    "value": {
+      "graph_id": "mirofish_ffe4e22c1fb64dce",
+      "name": "tugas",
+      "description": "MiroFish Social Simulation Graph",
+      "created_at": "2026-04-11T13:30:08.711963"
+    },
+    "updated_at": "2026-04-11T13:30:08.711975"
+  },
+  "ontology": {
+    "value": {
+      "entity_types": [
+        {
+          "name": "Student",
+          "description": "An individual enrolled in an educational institution, potentially a vocational high school student.",
+          "attributes": [
+            {
+              "name": "full_name",
+              "type": "text",
+              "description": "The full name of the student."
+            },
+            {
+              "name": "student_id_number",
+              "type": "text",
+              "description": "Unique identifier for the student."
+            },
+            {
+              "name": "current_institution",
+              "type": "text",
+              "description": "The name of the educational institution the student attends."
+            }
+          ],
+          "examples": [
+            "Vito",
+            "SMK Student A"
+          ]
+        },
+        {
+          "name": "Educator",
+          "description": "An individual involved in teaching or instruction at an educational institution.",
+          "attributes": [
+            {
+              "name": "full_name",
+              "type": "text",
+              "description": "The full name of the educator."
+            },
+            {
+              "name": "professional_title",
+              "type": "text",
+              "description": "The professional title of the educator (e.g., Teacher, Professor)."
+            },
+            {
+              "name": "affiliated_institution",
+              "type": "text",
+              "description": "The name of the educational institution the educator works for."
+            }
+          ],
+          "examples": [
+            "Guru SMK Kerinci",
+            "Professor Budi"
+          ]
+        },
+        {
+          "name": "Developer",
+          "description": "An individual or team involved in software development, potentially for tools like MiroFish CLI.",
+          "attributes": [
+            {
+              "name": "full_name",
+              "type": "text",
+              "description": "The full name or team name of the developer."
+            },
+            {
+              "name": "primary_specialization",
+              "type": "text",
+              "description": "The main area of software development expertise."
+            },
+            {
+              "name": "employer_organization",
+              "type": "text",
+              "description": "The company or organization the developer works for, if any."
+            }
+          ],
+          "examples": [
+            "MiroFish Team",
+            "Android Developer C"
+          ]
+        },
+        {
+          "name": "TechEnthusiast",
+          "description": "An individual with a strong interest in technology and its advancements, often active on social m...",
+          "attributes": [
+            {
+              "name": "user_handle",
+              "type": "text",
+              "description": "The social media handle or username of the enthusiast."
+            },
+            {
+              "name": "primary_interests",
+              "type": "text",
+              "description": "Key technological areas of interest."
+            },
+            {
+              "name": "online_persona_description",
+              "type": "text",
+              "description": "A brief description of their online persona or content focus."
+            }
+          ],
+          "examples": [
+            "NetizenTechX",
+            "GadgetReviewerY"
+          ]
+        },
+        {
+          "name": "MediaOutlet",
+          "description": "An organization responsible for reporting and disseminating news and information, including tech ...",
+          "attributes": [
+            {
+              "name": "official_org_name",
+              "type": "text",
+              "description": "The official name of the media organization."
+            },
+            {
+              "name": "media_type",
+              "type": "text",
+              "description": "The type of media (e.g., online, TV, newspaper)."
+            },
+            {
+              "name": "primary_focus_area",
+              "type": "text",
+              "description": "The main area of news coverage (e.g., technology, general news)."
+            }
+          ],
+          "examples": [
+            "DetikINET",
+            "Kompas Tekno"
+          ]
+        },
+        {
+          "name": "GovernmentAgency",
+          "description": "A body responsible for implementing government policy, potentially related to education or techno...",
+          "attributes": [
+            {
+              "name": "agency_legal_name",
+              "type": "text",
+              "description": "The official legal name of the government agency."
+            },
+            {
+              "name": "jurisdiction_area",
+              "type": "text",
+              "description": "The geographical area or level of government it operates within."
+            },
+            {
+              "name": "primary_mandate",
+              "type": "text",
+              "description": "The main responsibility or mission of the agency."
+            }
+          ],
+          "examples": [
+            "Kementerian Pendidikan",
+            "Dinas Pendidikan Provinsi"
+          ]
+        },
+        {
+          "name": "Company",
+          "description": "A business entity that produces goods or services, potentially a tech company or startup.",
+          "attributes": [
+            {
+              "name": "company_legal_name",
+              "type": "text",
+              "description": "The official legal name of the company."
+            },
+            {
+              "name": "industry_sector",
+              "type": "text",
+              "description": "The primary industry sector the company operates in."
+            },
+            {
+              "name": "company_size",
+              "type": "text",
+              "description": "The approximate size of the company (e.g., Startup, SME, Large Enterprise)."
+            }
+          ],
+          "examples": [
+            "Google Indonesia",
+            "Tech Startup Z"
+          ]
+        },
+        {
+          "name": "EducationalInstitution",
+          "description": "An organization providing formal education to students, such as a vocational high school or unive...",
+          "attributes": [
+            {
+              "name": "institution_official_name",
+              "type": "text",
+              "description": "The official name of the educational institution."
+            },
+            {
+              "name": "institution_level",
+              "type": "text",
+              "description": "The level of education provided (e.g., Vocational High School, University)."
+            },
+            {
+              "name": "institution_location",
+              "type": "text",
+              "description": "The main geographical location of the institution."
+            }
+          ],
+          "examples": [
+            "SMK Negeri 1 Kerinci",
+            "Universitas Gadjah Mada"
+          ]
+        },
+        {
+          "name": "Person",
+          "description": "A general type for any individual person not covered by more specific types.",
+          "attributes": [
+            {
+              "name": "full_name",
+              "type": "text",
+              "description": "The full name of the person, if known."
+            },
+            {
+              "name": "primary_occupation",
+              "type": "text",
+              "description": "The main job or role of the person."
+            },
+            {
+              "name": "residence_location",
+              "type": "text",
+              "description": "The geographical location where the person resides."
+            }
+          ],
+          "examples": [
+            "Random Netizen",
+            "Local Resident"
+          ]
+        },
+        {
+          "name": "Organization",
+          "description": "A general type for any organization or institution not covered by more specific types.",
+          "attributes": [
+            {
+              "name": "official_org_name",
+              "type": "text",
+              "description": "The official name of the organization."
+            },
+            {
+              "name": "organization_type",
+              "type": "text",
+              "description": "The general type of organization (e.g., NGO, club, association)."
+            },
+            {
+              "name": "primary_location",
+              "type": "text",
+              "description": "The main geographical location of the organization."
+            }
+          ],
+          "examples": [
+            "Local Tech Community",
+            "Alumni Association"
+          ]
+        }
+      ],
+      "edge_types": [
+        {
+          "name": "POSTS_ABOUT",
+          "description": "An entity publishes content related to another entity, an event, or a topic on social media.",
+          "source_targets": [
+            {
+              "source": "Student",
+              "target": "EducationalInstitution"
+            },
+            {
+              "source": "Educator",
+              "target": "Student"
+            },
+            {
+              "source": "Developer",
+              "target": "Student"
+            },
+            {
+              "source": "TechEnthusiast",
+              "target": "Student"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Student"
+            },
+            {
+              "source": "Company",
+              "target": "Student"
+            },
+            {
+              "source": "Person",
+              "target": "Student"
+            },
+            {
+              "source": "Organization",
+              "target": "Student"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "Developer"
+            },
+            {
+              "source": "TechEnthusiast",
+              "target": "Developer"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "COMMENTS_ON",
+          "description": "An entity provides feedback or opinion on content posted by another entity.",
+          "source_targets": [
+            {
+              "source": "Student",
+              "target": "MediaOutlet"
+            },
+            {
+              "source": "Educator",
+              "target": "Student"
+            },
+            {
+              "source": "Developer",
+              "target": "MediaOutlet"
+            },
+            {
+              "source": "TechEnthusiast",
+              "target": "Student"
+            },
+            {
+              "source": "Person",
+              "target": "MediaOutlet"
+            },
+            {
+              "source": "Organization",
+              "target": "MediaOutlet"
+            },
+            {
+              "source": "Student",
+              "target": "Student"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "REPLIES_TO",
+          "description": "An entity responds directly to another entity's post or comment.",
+          "source_targets": [
+            {
+              "source": "Student",
+              "target": "TechEnthusiast"
+            },
+            {
+              "source": "TechEnthusiast",
+              "target": "Student"
+            },
+            {
+              "source": "Educator",
+              "target": "MediaOutlet"
+            },
+            {
+              "source": "Person",
+              "target": "Person"
+            },
+            {
+              "source": "Developer",
+              "target": "Developer"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "FOLLOWS",
+          "description": "An entity subscribes to receive updates from another entity on a social media platform.",
+          "source_targets": [
+            {
+              "source": "TechEnthusiast",
+              "target": "Developer"
+            },
+            {
+              "source": "Person",
+              "target": "MediaOutlet"
+            },
+            {
+              "source": "Student",
+              "target": "Educator"
+            },
+            {
+              "source": "Company",
+              "target": "EducationalInstitution"
+            },
+            {
+              "source": "MediaOutlet",
+              "target": "GovernmentAgency"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "WORKS_FOR",
+          "description": "An individual is employed by or officially affiliated with an organization.",
+          "source_targets": [
+            {
+              "source": "Educator",
+              "target": "EducationalInstitution"
+            },
+            {
+              "source": "Developer",
+              "target": "Company"
+            },
+            {
+              "source": "Developer",
+              "target": "Organization"
+            },
+            {
+              "source": "Person",
+              "target": "Company"
+            },
+            {
+              "source": "Person",
+              "target": "GovernmentAgency"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "STUDIES_AT",
+          "description": "A student is enrolled in and attends an educational institution.",
+          "source_targets": [
+            {
+              "source": "Student",
+              "target": "EducationalInstitution"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "SUPPORTS",
+          "description": "An entity expresses approval, endorsement, or backing for another entity or cause.",
+          "source_targets": [
+            {
+              "source": "Educator",
+              "target": "Student"
+            },
+            {
+              "source": "TechEnthusiast",
+              "target": "Developer"
+            },
+            {
+              "source": "Company",
+              "target": "EducationalInstitution"
+            },
+            {
+              "source": "Person",
+              "target": "Student"
+            },
+            {
+              "source": "Organization",
+              "target": "Student"
+            }
+          ],
+          "attributes": []
+        },
+        {
+          "name": "CRITICIZES",
+          "description": "An entity expresses disapproval or finds fault with another entity or action.",
+          "source_targets": [
+            {
+              "source": "TechEnthusiast",
+              "target": "Developer"
+            },
+            {
+              "source": "Person",
+              "target": "MediaOutlet"
+            },
+            {
+              "source": "Student",
+              "target": "EducationalInstitution"
+            }
+          ],
+          "attributes": []
+        }
+      ]
+    },
+    "updated_at": "2026-04-11T13:30:08.722600"
+  }
+}
