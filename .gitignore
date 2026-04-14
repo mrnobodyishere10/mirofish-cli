@@ -1,2 +1,35 @@
+# Secrets
 api_pool.json
-tugas.txt
+.env
+*.key
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+
+# Data & Runtime (CRITICAL!)
+data/
+logs/
+uploads/
+runs/
+simulations/
+tasks/
+workbench_sessions/
+
+# Binaries/OS
+*.deb
+libjpeg*
+wkhtmltox*
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
